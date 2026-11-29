@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T10:49:41+00:00",
- "updatedIST": "29 Nov 2026, 04:19 PM IST",
+ "updatedAt": "2026-11-29T19:27:09+00:00",
+ "updatedIST": "30 Nov 2026, 12:57 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -40,30 +40,30 @@
    "chg30Pct": -21.23
   },
   "usdinr": {
-   "last": 92.99,
+   "last": 92.98,
    "prev": 92.45,
-   "chgPct": 0.58,
+   "chgPct": 0.57,
    "high52": 96.88,
    "low52": 89.16,
-   "offHighPct": -4.01,
-   "chg30Pct": -2.27
+   "offHighPct": -4.02,
+   "chg30Pct": -2.28
   },
   "gold": {
-   "last": 119547.92,
-   "prev": 115223.53,
+   "last": 119535.06,
+   "prev": 115211.14,
    "chgPct": 3.75,
-   "high52": 173314.33,
-   "low52": 114558.74,
+   "high52": 173295.69,
+   "low52": 114546.42,
    "offHighPct": -31.02,
    "chg30Pct": -9.46,
    "usdOz": 3668.5
   },
   "silver": {
-   "last": 142414.69,
-   "prev": 130520.18,
+   "last": 142399.38,
+   "prev": 130506.15,
    "chgPct": 9.11,
-   "high52": 375019.06,
-   "low52": 130520.18,
+   "high52": 374978.73,
+   "low52": 130506.15,
    "offHighPct": -62.02,
    "chg30Pct": -18.25,
    "usdOz": 43.7
@@ -71,7 +71,7 @@
  },
  "alerts": [
   {
-   "id": "gold-move-20261129",
+   "id": "gold-move-20261130",
    "level": "warn",
    "title": "Gold jumped 3.8% today",
    "body": "Keep buying only your monthly gold SIP. No lumpsum."
