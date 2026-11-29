@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T02:22:10+00:00",
- "updatedIST": "29 Nov 2026, 07:52 AM IST",
+ "updatedAt": "2026-11-29T10:49:42+00:00",
+ "updatedIST": "29 Nov 2026, 04:19 PM IST",
  "ipos": [
   {
    "name": "Encube Ethicals",
@@ -11,7 +11,7 @@
     {
      "title": "Encube Ethicals IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQS1dwN3Y3MW00eTJ2UjFNWGZ5dU9BSVdoSFdld3ljT1RRUFZzbmJ6WTN3YjN2d2ZVUk9tUmxrOXhxeUlVU1ZUamVILTk4LTdqU19MSmEybENKN2hy?oc=5",
-     "when": "29 Nov"
+     "when": "24 Nov"
     }
    ],
    "score": 50,
@@ -51,25 +51,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Airpro Technology",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Airpro Technology IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTUdodFRhU2V4cloydUk5YWE2UzJ3T1RhRzE1S1hobDlUbGlveXZvYUJTd1FuMDVDQXQzRmplQTBPZ0ZJRDlIUGVpY1ZxaDdsSHFmQ0tDSGRER0ppQUNz?oc=5",
-     "when": "28 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "R K SWAMY",
    "status": "upcoming",
    "sme": false,
@@ -89,6 +70,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Airpro Technology",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Airpro Technology IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTUdodFRhU2V4cloydUk5YWE2UzJ3T1RhRzE1S1hobDlUbGlveXZvYUJTd1FuMDVDQXQzRmplQTBPZ0ZJRDlIUGVpY1ZxaDdsSHFmQ0tDSGRER0ppQUNz?oc=5",
+     "when": "27 Nov"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Matangi Rubber",
    "status": "upcoming",
    "sme": false,
@@ -97,7 +97,7 @@
     {
      "title": "Matangi Rubber IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OVjk4QmxzUzYtQkozTHNaSWtzZnRqNGdZTV92aDRQRHJ4Y2hKeTVVTjllZGtNRklVZkFmOERnQjZfM0E5LVJ5QzBDalp1eF8zM3hkTGltVWVMNEdlSFY5cUNOMS1VRldzZHdJRDFn?oc=5",
-     "when": "27 Nov"
+     "when": "29 Nov"
     }
    ],
    "score": 50,
@@ -146,15 +146,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Hindustan Coca-Cola Holdings",
+   "name": "Sagar Defence Engineering",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Hindustan Coca-Cola Holdings IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYWXBPSHFWS21pY19Gby1wR0QxMm5sMFJWVlBrQTJrRzlXMkFXYldxM3JtNWNzVTNsRTZzUERqTUIzVDJvSkFpRThqLTRmUmhhOXUyellpMEc1UzhaVnhGRGZ0ejF1NkdIZWljLWpuMm5pNXUy?oc=5",
-     "when": "25 Nov"
+     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
+     "when": "23 Nov"
     }
    ],
    "score": 50,
