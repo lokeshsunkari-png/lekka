@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T11:57:09+00:00",
- "updatedIST": "30 Nov 2026, 05:27 PM IST",
+ "updatedAt": "2026-11-30T12:29:59+00:00",
+ "updatedIST": "30 Nov 2026, 05:59 PM IST",
  "ipos": [
   {
    "name": "Monomark Engineering",
@@ -132,25 +132,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Nlc India Renewables",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Nlc India Renewables IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdkMxOHI3WUlrak9qcGpSU1ZONUZ6ems1OWlYMXlOcGtvZGNhOEtVZE5XZWNOWlFEYXN1V3M4OEczYWFJOWpxSUF2LUwxaGU2NWxGRjNUV2UwT1ZKT1VaUEJyd3RlZzJBMUE?oc=5",
-     "when": "25 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Matangi Rubber",
    "status": "upcoming",
    "sme": false,
@@ -170,15 +151,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "IL Jin Electronics",
+   "name": "Hindustan Coca-Cola Holdings",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "IL Jin Electronics IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MQ28wOHZjWGhxYzRJWnUwOGdMVUZONHFHMEl3aG9fQ1BfX2NlX0hYUnBzdld6ek9tY2libzdqdTNFaTJmV2Q1RHRNaFdMQ0hFc0ctMVlBMjBkQUVCVEZWRTROYW5NRVE?oc=5",
-     "when": "24 Nov"
+     "title": "Hindustan Coca-Cola Holdings IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYWXBPSHFWS21pY19Gby1wR0QxMm5sMFJWVlBrQTJrRzlXMkFXYldxM3JtNWNzVTNsRTZzUERqTUIzVDJvSkFpRThqLTRmUmhhOXUyellpMEc1UzhaVnhGRGZ0ejF1NkdIZWljLWpuMm5pNXUy?oc=5",
+     "when": "25 Nov"
     }
    ],
    "score": 50,
