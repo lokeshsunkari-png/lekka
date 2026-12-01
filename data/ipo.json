@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01T02:47:26+00:00",
- "updatedIST": "01 Dec 2026, 08:17 AM IST",
+ "updatedAt": "2026-12-01T20:01:17+00:00",
+ "updatedIST": "02 Dec 2026, 01:31 AM IST",
  "ipos": [
   {
    "name": "Inox India",
@@ -30,12 +30,12 @@
     {
      "title": "Monomark Engineering IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcDhiQzVzQS0zRGpLak93RmQ4b3h6UWVEa1RHcW9RQ3hoSlBJU1lQYkpTQ2JzZnU0R2xFa1ZHMmg3OEhGV0VQcHYwNzRXQUU0aWlhYVk4OVB6MUszSEI1dF8wZw?oc=5",
-     "when": "01 Dec"
+     "when": "02 Dec"
     },
     {
      "title": "Monomark Engineering IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRa08wTEFTb1NfS2gyQ2JPNHVfeHR4UlB6cTZTaGcwZXBHWXpjdlN6VmFZMGFFdXhDWm4tZU1jRmREakQ2am9VVi1MZzFuU2RYSWhJb1N3bHRKNFFzckE?oc=5",
-     "when": "01 Dec"
+     "when": "02 Dec"
     }
    ],
    "score": 50,
@@ -65,6 +65,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Encube Ethicals",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Encube Ethicals IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQS1dwN3Y3MW00eTJ2UjFNWGZ5dU9BSVdoSFdld3ljT1RRUFZzbmJ6WTN3YjN2d2ZVUk9tUmxrOXhxeUlVU1ZUamVILTk4LTdqU19MSmEybENKN2hy?oc=5",
+     "when": "01 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Foodlink F&B Holdings",
    "status": "upcoming",
    "sme": false,
@@ -77,32 +96,13 @@
     },
     {
      "title": "Foodlink F&B Holdings IPO: Check price band, issue size and listing date - The Financial Express",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdW4yTFlTOFRvMzZYN2NxOUVFQTFuWjYtczFfTWlGYVUwR01uZGRNQjhfTS1jZUhlUDRwQ2ppamo5M0hkMEl1Tm1xNk9IZWx6NmpTVS1saXVPWm14dDV2UGhHTXdDODlNa1R4QVE5SWhsTXNKdk13QXFGdS1pS3BQYU80SzRqTUh6T2NKcGRiVU55VmMyU1NRNlRaZU9ueWJhWHpLcFlrWFRZSlJzVjhPVUpwUlpJb2xGOGFfQVdZMUnSAccBQVVfeXFMTUxzRnJWZU9Sb2xTOGF1bFQ3MjFBZW51anFYUmwtMHVjcVF1S0c0M3Y1Q3dKMEFOX3l4WURWaUE4WHpiVFRyUExlanRTbWd5ckNRT1dYSTdoM3A1dTVDTlJPRGxhdXJVX0d1c2pHRldaeEZOVzViRUFLRklEYm9KdFB5QS1meWVmUDQ0ZUsxd1dhRF9TSDhSbnBPMTBwOEZNRktleEFhdFE4d1dvd3pBT1BNS0wzR1FNN294X1MzYlBDM2ZyWENCRQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeko1ZGdFV3BUcUk4TXVsdVoxbFhkYVppWV9iZUdJM1p3SWg3OXBtdnRPNUhGeUFIUExiNS1uWWdiYnVxNlR6R3Z0ZFNwOUd5ckc4cjk5dzJGSjRCV3pScWlKT2s0UGhWdUJ5dWZDXzNkSDI0WlJsRUxVTkE3dWNrSTlLOV9UTlZGRWhwNXJqa0I0OThTUDgxZk9ldFdwREhfLW1GQy1Samw4aV9abEYwa0RUdGtLZmpST1hVeE1B0gHEAUFVX3lxTFBjVjd2YnpqdEFsamM5S3dYcGdqdkF2eTJ1V1pmclR4eTA4MmVsODk3eTRvZzM0UXFWa09ZLS1DbjhOb2N1SkVFcUVSZnBSVTRuRUlsU0NHM1RjV3JuYm40Y2dMUm9YSnRIWEhaYW5feGNIdTZHbVdhVlM4NENMVlVnenYwSkxRX2dWSGotMml4NERXMTRmd1VKUWpoTmUtbVN4YzJ4emRYaUZFMmRqR0s2TE5Vc2FuNXF0ZU5qX1V4V0hTdmQ?oc=5",
      "when": "26 Nov"
     },
     {
      "title": "Foodlink F&B Holdings IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yc3g2MzhQY1pKQWtaNXVOQzlqZlBiZ1V0MUxnUWFseU9fVkcwYkNBTUt2Zzlham56QlBHSlRnOEV6WUNtdTBJMXVJOTlOclFOM196eGFwMHhLSFBQdUE?oc=5",
      "when": "26 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Tmc Transformers",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Tmc Transformers IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90aFNOVmFQUWVTRDF0NEwxYmlGWm1qVDRhVnlJS05zWWNBbGhnckMyWkZPTHpDcTMxelRQLW9Ic2hDeC1ET2VtczBjNUIxdDVQeVNnU20tUFoyendtQlE?oc=5",
-     "when": "30 Nov"
     }
    ],
    "score": 50,
@@ -132,72 +132,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "R K SWAMY",
+   "name": "A J Packaging",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "R K SWAMY IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HbHJrNjhkNmFWUkxSaEFJaG1KWVY3NUxrdXdoUkk2UFkyeHZNeW1yektRMnEwei0zRU5DcXVhTk1OLUhpSmZIcGljenBNa004NDRqYw?oc=5",
-     "when": "26 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Encube Ethicals",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Encube Ethicals IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQS1dwN3Y3MW00eTJ2UjFNWGZ5dU9BSVdoSFdld3ljT1RRUFZzbmJ6WTN3YjN2d2ZVUk9tUmxrOXhxeUlVU1ZUamVILTk4LTdqU19MSmEybENKN2hy?oc=5",
-     "when": "24 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "IL Jin Electronics",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "IL Jin Electronics IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MQ28wOHZjWGhxYzRJWnUwOGdMVUZONHFHMEl3aG9fQ1BfX2NlX0hYUnBzdld6ek9tY2libzdqdTNFaTJmV2Q1RHRNaFdMQ0hFc0ctMVlBMjBkQUVCVEZWRTROYW5NRVE?oc=5",
-     "when": "24 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Hindustan Coca-Cola Holdings",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Hindustan Coca-Cola Holdings IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYWXBPSHFWS21pY19Gby1wR0QxMm5sMFJWVlBrQTJrRzlXMkFXYldxM3JtNWNzVTNsRTZzUERqTUIzVDJvSkFpRThqLTRmUmhhOXUyellpMEc1UzhaVnhGRGZ0ejF1NkdIZWljLWpuMm5pNXUy?oc=5",
-     "when": "30 Nov"
+     "title": "A J Packaging IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTG9wUlJKNERsdE9mdHZoLWhVLU92aHpaXzM4TTI0UEtIWlNiU1ZnQ3RfTC1MQUJPdzlKU3Fod1ZacG9Xa2I1ZFVuSzMtVVRHSlg4Qk55d1hwUQ?oc=5",
+     "when": "01 Dec"
     }
    ],
    "score": 50,

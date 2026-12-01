@@ -1,81 +1,74 @@
 {
- "updatedAt": "2026-12-01T02:47:25+00:00",
- "updatedIST": "01 Dec 2026, 08:17 AM IST",
+ "updatedAt": "2026-12-01T20:01:16+00:00",
+ "updatedIST": "02 Dec 2026, 01:31 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
-   "last": 26150.55,
+   "last": 25893.25,
    "prev": 25607.2,
-   "chgPct": 2.12,
+   "chgPct": 1.12,
    "high52": 26328.55,
    "low52": 22231.8,
-   "offHighPct": -0.68,
-   "chg30Pct": 15.21
+   "offHighPct": -1.65,
+   "chg30Pct": 14.07
   },
   "sensex": {
-   "last": 85021.02,
+   "last": 84483.08,
    "prev": 83339.26,
-   "chgPct": 2.02,
+   "chgPct": 1.37,
    "high52": 85762.01,
    "low52": 71593.24,
-   "offHighPct": -0.86,
-   "chg30Pct": 16.08
+   "offHighPct": -1.49,
+   "chg30Pct": 15.34
   },
   "vix": {
-   "last": 16.16,
+   "last": 15.77,
    "prev": 16.55,
-   "chgPct": -2.39,
+   "chgPct": -4.69,
    "high52": 27.89,
    "low52": 9.15,
-   "offHighPct": -42.08,
-   "chg30Pct": -0.58
+   "offHighPct": -43.45,
+   "chg30Pct": -2.94
   },
   "brent": {
-   "last": 88.54,
+   "last": 92.13,
    "prev": 95.66,
-   "chgPct": -7.44,
+   "chgPct": -3.69,
    "high52": 118.35,
    "low52": 58.92,
-   "offHighPct": -25.19,
-   "chg30Pct": -24.74
+   "offHighPct": -22.15,
+   "chg30Pct": -21.68
   },
   "usdinr": {
-   "last": 92.29,
+   "last": 92.49,
    "prev": 92.99,
-   "chgPct": -0.75,
+   "chgPct": -0.54,
    "high52": 96.88,
    "low52": 89.35,
-   "offHighPct": -4.73,
-   "chg30Pct": -2.76
+   "offHighPct": -4.53,
+   "chg30Pct": -2.54
   },
   "gold": {
-   "last": 117693.9,
-   "prev": 118560.67,
-   "chgPct": -0.73,
-   "high52": 172009.67,
-   "low52": 113696.38,
-   "offHighPct": -31.58,
-   "chg30Pct": -6.67,
-   "usdOz": 3639.0
+   "last": 117890.61,
+   "prev": 118817.6,
+   "chgPct": -0.78,
+   "high52": 172382.43,
+   "low52": 113942.76,
+   "offHighPct": -31.61,
+   "chg30Pct": -6.71,
+   "usdOz": 3637.2
   },
   "silver": {
-   "last": 140204.19,
-   "prev": 138806.99,
-   "chgPct": 1.01,
-   "high52": 372196.03,
-   "low52": 129537.67,
-   "offHighPct": -62.33,
-   "chg30Pct": -11.71,
-   "usdOz": 43.35
+   "last": 140896.97,
+   "prev": 139107.8,
+   "chgPct": 1.29,
+   "high52": 373002.61,
+   "low52": 129818.39,
+   "offHighPct": -62.23,
+   "chg30Pct": -11.46,
+   "usdOz": 43.47
   }
  },
- "alerts": [
-  {
-   "id": "nifty-jump-20261201",
-   "level": "tip",
-   "title": "Nifty up 2.1% today",
-   "body": "Don't chase. Stick to the monthly SIP."
-  }
- ],
+ "alerts": [],
  "note": "Gold/silver = international price × USD/INR × India duty+GST factor (estimate). Jeweller rates differ by city and making charges."
 }
