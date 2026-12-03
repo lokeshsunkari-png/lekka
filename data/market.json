@@ -1,72 +1,72 @@
 {
- "updatedAt": "2026-12-02T17:40:31+00:00",
- "updatedIST": "02 Dec 2026, 11:10 PM IST",
+ "updatedAt": "2026-12-03T01:10:56+00:00",
+ "updatedIST": "03 Dec 2026, 06:40 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
    "last": 25670.0,
-   "prev": 25893.25,
-   "chgPct": -0.86,
+   "prev": 26150.55,
+   "chgPct": -1.84,
    "high52": 26328.55,
    "low52": 22231.8,
    "offHighPct": -2.5,
-   "chg30Pct": 11.35
+   "chg30Pct": 11.92
   },
   "sensex": {
    "last": 83630.69,
-   "prev": 84483.08,
-   "chgPct": -1.01,
+   "prev": 85021.02,
+   "chgPct": -1.64,
    "high52": 85762.01,
    "low52": 71593.24,
    "offHighPct": -2.49,
-   "chg30Pct": 12.32
+   "chg30Pct": 12.78
   },
   "vix": {
    "last": 16.09,
-   "prev": 15.77,
-   "chgPct": 2.06,
+   "prev": 16.16,
+   "chgPct": -0.4,
    "high52": 27.89,
    "low52": 9.15,
    "offHighPct": -42.29,
-   "chg30Pct": 5.2
+   "chg30Pct": 6.45
   },
   "brent": {
-   "last": 92.28,
+   "last": 92.9,
    "prev": 94.79,
-   "chgPct": -2.65,
+   "chgPct": -1.99,
    "high52": 118.35,
    "low52": 58.92,
-   "offHighPct": -22.03,
-   "chg30Pct": -11.92
+   "offHighPct": -21.5,
+   "chg30Pct": -11.33
   },
   "usdinr": {
    "last": 92.97,
-   "prev": 92.27,
-   "chgPct": 0.76,
+   "prev": 92.53,
+   "chgPct": 0.48,
    "high52": 96.88,
    "low52": 89.51,
    "offHighPct": -4.03,
-   "chg30Pct": -1.85
+   "chg30Pct": -1.88
   },
   "gold": {
-   "last": 119626.46,
+   "last": 119505.91,
    "prev": 118192.91,
-   "chgPct": 1.21,
+   "chgPct": 1.11,
    "high52": 173277.05,
    "low52": 114534.1,
-   "offHighPct": -30.96,
-   "chg30Pct": -7.5,
-   "usdOz": 3671.7
+   "offHighPct": -31.03,
+   "chg30Pct": -7.6,
+   "usdOz": 3668.0
   },
   "silver": {
-   "last": 144918.84,
+   "last": 144690.77,
    "prev": 139438.77,
-   "chgPct": 3.93,
+   "chgPct": 3.77,
    "high52": 374938.4,
    "low52": 130492.11,
-   "offHighPct": -61.35,
-   "chg30Pct": -12.3,
-   "usdOz": 44.48
+   "offHighPct": -61.41,
+   "chg30Pct": -12.44,
+   "usdOz": 44.41
   }
  },
  "alerts": [],

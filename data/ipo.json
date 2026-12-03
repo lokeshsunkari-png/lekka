@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T17:40:32+00:00",
- "updatedIST": "02 Dec 2026, 11:10 PM IST",
+ "updatedAt": "2026-12-03T01:10:56+00:00",
+ "updatedIST": "03 Dec 2026, 06:40 AM IST",
  "ipos": [
   {
    "name": "Monomark Engineering",
@@ -11,26 +11,12 @@
     {
      "title": "Monomark Engineering IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YcDhiQzVzQS0zRGpLak93RmQ4b3h6UWVEa1RHcW9RQ3hoSlBJU1lQYkpTQ2JzZnU0R2xFa1ZHMmg3OEhGV0VQcHYwNzRXQUU0aWlhYVk4OVB6MUszSEI1dF8wZw?oc=5",
-     "when": "02 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Encube Ethicals",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
+     "when": "03 Dec"
+    },
     {
-     "title": "Encube Ethicals IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQS1dwN3Y3MW00eTJ2UjFNWGZ5dU9BSVdoSFdld3ljT1RRUFZzbmJ6WTN3YjN2d2ZVUk9tUmxrOXhxeUlVU1ZUamVILTk4LTdqU19MSmEybENKN2hy?oc=5",
-     "when": "02 Dec"
+     "title": "Monomark Engineering IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRa08wTEFTb1NfS2gyQ2JPNHVfeHR4UlB6cTZTaGcwZXBHWXpjdlN6VmFZMGFFdXhDWm4tZU1jRmREakQ2am9VVi1MZzFuU2RYSWhJb1N3bHRKNFFzckE?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
@@ -70,6 +56,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Encube Ethicals",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Encube Ethicals IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQS1dwN3Y3MW00eTJ2UjFNWGZ5dU9BSVdoSFdld3ljT1RRUFZzbmJ6WTN3YjN2d2ZVUk9tUmxrOXhxeUlVU1ZUamVILTk4LTdqU19MSmEybENKN2hy?oc=5",
+     "when": "03 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Integris Medtech",
    "status": "upcoming",
    "sme": false,
@@ -78,45 +83,26 @@
     {
      "title": "Integris Medtech IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUT3plMG1nSTV5eXpsRzRPRmRYeDVqMjJMS0dPR2Via180a0ZVaG0tNGZ0SkpCc21iaWN2YXZMTWxDSWtZVGI3UE52YUo0bndMSVVULV9tUW9qNHptS3c?oc=5",
+     "when": "03 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Travelstack Tech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Travelstack Tech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBISHlDN1k4ak10ZlAtZFdJQTJFTVFqWXd4clNod3hnbDZSY24tZVp2RWIzR2pEUmZRYkZPQ2pWbUdrTnBtbXhvQW11UTE0Nnk2N1dXZHFYczFHVHM0OGc?oc=5",
      "when": "02 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Krystal Integrated Services",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Krystal Integrated Services IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12OWFaNkdOcEZJc3hpQzdxU3FLeG1RaEMzYjlmdHRNNEpETnZyeFJtaVBnM0hvbEpjalRRVjhIZDZWZXRNM1ZiUGxSWDlmTWVyZnZtNUhhcnFzWmZjX0hvSGN2TEFOSWVNazVMSA?oc=5",
-     "when": "26 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "RBZ Jewellers",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "RBZ Jewellers IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1URlJWeGtlOTdqUWZZOWRoWTdRVDlJcWlQNmJkM3BuX2JnLWtFcFkzUTMzZDNPZkJsQWxCeDFVamVJYzEyeDFDb1RKR29PUjBYR0RxWlJlTS1sUQ?oc=5",
-     "when": "28 Nov"
     }
    ],
    "score": 50,
@@ -132,11 +118,6 @@
    "sme": false,
    "source": "news",
    "headlines": [
-    {
-     "title": "Airpro Technology IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTUdodFRhU2V4cloydUk5YWE2UzJ3T1RhRzE1S1hobDlUbGlveXZvYUJTd1FuMDVDQXQzRmplQTBPZ0ZJRDlIUGVpY1ZxaDdsSHFmQ0tDSGRER0ppQUNz?oc=5",
-     "when": "27 Nov"
-    },
     {
      "title": "Airpro Technology IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EQzdLRFRwNEd1UEVDSHVwOV9ubWZQWlpuLWVucWo4NWo3MnhfNHNZallvLU5iTzIyeEpDZHJPMW9ySE01a1d6cDE5eWpuQUlONDhuSzZvenREQQ?oc=5",
@@ -159,7 +140,7 @@
     {
      "title": "Tmc Transformers IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nc2VibzRsSDlxNVkwTlNvVEROMWQzblBvVzFjWkdmREtQSmQzQTV5aHBEakNjcDBPbDVqZkJBRThWQWtOdDIycXpnUUtFRXJRcFVYaFZIdTY?oc=5",
-     "when": "02 Dec"
+     "when": "03 Dec"
     }
    ],
    "score": 50,
