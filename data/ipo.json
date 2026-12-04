@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-04T13:49:12+00:00",
- "updatedIST": "04 Dec 2026, 07:19 PM IST",
+ "updatedAt": "2026-12-04T19:21:46+00:00",
+ "updatedIST": "05 Dec 2026, 12:51 AM IST",
  "ipos": [
   {
-   "name": "Matangi Rubber Limited",
+   "name": "Swara Baby Products Ltd.",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Matangi Rubber Limited IPO Targets ₹125.16 Crore at Upper Band - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU1FHcjJjbU1YdU4ySnBxQ2xySjZBeFJqUUtxUV80V256Qk02TGllbGZRV1k4Smc1TXZrcmR6ZXdONnhQeURiYl9OMnNJQUZkWmloa3V1RzVERzk3WEhZYm5oYkcyS0dDWXEzWTR3QUswRG5kb29fWVJ1QlpwbWNmSWZEWUc0anlJbjhDZ2dRWDZmZEMzMVJSOThHYk9IN1VY?oc=5",
-     "when": "03 Dec"
+     "title": "Swara Baby Products Ltd. IPO: ₹799.88 Crore Mainboard Issue Opens December 2, 2026 - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHhvcWVjblNzT3VzVGpWeVBHR1VkQW5oM2NtN3lRQ0RvNGhPLW1LNEw3X2Uwc2cxVjFNckZiX043NWtSUkI3S1hieTAyTDNqWl8tUzRVTW50eWpXWVNFYTdQNnl6LUFDMzBJODd3bGNxVHNpS1ZwX0c1Qm16OGk5T3J6OFd2YkFvYWVBTWFZMm5XbmVSNzQ4ZzQ2THN5Nm5NeGZ1MDJidkY?oc=5",
+     "when": "28 Nov"
     }
    ],
    "score": 50,
@@ -41,6 +41,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Matangi Rubber Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Matangi Rubber Limited IPO Targets ₹125.16 Crore at Upper Band - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU1FHcjJjbU1YdU4ySnBxQ2xySjZBeFJqUUtxUV80V256Qk02TGllbGZRV1k4Smc1TXZrcmR6ZXdONnhQeURiYl9OMnNJQUZkWmloa3V1RzVERzk3WEhZYm5oYkcyS0dDWXEzWTR3QUswRG5kb29fWVJ1QlpwbWNmSWZEWUc0anlJbjhDZ2dRWDZmZEMzMVJSOThHYk9IN1VY?oc=5",
+     "when": "03 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Italian Edibles",
    "status": "upcoming",
    "sme": false,
@@ -50,6 +69,44 @@
      "title": "Italian Edibles IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YUUNHNThwQ3cyM0JhRDlhbUQyRmJQaW5yeHJqN2xod0xtcWJCRnYxY3ZMTlh5YlF0Q21DME92LXhlT1liUElBeFc1ZEd4andERURmQ1dfZXl0bVhK?oc=5",
      "when": "28 Nov"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "India leads global",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakF0Vko0dHdMNXU1bDNqOTYzSVp0ZnkyMWVSTTllUERUbHdtQ1R2TlZQci1Ucl9tM1paTDRBaklFR09qR1paYjBJcThoT2tiTl9YTkJ6RXNGcURZXzdWTVVzWTBzWGtKZWlON0RFc1dJX095MF9DamQ3Ulh2c1A4MklGTk1LZmE5QVJlM3JzcGd0Y3JwaFZSMllfRldFcGNfMHFXdV94cTZTeWQ0NWNHVHp1d3lROWc4UkdLdnRfQURtS05sUGVXZnE4M1YzWTFtUkY1ZnZyWjUyWXZxRklDZ1NPT1FfeE5oUjdtV3B30gHzAUFVX3lxTE9Qa2kwRGZ5OEYtZFlTRWZtTTlkOVBvb0tOOWIzUUMxZnpncm1nQVhvR0FfYXZuS1gtVy1hdzZ1MXFDTnI3aC1tV3QzVU94TlNrQkpHQWltcVZiZDJiaWdiTXRJVHNRS1RqVEhOR29OakJaUWNuV0xidnQ2NTVNZ2tSdVd4WmI1UG1DSlNGaEQzU3Eza01yWGFMODZTWjJIM0gwOWZmOVBHdkV1WmVaMUROS3lxVTFPenVaVjdXM2N6NnNoSHotNDg5MnRnVUl3QjVNWkt2ZmF3MU96Znd0ZmZvT1JDUURuNEYwQml1eXhmR1huaw?oc=5",
+     "when": "30 Nov"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "InCred Holdings",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "InCred Holdings IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41dzBpSk1WbGR1NlY3T0tvU0lmNW5xbU4zUHh1dTQwRnM3NndFZHd4RXlHRDlhbnVlcnBpNVMyalJjTWVXc1ZjZHh5cG5PanIwN0I5WXlJekhtaUMz?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
@@ -90,6 +147,11 @@
    "source": "news",
    "headlines": [
     {
+     "title": "Yogiraj Powertech IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5bkJ3d1BoMFNodDBPUEk4dkcyaW1jeGFmdUszUWZPNktHb20ycHpLWnAwNzQ3ZGNuR3BBRHlBU3RkbEhDTThwcl9VTUhrelVkZkx5X01aRV9Gbng1RkVVM2sxMjRiZXdNSS1ZY3FReXhDZmxpZlFKMzl2a29UQQ?oc=5",
+     "when": "03 Dec"
+    },
+    {
      "title": "Yogiraj Powertech IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vRGJFV3pvNWM4QmltYjh4bV9IWVg0WnFjUGh4Um0yLTBTVjhGbjF2ekFHeEViMWZ2ZVpveTBkV0FBREF5dUR0TTMwb28xWndqanIxVWdLdmR6bGdmUVNmMWV2ZTVnbVJ1dGI3d0d2eHMtZw?oc=5",
      "when": "03 Dec"
@@ -103,15 +165,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "India leads global",
+   "name": "Integris Medtech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakF0Vko0dHdMNXU1bDNqOTYzSVp0ZnkyMWVSTTllUERUbHdtQ1R2TlZQci1Ucl9tM1paTDRBaklFR09qR1paYjBJcThoT2tiTl9YTkJ6RXNGcURZXzdWTVVzWTBzWGtKZWlON0RFc1dJX095MF9DamQ3Ulh2c1A4MklGTk1LZmE5QVJlM3JzcGd0Y3JwaFZSMllfRldFcGNfMHFXdV94cTZTeWQ0NWNHVHp1d3lROWc4UkdLdnRfQURtS05sUGVXZnE4M1YzWTFtUkY1ZnZyWjUyWXZxRklDZ1NPT1FfeE5oUjdtV3B30gHzAUFVX3lxTE9Qa2kwRGZ5OEYtZFlTRWZtTTlkOVBvb0tOOWIzUUMxZnpncm1nQVhvR0FfYXZuS1gtVy1hdzZ1MXFDTnI3aC1tV3QzVU94TlNrQkpHQWltcVZiZDJiaWdiTXRJVHNRS1RqVEhOR29OakJaUWNuV0xidnQ2NTVNZ2tSdVd4WmI1UG1DSlNGaEQzU3Eza01yWGFMODZTWjJIM0gwOWZmOVBHdkV1WmVaMUROS3lxVTFPenVaVjdXM2N6NnNoSHotNDg5MnRnVUl3QjVNWkt2ZmF3MU96Znd0ZmZvT1JDUURuNEYwQml1eXhmR1huaw?oc=5",
-     "when": "30 Nov"
+     "title": "Integris Medtech IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wV3FDbmhidUJkOTIycWx0UW5TV0pFcHhQc05feFN0bnJrb3pTZkFHMTltbVdDY1hMbWNRZG9WSDJlV1F2a1dRSDlRSzJVOGdxRFktUWw4R1UwRXUwR3NYZG9JemhQOEJrUFdfa3BqbzE?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
@@ -141,6 +203,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Swiggy Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Swiggy Limited IPO, GMP, Details, Price, And Review IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kQXBpNllCRUg2d0hwS1RjVHZXWlBRWFNYZVNMb281VjlZbGJLX0N3Yk5VZFpNV00wR2JLSjJIV01HUmtvUE9lbWVNZ2d2b0VmQmRtOXVqN2ZRZXdsR2NXZ1hBOGVkQjhPQ0pGRQ?oc=5",
+     "when": "01 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Tmc Transformers",
    "status": "upcoming",
    "sme": false,
@@ -155,44 +236,6 @@
      "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
      "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Incred Holdings",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Incred Holdings IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MdmdWZHFQUnoyajBNT1pEbWRaZ1ptU043TTNLM3hhUXFlZnBIallkblNqNGNya28yWE5MaGx1NUNXbDFFRGo2WmRhWW8wTGw1SmlfaEhxZkJDWVRKSXNpemFzaw?oc=5",
-     "when": "04 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Encube Ethicals",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
-     "when": "01 Dec"
     }
    ],
    "score": 50,
