@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T10:23:07+00:00",
- "updatedIST": "04 Dec 2026, 03:53 PM IST",
+ "updatedAt": "2026-12-04T13:49:12+00:00",
+ "updatedIST": "04 Dec 2026, 07:19 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -31,13 +31,13 @@
    "chg30Pct": -4.2
   },
   "brent": {
-   "last": 90.95,
+   "last": 87.93,
    "prev": 92.94,
-   "chgPct": -2.14,
+   "chgPct": -5.39,
    "high52": 118.35,
    "low52": 58.92,
-   "offHighPct": -23.15,
-   "chg30Pct": -3.88
+   "offHighPct": -25.7,
+   "chg30Pct": -7.07
   },
   "usdinr": {
    "last": 92.97,
@@ -49,33 +49,26 @@
    "chg30Pct": -1.64
   },
   "gold": {
-   "last": 119303.91,
+   "last": 121447.72,
    "prev": 122858.46,
-   "chgPct": -2.89,
+   "chgPct": -1.15,
    "high52": 173277.05,
    "low52": 114534.1,
-   "offHighPct": -31.15,
-   "chg30Pct": -10.1,
-   "usdOz": 3661.8
+   "offHighPct": -29.91,
+   "chg30Pct": -8.48,
+   "usdOz": 3727.6
   },
   "silver": {
-   "last": 141383.84,
+   "last": 146808.52,
    "prev": 149630.0,
-   "chgPct": -5.51,
+   "chgPct": -1.89,
    "high52": 374938.4,
    "low52": 130492.11,
-   "offHighPct": -62.29,
-   "chg30Pct": -16.74,
-   "usdOz": 43.4
+   "offHighPct": -60.84,
+   "chg30Pct": -13.55,
+   "usdOz": 45.06
   }
  },
- "alerts": [
-  {
-   "id": "gold-move-20261204",
-   "level": "tip",
-   "title": "Gold fell 2.9% today",
-   "body": "Keep buying only your monthly gold SIP. No lumpsum."
-  }
- ],
+ "alerts": [],
  "note": "Gold/silver = international price × USD/INR × India duty+GST factor (estimate). Jeweller rates differ by city and making charges."
 }

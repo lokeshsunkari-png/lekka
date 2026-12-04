@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T10:23:08+00:00",
- "updatedIST": "04 Dec 2026, 03:53 PM IST",
+ "updatedAt": "2026-12-04T13:49:12+00:00",
+ "updatedIST": "04 Dec 2026, 07:19 PM IST",
  "ipos": [
   {
    "name": "Matangi Rubber Limited",
@@ -155,6 +155,25 @@
      "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
      "when": "03 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Incred Holdings",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Incred Holdings IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MdmdWZHFQUnoyajBNT1pEbWRaZ1ptU043TTNLM3hhUXFlZnBIallkblNqNGNya28yWE5MaGx1NUNXbDFFRGo2WmRhWW8wTGw1SmlfaEhxZkJDWVRKSXNpemFzaw?oc=5",
+     "when": "04 Dec"
     }
    ],
    "score": 50,
