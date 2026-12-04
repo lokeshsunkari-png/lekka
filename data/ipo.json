@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T03:39:02+00:00",
- "updatedIST": "04 Dec 2026, 09:09 AM IST",
+ "updatedAt": "2026-12-04T10:23:08+00:00",
+ "updatedIST": "04 Dec 2026, 03:53 PM IST",
  "ipos": [
   {
    "name": "Matangi Rubber Limited",
@@ -22,44 +22,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Airpro Technology",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Airpro Technology IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTUdodFRhU2V4cloydUk5YWE2UzJ3T1RhRzE1S1hobDlUbGlveXZvYUJTd1FuMDVDQXQzRmplQTBPZ0ZJRDlIUGVpY1ZxaDdsSHFmQ0tDSGRER0ppQUNz?oc=5",
-     "when": "27 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "India leads global",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakF0Vko0dHdMNXU1bDNqOTYzSVp0ZnkyMWVSTTllUERUbHdtQ1R2TlZQci1Ucl9tM1paTDRBaklFR09qR1paYjBJcThoT2tiTl9YTkJ6RXNGcURZXzdWTVVzWTBzWGtKZWlON0RFc1dJX095MF9DamQ3Ulh2c1A4MklGTk1LZmE5QVJlM3JzcGd0Y3JwaFZSMllfRldFcGNfMHFXdV94cTZTeWQ0NWNHVHp1d3lROWc4UkdLdnRfQURtS05sUGVXZnE4M1YzWTFtUkY1ZnZyWjUyWXZxRklDZ1NPT1FfeE5oUjdtV3B30gHzAUFVX3lxTE9Qa2kwRGZ5OEYtZFlTRWZtTTlkOVBvb0tOOWIzUUMxZnpncm1nQVhvR0FfYXZuS1gtVy1hdzZ1MXFDTnI3aC1tV3QzVU94TlNrQkpHQWltcVZiZDJiaWdiTXRJVHNRS1RqVEhOR29OakJaUWNuV0xidnQ2NTVNZ2tSdVd4WmI1UG1DSlNGaEQzU3Eza01yWGFMODZTWjJIM0gwOWZmOVBHdkV1WmVaMUROS3lxVTFPenVaVjdXM2N6NnNoSHotNDg5MnRnVUl3QjVNWkt2ZmF3MU96Znd0ZmZvT1JDUURuNEYwQml1eXhmR1huaw?oc=5",
-     "when": "30 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Marco Cables & Conductors",
    "status": "upcoming",
    "sme": false,
@@ -69,6 +31,25 @@
      "title": "Marco Cables & Conductors IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mV19iY20zenVaczY1WHlPQUpWeTVvVzJmYlozRVF3U1FxLW9paW5SeDJ6NVV3dHo0ampOcV9RWlVONVNDMUtfdTQtTHNuTzFYc2tfOXBfZE14blVwODFZY1QwSU1qM3c?oc=5",
      "when": "01 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Italian Edibles",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Italian Edibles IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YUUNHNThwQ3cyM0JhRDlhbUQyRmJQaW5yeHJqN2xod0xtcWJCRnYxY3ZMTlh5YlF0Q21DME92LXhlT1liUElBeFc1ZEd4andERURmQ1dfZXl0bVhK?oc=5",
+     "when": "28 Nov"
     }
    ],
    "score": 50,
@@ -112,6 +93,25 @@
      "title": "Yogiraj Powertech IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vRGJFV3pvNWM4QmltYjh4bV9IWVg0WnFjUGh4Um0yLTBTVjhGbjF2ekFHeEViMWZ2ZVpveTBkV0FBREF5dUR0TTMwb28xWndqanIxVWdLdmR6bGdmUVNmMWV2ZTVnbVJ1dGI3d0d2eHMtZw?oc=5",
      "when": "03 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "India leads global",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakF0Vko0dHdMNXU1bDNqOTYzSVp0ZnkyMWVSTTllUERUbHdtQ1R2TlZQci1Ucl9tM1paTDRBaklFR09qR1paYjBJcThoT2tiTl9YTkJ6RXNGcURZXzdWTVVzWTBzWGtKZWlON0RFc1dJX095MF9DamQ3Ulh2c1A4MklGTk1LZmE5QVJlM3JzcGd0Y3JwaFZSMllfRldFcGNfMHFXdV94cTZTeWQ0NWNHVHp1d3lROWc4UkdLdnRfQURtS05sUGVXZnE4M1YzWTFtUkY1ZnZyWjUyWXZxRklDZ1NPT1FfeE5oUjdtV3B30gHzAUFVX3lxTE9Qa2kwRGZ5OEYtZFlTRWZtTTlkOVBvb0tOOWIzUUMxZnpncm1nQVhvR0FfYXZuS1gtVy1hdzZ1MXFDTnI3aC1tV3QzVU94TlNrQkpHQWltcVZiZDJiaWdiTXRJVHNRS1RqVEhOR29OakJaUWNuV0xidnQ2NTVNZ2tSdVd4WmI1UG1DSlNGaEQzU3Eza01yWGFMODZTWjJIM0gwOWZmOVBHdkV1WmVaMUROS3lxVTFPenVaVjdXM2N6NnNoSHotNDg5MnRnVUl3QjVNWkt2ZmF3MU96Znd0ZmZvT1JDUURuNEYwQml1eXhmR1huaw?oc=5",
+     "when": "30 Nov"
     }
    ],
    "score": 50,
