@@ -1,55 +1,17 @@
 {
- "updatedAt": "2026-12-05T01:58:31+00:00",
- "updatedIST": "05 Dec 2026, 07:28 AM IST",
+ "updatedAt": "2026-12-05T10:57:34+00:00",
+ "updatedIST": "05 Dec 2026, 04:27 PM IST",
  "ipos": [
   {
-   "name": "Foodlink F&B Holdings",
-   "status": "upcoming",
+   "name": "TMC Transformers",
+   "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Foodlink F&B Holdings IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53ZDBlc1A2Z0dyV2k4aFgyN2RjZjRmdjl1bHpIcVJFVEZYTHBKZ2ZySmlaZ1FTWER6LTZhSFdLanlIUHlsVXZBaWFnaFVZTWNrUHRaaElEWHprNUNDLWJqSHdPMGx4MlBHZXFUUnliM0Jfdw?oc=5",
-     "when": "30 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Swara Baby Products Ltd.",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Swara Baby Products Ltd. IPO: ₹799.88 Crore Mainboard Issue Opens December 2, 2026 - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHhvcWVjblNzT3VzVGpWeVBHR1VkQW5oM2NtN3lRQ0RvNGhPLW1LNEw3X2Uwc2cxVjFNckZiX043NWtSUkI3S1hieTAyTDNqWl8tUzRVTW50eWpXWVNFYTdQNnl6LUFDMzBJODd3bGNxVHNpS1ZwX0c1Qm16OGk5T3J6OFd2YkFvYWVBTWFZMm5XbmVSNzQ4ZzQ2THN5Nm5NeGZ1MDJidkY?oc=5",
-     "when": "28 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Marco Cables & Conductors",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Marco Cables & Conductors IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mV19iY20zenVaczY1WHlPQUpWeTVvVzJmYlozRVF3U1FxLW9paW5SeDJ6NVV3dHo0ampOcV9RWlVONVNDMUtfdTQtTHNuTzFYc2tfOXBfZE14blVwODFZY1QwSU1qM3c?oc=5",
-     "when": "01 Dec"
+     "title": "TMC Transformers IPO Day 1 Subscription 4 Dec 2026 - Univest",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hBVjBjaXNUQVRQVmRkZGRoM2lxa2FBQU5zVm4xamhkUjFNanZRR0w5U1RSTVcyU1BwbmtkblB2S2dTVlBEUXRvZVZaOXJTcXlGRk5HV3F5d1JQZWVWQW9oME9CNWxaNzI5NlRVbHlnUGx4V2NCVzkyT1hIRkdMN3M3aXNSMlJIbU9STjlCNEhycm9HS056NkNYWnZIZGo5V3c?oc=5",
+     "when": "04 Dec"
     }
    ],
    "score": 50,
@@ -79,15 +41,53 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Italian Edibles",
+   "name": "Marco Cables & Conductors",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Italian Edibles IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YUUNHNThwQ3cyM0JhRDlhbUQyRmJQaW5yeHJqN2xod0xtcWJCRnYxY3ZMTlh5YlF0Q21DME92LXhlT1liUElBeFc1ZEd4andERURmQ1dfZXl0bVhK?oc=5",
-     "when": "28 Nov"
+     "title": "Marco Cables & Conductors IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mV19iY20zenVaczY1WHlPQUpWeTVvVzJmYlozRVF3U1FxLW9paW5SeDJ6NVV3dHo0ampOcV9RWlVONVNDMUtfdTQtTHNuTzFYc2tfOXBfZE14blVwODFZY1QwSU1qM3c?oc=5",
+     "when": "01 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "India leads global",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakF0Vko0dHdMNXU1bDNqOTYzSVp0ZnkyMWVSTTllUERUbHdtQ1R2TlZQci1Ucl9tM1paTDRBaklFR09qR1paYjBJcThoT2tiTl9YTkJ6RXNGcURZXzdWTVVzWTBzWGtKZWlON0RFc1dJX095MF9DamQ3Ulh2c1A4MklGTk1LZmE5QVJlM3JzcGd0Y3JwaFZSMllfRldFcGNfMHFXdV94cTZTeWQ0NWNHVHp1d3lROWc4UkdLdnRfQURtS05sUGVXZnE4M1YzWTFtUkY1ZnZyWjUyWXZxRklDZ1NPT1FfeE5oUjdtV3B30gHzAUFVX3lxTE9Qa2kwRGZ5OEYtZFlTRWZtTTlkOVBvb0tOOWIzUUMxZnpncm1nQVhvR0FfYXZuS1gtVy1hdzZ1MXFDTnI3aC1tV3QzVU94TlNrQkpHQWltcVZiZDJiaWdiTXRJVHNRS1RqVEhOR29OakJaUWNuV0xidnQ2NTVNZ2tSdVd4WmI1UG1DSlNGaEQzU3Eza01yWGFMODZTWjJIM0gwOWZmOVBHdkV1WmVaMUROS3lxVTFPenVaVjdXM2N6NnNoSHotNDg5MnRnVUl3QjVNWkt2ZmF3MU96Znd0ZmZvT1JDUURuNEYwQml1eXhmR1huaw?oc=5",
+     "when": "30 Nov"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Inox India",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Inox India IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iZWZlWDZqUi1KRWRIamV0VUIyRkVGODNaZ0hwMVFFQkJwVG1KOXdoelNaeVZpMTk3UmhRN1NlNm1HOG45eEYydW1BZlpkVE5B?oc=5",
+     "when": "30 Nov"
     }
    ],
    "score": 50,
@@ -165,6 +165,30 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Incred Holdings",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Incred Holdings IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSZVpFdTNWd01KT2tlQXZQY1RJeVVkUzJZZ3pyV1JheWl2ejZXOUxtcS1Gb3JmRVg2NDFaVWVuLVN0UjAzVk05REkwVHhxU08tQUtjdnpHdUlZaDF1LXlWLS1PaVFXeUw5U0ZrVGVqSQ?oc=5",
+     "when": "05 Dec"
+    },
+    {
+     "title": "Incred Holdings IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DRXVWaEJvTGlvWUVOampVc3pBT1JiNV91NXBKUDJtWVV3SjFITGZBa0V4WGYzSFB0Y25NdUlINkwtY2pyT3pLbEtPRmVTZDdGVjhkVlhkRzJoVGsxLUdHdWwwQkZUZFdhODRlbzNld3hwY3dwYWsxVGdXYw?oc=5",
+     "when": "05 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Cloud Interiors",
    "status": "upcoming",
    "sme": false,
@@ -216,25 +240,6 @@
     {
      "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
-     "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Encube Ethicals",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
      "when": "03 Dec"
     }
    ],
