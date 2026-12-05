@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-04T19:21:46+00:00",
- "updatedIST": "05 Dec 2026, 12:51 AM IST",
+ "updatedAt": "2026-12-05T01:58:31+00:00",
+ "updatedIST": "05 Dec 2026, 07:28 AM IST",
  "ipos": [
+  {
+   "name": "Foodlink F&B Holdings",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Foodlink F&B Holdings IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53ZDBlc1A2Z0dyV2k4aFgyN2RjZjRmdjl1bHpIcVJFVEZYTHBKZ2ZySmlaZ1FTWER6LTZhSFdLanlIUHlsVXZBaWFnaFVZTWNrUHRaaElEWHprNUNDLWJqSHdPMGx4MlBHZXFUUnliM0Jfdw?oc=5",
+     "when": "30 Nov"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
   {
    "name": "Swara Baby Products Ltd.",
    "status": "upcoming",
@@ -79,25 +98,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "India leads global",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakF0Vko0dHdMNXU1bDNqOTYzSVp0ZnkyMWVSTTllUERUbHdtQ1R2TlZQci1Ucl9tM1paTDRBaklFR09qR1paYjBJcThoT2tiTl9YTkJ6RXNGcURZXzdWTVVzWTBzWGtKZWlON0RFc1dJX095MF9DamQ3Ulh2c1A4MklGTk1LZmE5QVJlM3JzcGd0Y3JwaFZSMllfRldFcGNfMHFXdV94cTZTeWQ0NWNHVHp1d3lROWc4UkdLdnRfQURtS05sUGVXZnE4M1YzWTFtUkY1ZnZyWjUyWXZxRklDZ1NPT1FfeE5oUjdtV3B30gHzAUFVX3lxTE9Qa2kwRGZ5OEYtZFlTRWZtTTlkOVBvb0tOOWIzUUMxZnpncm1nQVhvR0FfYXZuS1gtVy1hdzZ1MXFDTnI3aC1tV3QzVU94TlNrQkpHQWltcVZiZDJiaWdiTXRJVHNRS1RqVEhOR29OakJaUWNuV0xidnQ2NTVNZ2tSdVd4WmI1UG1DSlNGaEQzU3Eza01yWGFMODZTWjJIM0gwOWZmOVBHdkV1WmVaMUROS3lxVTFPenVaVjdXM2N6NnNoSHotNDg5MnRnVUl3QjVNWkt2ZmF3MU96Znd0ZmZvT1JDUURuNEYwQml1eXhmR1huaw?oc=5",
-     "when": "30 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "InCred Holdings",
    "status": "upcoming",
    "sme": false,
@@ -165,25 +165,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Integris Medtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Integris Medtech IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wV3FDbmhidUJkOTIycWx0UW5TV0pFcHhQc05feFN0bnJrb3pTZkFHMTltbVdDY1hMbWNRZG9WSDJlV1F2a1dRSDlRSzJVOGdxRFktUWw4R1UwRXUwR3NYZG9JemhQOEJrUFdfa3BqbzE?oc=5",
-     "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Cloud Interiors",
    "status": "upcoming",
    "sme": false,
@@ -235,6 +216,25 @@
     {
      "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
+     "when": "03 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Encube Ethicals",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
      "when": "03 Dec"
     }
    ],
