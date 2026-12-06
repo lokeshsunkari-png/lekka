@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T19:25:29+00:00",
- "updatedIST": "06 Dec 2026, 12:55 AM IST",
+ "updatedAt": "2026-12-06T01:49:13+00:00",
+ "updatedIST": "06 Dec 2026, 07:19 AM IST",
  "ipos": [
   {
    "name": "TMC Transformers",
@@ -12,6 +12,25 @@
      "title": "TMC Transformers IPO Day 1 Subscription 4 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hBVjBjaXNUQVRQVmRkZGRoM2lxa2FBQU5zVm4xamhkUjFNanZRR0w5U1RSTVcyU1BwbmtkblB2S2dTVlBEUXRvZVZaOXJTcXlGRk5HV3F5d1JQZWVWQW9oME9CNWxaNzI5NlRVbHlnUGx4V2NCVzkyT1hIRkdMN3M3aXNSMlJIbU9STjlCNEhycm9HS056NkNYWnZIZGo5V3c?oc=5",
      "when": "04 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Foodlink F&B Holdings",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Foodlink F&B Holdings IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53ZDBlc1A2Z0dyV2k4aFgyN2RjZjRmdjl1bHpIcVJFVEZYTHBKZ2ZySmlaZ1FTWER6LTZhSFdLanlIUHlsVXZBaWFnaFVZTWNrUHRaaElEWHprNUNDLWJqSHdPMGx4MlBHZXFUUnliM0Jfdw?oc=5",
+     "when": "30 Nov"
     }
    ],
    "score": 50,
@@ -170,25 +189,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Cloud Interiors",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Cloud Interiors IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTl9lY1RaeG1TRjZmcXltOEFfREwwcUh1SF9mVkVJazdGLUpuczJSY1dObE91RHlTOS02XzlnQlIwUGlpeDRSM2tmT05CU3F5bzRLMlhYd0NPeUZHbGVXaGpUM040QjVuLW44TGVwOA?oc=5",
-     "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Swiggy Limited",
    "status": "upcoming",
    "sme": false,
@@ -208,19 +208,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Tmc Transformers",
+   "name": "Encube Ethicals",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Tmc Transformers IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00TzVKWFBNRFFic3lubndYdlFmRXBBOE5idzRJbmdzT2pBZ0k3Sm40RnFONGcwbVZjWnVMRGkwa05JVUoxRnBzMk94Y1hBZ20tNUNzYWhDeUREVDRUYTVPYWVEdjBIVGRPMkVuaG5raDY?oc=5",
-     "when": "03 Dec"
-    },
-    {
-     "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
+     "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
      "when": "03 Dec"
     }
    ],
@@ -232,15 +227,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Encube Ethicals",
+   "name": "IndiQube Spaces",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
-     "when": "03 Dec"
+     "title": "IndiQube Spaces IPO Review: All You Need to Know - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GcHJtb01qRnA4MUhRR05DdUFzZ20zQnBCbUNCNGFhV09oQ0syR2pfTFVsVW1UMGFHdVhZM1daLWx5WlE5VzJYZXJWbTRwemxzVUhrN3ZCSHZXOG5FVndBZkdRSHJRZnFOUUZQTWFlS2d5WE9SVEdlNkpmVQ?oc=5",
+     "when": "05 Dec"
     }
    ],
    "score": 50,
