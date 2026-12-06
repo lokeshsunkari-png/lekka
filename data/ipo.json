@@ -1,64 +1,7 @@
 {
- "updatedAt": "2026-12-06T10:38:08+00:00",
- "updatedIST": "06 Dec 2026, 04:08 PM IST",
+ "updatedAt": "2026-12-06T19:25:51+00:00",
+ "updatedIST": "07 Dec 2026, 12:55 AM IST",
  "ipos": [
-  {
-   "name": "TMC Transformers",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "TMC Transformers IPO Day 1 Subscription 4 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hBVjBjaXNUQVRQVmRkZGRoM2lxa2FBQU5zVm4xamhkUjFNanZRR0w5U1RSTVcyU1BwbmtkblB2S2dTVlBEUXRvZVZaOXJTcXlGRk5HV3F5d1JQZWVWQW9oME9CNWxaNzI5NlRVbHlnUGx4V2NCVzkyT1hIRkdMN3M3aXNSMlJIbU9STjlCNEhycm9HS056NkNYWnZIZGo5V3c?oc=5",
-     "when": "04 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Monomark Engineering",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Monomark Engineering IPO subscribed over 30x on Day 2; NII, retail investor demand soars - The Financial Express",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRkxuNWVVMGoyUlM2OHJZNUdGZ2dITnowUGIxZzFPTWY2T2d0STBMeHFJSktXcXExSkNCMloxZjJyQlowaWU2a2NNSTZ5dFNZNDJKTEFqNzd1ZlhBMlhpS0dlWmJTVnFHN3lvc3Y1UjV6Tm1JZkNzR1NXZ1pld1BjZnVxRldnRWJDRERKenhCbjNRcTlyeFVjaVRHRlJ5ckF5bkZ1dHNQaE0ydFRkSHBfdUpHd3VNcDUxR0E5MmpYNXgxZ2JsdVlLMDlXcDVXOGpL0gHXAUFVX3lxTFBKUHJHYlNuOWxaU2lWdGRvZWtJV2ZfNTlmZTlpVVBSSDNDUTdzRl9NdkNWUUw0WkxnU3o0eERwQmo4a21nWlB3c194aTR6eFBxVTZydC1STkU2MnRHazhoTlpiX1prTHhNUkFubnhhMXRMSko5a25iVTJwQ2g4YldpZ1VYdlJIYXExWVNFQTdpN1dGVjVTaDNGdGx5ZHJKV0F0cThqOC1ETmxYQS1IUlNUUVo1dXNNMEdaWE9IUVh2MjBwQWRpZjJtVHpQYjZFNDhjTmhxZ3NB?oc=5",
-     "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Foodlink F&B Holdings",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Foodlink F&B Holdings IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53ZDBlc1A2Z0dyV2k4aFgyN2RjZjRmdjl1bHpIcVJFVEZYTHBKZ2ZySmlaZ1FTWER6LTZhSFdLanlIUHlsVXZBaWFnaFVZTWNrUHRaaElEWHprNUNDLWJqSHdPMGx4MlBHZXFUUnliM0Jfdw?oc=5",
-     "when": "30 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
   {
    "name": "Matangi Rubber Limited",
    "status": "upcoming",
@@ -79,34 +22,25 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Marco Cables & Conductors",
+   "name": "Tmc Transformers",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Marco Cables & Conductors IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mV19iY20zenVaczY1WHlPQUpWeTVvVzJmYlozRVF3U1FxLW9paW5SeDJ6NVV3dHo0ampOcV9RWlVONVNDMUtfdTQtTHNuTzFYc2tfOXBfZE14blVwODFZY1QwSU1qM3c?oc=5",
-     "when": "01 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Transvoy Logistics India",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Transvoy Logistics India IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZRnNzMmtzTktjVHc0QVB5Z04tSUozOGt1T0tYb2FEWGNBYjA5WWRJNlpXUWxWYTZXZXF3c2l4eG9WNG9NZVVaek9pWVNOQk55anZtVEJtdlRxaEhwUV8tVEFnUQ?oc=5",
+     "title": "Tmc Transformers IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nc2VibzRsSDlxNVkwTlNvVEROMWQzblBvVzFjWkdmREtQSmQzQTV5aHBEakNjcDBPbDVqZkJBRThWQWtOdDIycXpnUUtFRXJRcFVYaFZIdTY?oc=5",
      "when": "04 Dec"
+    },
+    {
+     "title": "Tmc Transformers IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00TzVKWFBNRFFic3lubndYdlFmRXBBOE5idzRJbmdzT2pBZ0k3Sm40RnFONGcwbVZjWnVMRGkwa05JVUoxRnBzMk94Y1hBZ20tNUNzYWhDeUREVDRUYTVPYWVEdjBIVGRPMkVuaG5raDY?oc=5",
+     "when": "03 Dec"
+    },
+    {
+     "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
@@ -227,6 +161,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Prasol Chemicals",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Prasol Chemicals IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uRDBhU3ktUWdlQ3d2RnFQMXpBdlhFOVNMQ01CQmRCcUJMTjlJOE9BV0l6cExRUXF4T0F6ZXV5ZVg3ek9CVkN5US01SUNGX05yMm1RUnQtNk15anRoaldUYUd6WXQ2UXJhYk9BN25ZQzg?oc=5",
+     "when": "05 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Encube Ethicals",
    "status": "upcoming",
    "sme": false,
@@ -236,6 +189,63 @@
      "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
      "when": "03 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Ola Electric Mobility Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Ola Electric Mobility Limited IPO And Its GMP IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSTVxVG9XLWw0RGd0T2cxSGl5ZEhaUlktWDB0R3p2MUpWSF9Yb0VtT1E2UTZUMFV1RVJlek9MbDFKY0t3X3ZCYjltYjl5dkwyR2ZfNWk0VEZmemIyeUhXMndSNkNzeU44Ty13Njc2SmQwemZ0dVhvT2d3b0ZtMEdyeg?oc=5",
+     "when": "06 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Hindustan Coca-Cola Holdings",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Hindustan Coca-Cola Holdings IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYWXBPSHFWS21pY19Gby1wR0QxMm5sMFJWVlBrQTJrRzlXMkFXYldxM3JtNWNzVTNsRTZzUERqTUIzVDJvSkFpRThqLTRmUmhhOXUyellpMEc1UzhaVnhGRGZ0ejF1NkdIZWljLWpuMm5pNXUy?oc=5",
+     "when": "01 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Resourceful Automobile Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Resourceful Automobile Limited IPO And Its GMP IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOU9abUJCa0xxZy1YT1FKbTNnNk9DTk5pUE5JdGliNlZuZVBMMzFFS0k0dEFxS0g4TF81Wkc0UmF3RTQ0YkFVcUVNY0QxV2RpenBKR29ndEhxYks3SHdKUnJuWUt5UUdwZi16andCQlVuWGhvcDk2ZkRYYkRnMXViN1dn?oc=5",
+     "when": "06 Dec"
     }
    ],
    "score": 50,
