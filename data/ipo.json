@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T01:49:13+00:00",
- "updatedIST": "06 Dec 2026, 07:19 AM IST",
+ "updatedAt": "2026-12-06T10:38:08+00:00",
+ "updatedIST": "06 Dec 2026, 04:08 PM IST",
  "ipos": [
   {
    "name": "TMC Transformers",
@@ -12,6 +12,25 @@
      "title": "TMC Transformers IPO Day 1 Subscription 4 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hBVjBjaXNUQVRQVmRkZGRoM2lxa2FBQU5zVm4xamhkUjFNanZRR0w5U1RSTVcyU1BwbmtkblB2S2dTVlBEUXRvZVZaOXJTcXlGRk5HV3F5d1JQZWVWQW9oME9CNWxaNzI5NlRVbHlnUGx4V2NCVzkyT1hIRkdMN3M3aXNSMlJIbU9STjlCNEhycm9HS056NkNYWnZIZGo5V3c?oc=5",
      "when": "04 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Monomark Engineering",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Monomark Engineering IPO subscribed over 30x on Day 2; NII, retail investor demand soars - The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRkxuNWVVMGoyUlM2OHJZNUdGZ2dITnowUGIxZzFPTWY2T2d0STBMeHFJSktXcXExSkNCMloxZjJyQlowaWU2a2NNSTZ5dFNZNDJKTEFqNzd1ZlhBMlhpS0dlWmJTVnFHN3lvc3Y1UjV6Tm1JZkNzR1NXZ1pld1BjZnVxRldnRWJDRERKenhCbjNRcTlyeFVjaVRHRlJ5ckF5bkZ1dHNQaE0ydFRkSHBfdUpHd3VNcDUxR0E5MmpYNXgxZ2JsdVlLMDlXcDVXOGpL0gHXAUFVX3lxTFBKUHJHYlNuOWxaU2lWdGRvZWtJV2ZfNTlmZTlpVVBSSDNDUTdzRl9NdkNWUUw0WkxnU3o0eERwQmo4a21nWlB3c194aTR6eFBxVTZydC1STkU2MnRHazhoTlpiX1prTHhNUkFubnhhMXRMSko5a25iVTJwQ2g4YldpZ1VYdlJIYXExWVNFQTdpN1dGVjVTaDNGdGx5ZHJKV0F0cThqOC1ETmxYQS1IUlNUUVo1dXNNMEdaWE9IUVh2MjBwQWRpZjJtVHpQYjZFNDhjTmhxZ3NB?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
@@ -79,15 +98,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Inox India",
+   "name": "Transvoy Logistics India",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Inox India IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iZWZlWDZqUi1KRWRIamV0VUIyRkVGODNaZ0hwMVFFQkJwVG1KOXdoelNaeVZpMTk3UmhRN1NlNm1HOG45eEYydW1BZlpkVE5B?oc=5",
-     "when": "30 Nov"
+     "title": "Transvoy Logistics India IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZRnNzMmtzTktjVHc0QVB5Z04tSUozOGt1T0tYb2FEWGNBYjA5WWRJNlpXUWxWYTZXZXF3c2l4eG9WNG9NZVVaek9pWVNOQk55anZtVEJtdlRxaEhwUV8tVEFnUQ?oc=5",
+     "when": "04 Dec"
     }
    ],
    "score": 50,
@@ -146,25 +165,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "India leads global",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakF0Vko0dHdMNXU1bDNqOTYzSVp0ZnkyMWVSTTllUERUbHdtQ1R2TlZQci1Ucl9tM1paTDRBaklFR09qR1paYjBJcThoT2tiTl9YTkJ6RXNGcURZXzdWTVVzWTBzWGtKZWlON0RFc1dJX095MF9DamQ3Ulh2c1A4MklGTk1LZmE5QVJlM3JzcGd0Y3JwaFZSMllfRldFcGNfMHFXdV94cTZTeWQ0NWNHVHp1d3lROWc4UkdLdnRfQURtS05sUGVXZnE4M1YzWTFtUkY1ZnZyWjUyWXZxRklDZ1NPT1FfeE5oUjdtV3B30gHzAUFVX3lxTE9Qa2kwRGZ5OEYtZFlTRWZtTTlkOVBvb0tOOWIzUUMxZnpncm1nQVhvR0FfYXZuS1gtVy1hdzZ1MXFDTnI3aC1tV3QzVU94TlNrQkpHQWltcVZiZDJiaWdiTXRJVHNRS1RqVEhOR29OakJaUWNuV0xidnQ2NTVNZ2tSdVd4WmI1UG1DSlNGaEQzU3Eza01yWGFMODZTWjJIM0gwOWZmOVBHdkV1WmVaMUROS3lxVTFPenVaVjdXM2N6NnNoSHotNDg5MnRnVUl3QjVNWkt2ZmF3MU96Znd0ZmZvT1JDUURuNEYwQml1eXhmR1huaw?oc=5",
-     "when": "30 Nov"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Incred Holdings",
    "status": "upcoming",
    "sme": false,
@@ -179,6 +179,25 @@
      "title": "Incred Holdings IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DRXVWaEJvTGlvWUVOampVc3pBT1JiNV91NXBKUDJtWVV3SjFITGZBa0V4WGYzSFB0Y25NdUlINkwtY2pyT3pLbEtPRmVTZDdGVjhkVlhkRzJoVGsxLUdHdWwwQkZUZFdhODRlbzNld3hwY3dwYWsxVGdXYw?oc=5",
      "when": "05 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Cloud Interiors",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Cloud Interiors IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTl9lY1RaeG1TRjZmcXltOEFfREwwcUh1SF9mVkVJazdGLUpuczJSY1dObE91RHlTOS02XzlnQlIwUGlpeDRSM2tmT05CU3F5bzRLMlhYd0NPeUZHbGVXaGpUM040QjVuLW44TGVwOA?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
@@ -217,25 +236,6 @@
      "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
      "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "IndiQube Spaces",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "IndiQube Spaces IPO Review: All You Need to Know - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GcHJtb01qRnA4MUhRR05DdUFzZ20zQnBCbUNCNGFhV09oQ0syR2pfTFVsVW1UMGFHdVhZM1daLWx5WlE5VzJYZXJWbTRwemxzVUhrN3ZCSHZXOG5FVndBZkdRSHJRZnFOUUZQTWFlS2d5WE9SVEdlNkpmVQ?oc=5",
-     "when": "05 Dec"
     }
    ],
    "score": 50,
