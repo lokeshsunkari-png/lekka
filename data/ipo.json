@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T11:49:50+00:00",
- "updatedIST": "07 Dec 2026, 05:19 PM IST",
+ "updatedAt": "2026-12-07T12:15:46+00:00",
+ "updatedIST": "07 Dec 2026, 05:45 PM IST",
  "ipos": [
   {
    "name": "OYO Parent PRISM Sets Lowest-Priced Mainboard",
@@ -129,25 +129,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Travelstack Tech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Travelstack Tech IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVWZoY3FjUHJNcmt6SzVOM1NPTW1SdWZzVnNabjBWc3NXekpjRXEteGZPbjU3NWEtb0NraUJpajdubHZ1bXB0WS1iZXpXdTgtUjdqMFlYNFlFVFMyWUtkcjRFRGhQQXBhbXplZUp0cmM?oc=5",
-     "when": "04 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "A-One Steels India",
    "status": "upcoming",
    "sme": false,
@@ -205,6 +186,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Prasol Chemicals",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Prasol Chemicals IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uRDBhU3ktUWdlQ3d2RnFQMXpBdlhFOVNMQ01CQmRCcUJMTjlJOE9BV0l6cExRUXF4T0F6ZXV5ZVg3ek9CVkN5US01SUNGX05yMm1RUnQtNk15anRoaldUYUd6WXQ2UXJhYk9BN25ZQzg?oc=5",
+     "when": "05 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Tmc Transformers",
    "status": "upcoming",
    "sme": false,
@@ -229,15 +229,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Prasol Chemicals",
+   "name": "Encube Ethicals",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Prasol Chemicals IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uRDBhU3ktUWdlQ3d2RnFQMXpBdlhFOVNMQ01CQmRCcUJMTjlJOE9BV0l6cExRUXF4T0F6ZXV5ZVg3ek9CVkN5US01SUNGX05yMm1RUnQtNk15anRoaldUYUd6WXQ2UXJhYk9BN25ZQzg?oc=5",
-     "when": "05 Dec"
+     "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
