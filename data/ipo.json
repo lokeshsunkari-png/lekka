@@ -1,31 +1,7 @@
 {
- "updatedAt": "2026-12-08T13:44:23+00:00",
- "updatedIST": "08 Dec 2026, 07:14 PM IST",
+ "updatedAt": "2026-12-08T14:43:01+00:00",
+ "updatedIST": "08 Dec 2026, 08:13 PM IST",
  "ipos": [
-  {
-   "name": "Oyo parent to be lowest priced mainboard",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHA3TnBzYl93SnlMdDZ1SU5xaFIwRzhVYVhrMGJ1TVJ2akhZekFqQlZnbzhmTVZ6X3M4QlZ5alRFR19UVXptZ0d6X0dFMU5fUERCUmsyWEhraW5CZG5DRUw3MlNOQXozOUVleXRmRXZOZnRmdDJRdm10Y3RpTnA0bS02UGVmQWRkODRaTnh0MjhnRDlMYlBlX2haTTlWbTF6UGRiaXloRnhFVTVXb3ptaHA0alZoUWVJWi1xd3FzVmtWb1RZeEVB?oc=5",
-     "when": "07 Dec"
-    },
-    {
-     "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price - BusinessLine",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONGw4SUh4NGlLSDhZcHkyUUJaT1RhOTUtTmJzZ2RZRmhqQXV0MkJrR1ZPZXB0YWl6MGxuNjdzUkJQcGFUcENnZ09iaG0wSWFsZkRGclV5X0Rja2xjaXRtTDVFejJ2MGJqMmowcVI0cDBrN1FSVFQ0SjU3SjAzRnYybjQ4OExYWWdIM1RhdFdjZnNUUFhRLTNwbVFZS0djZm1tbnNCa1BQWEZBZ0Y2ZWRYejIwT01pN2M3d1U4NTJONWctNWtUbjVnZFQtbFRHbll5eVNmVS1tZXHSAdgBQVVfeXFMTjRsOElIeDRpS0g4WXB5MlFCWk9UYTk1LU5ic2dkWUZoakF1dDJCa0dWT2VwdGFpejBsbjY3c1JCUHBhVHBDZ2dPYmhtMElhbGZERnJVeV9EY2tsY2l0bUw1RXoydjBiajJqMHFSNHAwazdRUlRUNEo1N0owM0Z2Mm40ODhMWFlnSDNUYXRXY2ZzVFBYUS0zcG1RWUtHY2ZtbW5zQmtQUFhGQWdGNmVkWHoyME9NaTdjN3dVODUyTjVnLTVrVG41Z2RULWxUR25ZeXlTZlUtbWVx?oc=5",
-     "when": "07 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
   {
    "name": "OYO Parent PRISM Sets Lowest-Priced Mainboard",
    "status": "upcoming",
@@ -46,15 +22,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Matangi Rubber Limited",
+   "name": "Oyo parent to be lowest priced mainboard",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Matangi Rubber Limited IPO Targets ₹125.16 Crore at Upper Band - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU1FHcjJjbU1YdU4ySnBxQ2xySjZBeFJqUUtxUV80V256Qk02TGllbGZRV1k4Smc1TXZrcmR6ZXdONnhQeURiYl9OMnNJQUZkWmloa3V1RzVERzk3WEhZYm5oYkcyS0dDWXEzWTR3QUswRG5kb29fWVJ1QlpwbWNmSWZEWUc0anlJbjhDZ2dRWDZmZEMzMVJSOThHYk9IN1VY?oc=5",
-     "when": "03 Dec"
+     "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHA3TnBzYl93SnlMdDZ1SU5xaFIwRzhVYVhrMGJ1TVJ2akhZekFqQlZnbzhmTVZ6X3M4QlZ5alRFR19UVXptZ0d6X0dFMU5fUERCUmsyWEhraW5CZG5DRUw3MlNOQXozOUVleXRmRXZOZnRmdDJRdm10Y3RpTnA0bS02UGVmQWRkODRaTnh0MjhnRDlMYlBlX2haTTlWbTF6UGRiaXloRnhFVTVXb3ptaHA0alZoUWVJWi1xd3FzVmtWb1RZeEVB?oc=5",
+     "when": "07 Dec"
     }
    ],
    "score": 50,
@@ -141,6 +117,44 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Social Worth Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Social Worth Technologies IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhSlZWNzBfNzEwVVFmTHJLdzJDWUVRLWp0aFFDMW5FYS1lMlFpNVprQ1pwUjAySjRLOThXejJoM3ZIM012YUR0SWRORzVnSWMzNHdnS0ZTVWc2Z1pJRWozem8yU2poSUJ4aXc?oc=5",
+     "when": "08 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Gujarat Victory Forgings",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Gujarat Victory Forgings IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xdk1VT25mRFlxMDRXV3pZbEZXb1hrNnBKQzBvRXkwdjF5V29FSURmUjRmUGZXVHFFT1VEU2l5bmliWnVmRExPeDctMFBmLXFaTm9NZVFxb2hlMzluYVY3dUIxNGFELWpT?oc=5",
+     "when": "07 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Govindah Nutrition",
    "status": "upcoming",
    "sme": false,
@@ -149,6 +163,25 @@
     {
      "title": "Govindah Nutrition IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02ZjQxTnl2eGphdlZ0UmJvbmJZZWdfSVp1RkV4OHBYVnNxMzRXbHBfMjExWmtublJBX1VEcE5Gc0p6c1BCVHRJRDhDaG1jLThQVjZRMTVDUjZ4cUw1SnJlTw?oc=5",
+     "when": "08 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Mehta Hitech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Mehta Hitech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVHZCVVZIbnBBVnJ2aURWazhoYTBCUGJhSlJDZUp6cHJmV05fMjBGWDczcXB5bW1FOTVqaFBzWlRzWWF3YUdWck5TRWNaTXM0NWRYMDNNamRlcWdWWFc1dEVyaW16UjQ?oc=5",
      "when": "08 Dec"
     }
    ],
@@ -189,65 +222,19 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Mother Agri Food",
+   "name": "OYO Parent PRISM Makes",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Mother Agri Food IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UZlBiZ0c4cGY0SWVFb2I1b0pkQWVnbzZQWFA2MVg5UU5WRFl2WDJ5QVczVnhnRjNJV1lIZ00tUGFPX1NJVUFjUFgtcTczUkJHNnJGSjREZUs?oc=5",
-     "when": "08 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Rachana Infrastructure",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Rachana Infrastructure IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zOFF4MUI3OHNHRmNyaDExTmhnbllYZUJEZ0hPbGVBQW1VWnhRNzE3OTY4cmVUb1hkN0NRcjR2SFZ3UkJtbEEzdkxEOTZpVnpvNkl3cXBCcmxjWDRiaUdYYg?oc=5",
-     "when": "08 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Gujarat Victory Forgings",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Gujarat Victory Forgings IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53R0pwMGxuLTlLSUlIbzRjX2lBOThJNWhnTlRSaG93aXNKVUgwMm5sNkRySVdzRzZLT3M5eld1RXVwLUtrTlVoQlFqd1lmSnlCV3I2NXE3YWt0Z3pabTBHazlyZS1TTTM2eDFnUWJvR0JrX1I0WVA4X2xRSQ?oc=5",
-     "when": "03 Dec"
-    },
-    {
-     "title": "Gujarat Victory Forgings IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zeWtQQzROR0EwSWdUUVVydllkS1hoWm5rMmhDTmE5dGM1UEtsNE1vd2ZYR0ZxeVhybllySDVwSi1tVlpMaE5uem1UcmlKc3EzcHdOSzRSS3N5X3F2RDZRR2VLdw?oc=5",
+     "title": "OYO Parent PRISM Makes IPO History With ₹3,350 Crore Issue, Sets Decade-Low Price Band Of ₹12-13 - Free Press Journal",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUJrYjFQWGRoaThLcEVtaWhNcThqNFRwLUs5MHV1aXhRWlBIQ3ZFQ3BrdlFaaXNCNjM2eW5YbkR0aXBDcnZvT1pVdFdnVVhZSU5IQVhyeW9BSkpSTzQ3YjlsbUhMTnF0R3U1TUdLdVlaYWxoQnI2cnQ4Y0NpeXVKMFBXLTh3WDlWSktiajl5bThyRFkycDhsdjI0aFdVbTBEUGh4MHRXUUs0V1U4enpDZUNMOXc0VHdxMGpiVjl0dEU0YXo5azlKcWdFUHhwQdIB0wFBVV95cUxNYm9lS3ZkQk42NlpWbzc4d0JTOS1MUzhUNENveVg5SFZySFVlbUZhNU5XTnZrejR4LXJvd0tTZVpoc3UwdXV3N0MwV2ZseWIxNEZnYzIwZHhqRG5aRUdScGplUmRsUVBNTXVUWU9UY3hHbFBPMXVmN3Juc0hESm5lVl9wSkMya2NVLUpNM25PRDNLNTNlSjVDbG5iMFdaZll6WUl4VUVmS3E5aHhvbWotbDB6Y1RGM1lxZS1zT2NmWVQxak9rLVVBM05RLXpITGxieEhZ?oc=5",
      "when": "07 Dec"
-    },
-    {
-     "title": "Gujarat Victory Forgings IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPMHROLVhhSU0wWHlLV2JReGVpb3BJbmxpSmNvcFRqbG9vNzNJRGc5OHhrOGlzZ1lFVXg0c3NZT2p3amd2bXFzSUFGYVBEc1dIRTRLVk9JRXdTZGZiVGtKMUxNQjcybmEzNU9zVy1oMA?oc=5",
-     "when": "03 Dec"
     }
    ],
+   "price_low": 12.0,
+   "price_high": 13.0,
    "score": 50,
    "verdict": "OPTIONAL",
    "reasons": [
