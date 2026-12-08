@@ -1,7 +1,31 @@
 {
- "updatedAt": "2026-12-07T12:15:46+00:00",
- "updatedIST": "07 Dec 2026, 05:45 PM IST",
+ "updatedAt": "2026-12-08T02:23:40+00:00",
+ "updatedIST": "08 Dec 2026, 07:53 AM IST",
  "ipos": [
+  {
+   "name": "Oyo parent to be lowest priced mainboard",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcFptaWJyYWh2b0lDWFhYNDkzV2hRR3FIRFMzTWhMMVBIcTRoRUQxaXZTNm9yOW91dl9UV25hQVZxN0g3ZVRRNC14RlpnVkVwX01KVnZ1Vm43d3diTWZxeXBCMzRmTlRaalRwVWF4YWtubDRYaUFOY1NYWGhic0xiU0Z2UHlpMEVScVRBWTR5Z1B1LU9lckNKSWpmSm9NbHM5MjJyRnB4aEkwWWE3TFlsbFJQaHlZWndGbW9rMDZBVWJFeEtycUNac2dFNVFSMnVJSHfSAdgBQVVfeXFMTjRsOElIeDRpS0g4WXB5MlFCWk9UYTk1LU5ic2dkWUZoakF1dDJCa0dWT2VwdGFpejBsbjY3c1JCUHBhVHBDZ2dPYmhtMElhbGZERnJVeV9EY2tsY2l0bUw1RXoydjBiajJqMHFSNHAwazdRUlRUNEo1N0owM0Z2Mm40ODhMWFlnSDNUYXRXY2ZzVFBYUS0zcG1RWUtHY2ZtbW5zQmtQUFhGQWdGNmVkWHoyME9NaTdjN3dVODUyTjVnLTVrVG41Z2RULWxUR25ZeXlTZlUtbWVx?oc=5",
+     "when": "07 Dec"
+    },
+    {
+     "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHA3TnBzYl93SnlMdDZ1SU5xaFIwRzhVYVhrMGJ1TVJ2akhZekFqQlZnbzhmTVZ6X3M4QlZ5alRFR19UVXptZ0d6X0dFMU5fUERCUmsyWEhraW5CZG5DRUw3MlNOQXozOUVleXRmRXZOZnRmdDJRdm10Y3RpTnA0bS02UGVmQWRkODRaTnh0MjhnRDlMYlBlX2haTTlWbTF6UGRiaXloRnhFVTVXb3ptaHA0alZoUWVJWi1xd3FzVmtWb1RZeEVB?oc=5",
+     "when": "07 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
   {
    "name": "OYO Parent PRISM Sets Lowest-Priced Mainboard",
    "status": "upcoming",
@@ -22,14 +46,24 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Matangi Rubber Limited",
+   "name": "Tmc Transformers",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Matangi Rubber Limited IPO Targets ₹125.16 Crore at Upper Band - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU1FHcjJjbU1YdU4ySnBxQ2xySjZBeFJqUUtxUV80V256Qk02TGllbGZRV1k4Smc1TXZrcmR6ZXdONnhQeURiYl9OMnNJQUZkWmloa3V1RzVERzk3WEhZYm5oYkcyS0dDWXEzWTR3QUswRG5kb29fWVJ1QlpwbWNmSWZEWUc0anlJbjhDZ2dRWDZmZEMzMVJSOThHYk9IN1VY?oc=5",
+     "title": "Tmc Transformers IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nc2VibzRsSDlxNVkwTlNvVEROMWQzblBvVzFjWkdmREtQSmQzQTV5aHBEakNjcDBPbDVqZkJBRThWQWtOdDIycXpnUUtFRXJRcFVYaFZIdTY?oc=5",
+     "when": "04 Dec"
+    },
+    {
+     "title": "Tmc Transformers IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00TzVKWFBNRFFic3lubndYdlFmRXBBOE5idzRJbmdzT2pBZ0k3Sm40RnFONGcwbVZjWnVMRGkwa05JVUoxRnBzMk94Y1hBZ20tNUNzYWhDeUREVDRUYTVPYWVEdjBIVGRPMkVuaG5raDY?oc=5",
+     "when": "03 Dec"
+    },
+    {
+     "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
      "when": "03 Dec"
     }
    ],
@@ -98,8 +132,8 @@
     },
     {
      "title": "Incred Holdings IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DRXVWaEJvTGlvWUVOampVc3pBT1JiNV91NXBKUDJtWVV3SjFITGZBa0V4WGYzSFB0Y25NdUlINkwtY2pyT3pLbEtPRmVTZDdGVjhkVlhkRzJoVGsxLUdHdWwwQkZUZFdhODRlbzNld3hwY3dwYWsxVGdXYw?oc=5",
-     "when": "05 Dec"
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MdmdWZHFQUnoyajBNT1pEbWRaZ1ptU043TTNLM3hhUXFlZnBIallkblNqNGNya28yWE5MaGx1NUNXbDFFRGo2WmRhWW8wTGw1SmlfaEhxZkJDWVRKSXNpemFzaw?oc=5",
+     "when": "07 Dec"
     }
    ],
    "score": 50,
@@ -205,39 +239,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Tmc Transformers",
+   "name": "Ola Electric Mobility Limited",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Tmc Transformers IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00TzVKWFBNRFFic3lubndYdlFmRXBBOE5idzRJbmdzT2pBZ0k3Sm40RnFONGcwbVZjWnVMRGkwa05JVUoxRnBzMk94Y1hBZ20tNUNzYWhDeUREVDRUYTVPYWVEdjBIVGRPMkVuaG5raDY?oc=5",
-     "when": "03 Dec"
-    },
-    {
-     "title": "Tmc Transformers IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BR1NNcDVsY3FLV0NwZU4zMGtpTmY4MDZNc0FoYXVsS2xTbk91enJkSE9TckhUNnV1NFBjT2ctT3F4VTdlWGRIVFpBNEx5eW5LOHRTWDc3OHlMTjA1RTlGelhGRUk?oc=5",
-     "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Encube Ethicals",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Encube Ethicals IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSl9sRzFORnJ4OE1odWMyYkVEVm9KNGoxTlJFelh6bW0wbVBkQUlsUkdFNi1BQ2ZIMWhCaVZoMWl2WlNkdWJ3NjVpd2FjM2htazNuQWdkS1pGZm0xYjZQcW51NA?oc=5",
-     "when": "03 Dec"
+     "title": "Ola Electric Mobility Limited IPO And Its GMP IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSTVxVG9XLWw0RGd0T2cxSGl5ZEhaUlktWDB0R3p2MUpWSF9Yb0VtT1E2UTZUMFV1RVJlek9MbDFKY0t3X3ZCYjltYjl5dkwyR2ZfNWk0VEZmemIyeUhXMndSNkNzeU44Ty13Njc2SmQwemZ0dVhvT2d3b0ZtMEdyeg?oc=5",
+     "when": "06 Dec"
     }
    ],
    "score": 50,
