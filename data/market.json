@@ -1,72 +1,72 @@
 {
- "updatedAt": "2026-12-08T02:23:39+00:00",
- "updatedIST": "08 Dec 2026, 07:53 AM IST",
+ "updatedAt": "2026-12-08T13:44:23+00:00",
+ "updatedIST": "08 Dec 2026, 07:14 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
-   "last": 25921.2,
-   "prev": 25698.9,
-   "chgPct": 0.87,
+   "last": 25935.35,
+   "prev": 25921.2,
+   "chgPct": 0.05,
    "high52": 26328.55,
    "low52": 22231.8,
-   "offHighPct": -1.55,
-   "chg30Pct": 8.18
+   "offHighPct": -1.49,
+   "chg30Pct": 5.7
   },
   "sensex": {
-   "last": 84199.85,
-   "prev": 83796.94,
-   "chgPct": 0.48,
+   "last": 84539.02,
+   "prev": 84478.13,
+   "chgPct": 0.07,
    "high52": 85762.01,
    "low52": 71593.24,
-   "offHighPct": -1.82,
-   "chg30Pct": 8.92
+   "offHighPct": -1.43,
+   "chg30Pct": 6.59
   },
   "vix": {
-   "last": 15.06,
-   "prev": 15.06,
-   "chgPct": -0.0,
+   "last": 14.43,
+   "prev": 14.96,
+   "chgPct": -3.53,
    "high52": 27.89,
    "low52": 9.15,
-   "offHighPct": -46.0,
-   "chg30Pct": -0.86
+   "offHighPct": -48.25,
+   "chg30Pct": -7.37
   },
   "brent": {
-   "last": 89.59,
+   "last": 90.81,
    "prev": 89.89,
-   "chgPct": -0.33,
+   "chgPct": 1.02,
    "high52": 118.35,
    "low52": 58.92,
-   "offHighPct": -24.3,
-   "chg30Pct": -8.88
+   "offHighPct": -23.27,
+   "chg30Pct": -7.64
   },
   "usdinr": {
-   "last": 92.72,
+   "last": 92.53,
    "prev": 92.97,
-   "chgPct": -0.28,
+   "chgPct": -0.48,
    "high52": 96.88,
    "low52": 89.51,
-   "offHighPct": -4.3,
-   "chg30Pct": -1.27
+   "offHighPct": -4.49,
+   "chg30Pct": -1.47
   },
   "gold": {
-   "last": 123853.63,
-   "prev": 122973.12,
-   "chgPct": 0.72,
-   "high52": 172801.79,
-   "low52": 114219.95,
-   "offHighPct": -28.33,
-   "chg30Pct": -6.45,
-   "usdOz": 3811.9
+   "last": 122701.65,
+   "prev": 122721.11,
+   "chgPct": -0.02,
+   "high52": 172447.67,
+   "low52": 113985.88,
+   "offHighPct": -28.85,
+   "chg30Pct": -7.13,
+   "usdOz": 3784.2
   },
   "silver": {
-   "last": 149736.21,
-   "prev": 145021.72,
-   "chgPct": 3.25,
-   "high52": 373910.02,
-   "low52": 130134.19,
-   "offHighPct": -59.95,
-   "chg30Pct": -11.04,
-   "usdOz": 46.09
+   "last": 146462.49,
+   "prev": 144724.52,
+   "chgPct": 1.2,
+   "high52": 373143.77,
+   "low52": 129867.51,
+   "offHighPct": -60.75,
+   "chg30Pct": -12.8,
+   "usdOz": 45.17
   }
  },
  "alerts": [],
