@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T01:21:40+00:00",
- "updatedIST": "09 Dec 2026, 06:51 AM IST",
+ "updatedAt": "2026-12-09T13:16:32+00:00",
+ "updatedIST": "09 Dec 2026, 06:46 PM IST",
  "ipos": [
   {
    "name": "Oyo parent to be lowest priced mainboard",
@@ -11,25 +11,6 @@
     {
      "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price - TradingView",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHA3TnBzYl93SnlMdDZ1SU5xaFIwRzhVYVhrMGJ1TVJ2akhZekFqQlZnbzhmTVZ6X3M4QlZ5alRFR19UVXptZ0d6X0dFMU5fUERCUmsyWEhraW5CZG5DRUw3MlNOQXozOUVleXRmRXZOZnRmdDJRdm10Y3RpTnA0bS02UGVmQWRkODRaTnh0MjhnRDlMYlBlX2haTTlWbTF6UGRiaXloRnhFVTVXb3ptaHA0alZoUWVJWi1xd3FzVmtWb1RZeEVB?oc=5",
-     "when": "07 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "OYO Parent PRISM Sets Lowest-Priced Mainboard",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "OYO Parent PRISM Sets Lowest-Priced Mainboard IPO in 10 Years - Rediff MoneyWiz",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWZ6bkdmT2tlUEhZZWRCSnhER2ExWG9MSUduSDgtZ1RNM2JETlhyZ09ubHA1V094MzFQSEoxZTNWMTVaN2VHblBxSEcwaVhPeHJ5blF1Tkd6OWtVemRSMlRSczk4Uk5RYWN5UnR5OTFhZGdGVWtyaUIzc3FjNnlRNTVoaXcxUFhJSFNCVTZaRmVPUFNFdVZ4YUdyS2pCcjhpaDZndHkzR1JPdG9KT3M4YnQzNNIBuAFBVV95cUxOc1JkRlp6RUtNNmhJeURLNG83OU41Rk5wdk5CVVlaUDlvdC1qeE9kcnRqMXVuRkpoUDZrdFVwSG43VEhqdTlmZmpQcV9FcHJidEVrYmd2N2Z6NWd6UEZMMUxKRHRKUEZwMmpsVmdGdXlrNk5ldHZSYzI2aGgyUU9xSTBUSFo4X3FOZ0c2OVB3QWNJdVJjajl5YWRyN1hUV25zWjhCaVgwaF9Yek9lWFlZSk1fVkJwYW83?oc=5",
      "when": "07 Dec"
     }
    ],
@@ -60,6 +41,101 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "OYO Parent PRISM Sets Lowest-Priced Mainboard",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "OYO Parent PRISM Sets Lowest-Priced Mainboard IPO in 10 Years - Rediff MoneyWiz",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1JkRlp6RUtNNmhJeURLNG83OU41Rk5wdk5CVVlaUDlvdC1qeE9kcnRqMXVuRkpoUDZrdFVwSG43VEhqdTlmZmpQcV9FcHJidEVrYmd2N2Z6NWd6UEZMMUxKRHRKUEZwMmpsVmdGdXlrNk5ldHZSYzI2aGgyUU9xSTBUSFo4X3FOZ0c2OVB3QWNJdVJjajl5YWRyN1hUV25zWjhCaVgwaF9Yek9lWFlZSk1fVkJwYW830gG4AUFVX3lxTE5zUmRGWnpFS002aEl5REs0bzc5TjVGTnB2TkJVWVpQOW90LWp4T2RydGoxdW5GSmhQNmt0VXBIbjdUSGp1OWZmalBxX0VwcmJ0RWtiZ3Y3Zno1Z3pQRkwxTEpEdEpQRnAyamxWZ0Z1eWs2TmV0dlJjMjZoaDJRT3FJMFRIWjhfcU5nRzY5UHdBY0l1UmNqOXlhZHI3WFRXbnNaOEJpWDBoX1h6T2VYWVlKTV9WQnBhbzc?oc=5",
+     "when": "07 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Equirus Capital",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Equirus Capital IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sV0tsUGE0NndIVzlrVFQ0cVJ1czZwaGo4aVlSOE9yZkNjbDVtYi1xV1BkZXp5Mktkd08yZEVUb01CODJ4RVJFTFBMcDllQnlkZWNqcnBjTXpkaDhf?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Samor Reality",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Samor Reality IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IUU5HNy04d0NVWE1IbUtKQ3lYMnVFR1ExRkpFd29PYks5M1VjY1hzYnJRQTZvMm9Qc05ncHlkNmJkNHB6SFpBaEJMWXdEVy1hMHNXVkJKMGNGQQ?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Gland Pharma",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Gland Pharma IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pMTk4ZUFBenNNWGtsSlZzWk8wV0VBTTFmWVhjRmc5d29EMTNmb1pSM2ExOXRCUU5LbEx2ZE03X1ZXdVM5Uy1hV2Nvc1hSdEU4ZDltYkVXQ3c?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Anjali Labtech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Atomberg Technologies",
    "status": "upcoming",
    "sme": false,
@@ -79,95 +155,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Cloud Interiors",
+   "name": "SBL Infratech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Cloud Interiors IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZMUlJWW1hSlBSa0RQZHk5M1pTMGRLMjBUN0oyTVBXTElYSFBXM1dTM3JJWjJiQTBlYjdnOGdCbUtzMFpiMm9oQWtoSzlKY1FkbTQzSFdzb0ZWcW1D?oc=5",
-     "when": "07 Dec"
-    },
-    {
-     "title": "Cloud Interiors IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTl9lY1RaeG1TRjZmcXltOEFfREwwcUh1SF9mVkVJazdGLUpuczJSY1dObE91RHlTOS02XzlnQlIwUGlpeDRSM2tmT05CU3F5bzRLMlhYd0NPeUZHbGVXaGpUM040QjVuLW44TGVwOA?oc=5",
-     "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Veritas Finance",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZFBIaUxVXzkyLVJkYVhJRkN6bG9WM0szR0twUmxvLWM0RjRERXdQZHBqVTlnMEZvVkZfX3dhamhhZFZpckdBQktJSU5Odk50c05hLWNYRjVWbmtl?oc=5",
-     "when": "08 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Encube Ethicals",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Encube Ethicals IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQS1dwN3Y3MW00eTJ2UjFNWGZ5dU9BSVdoSFdld3ljT1RRUFZzbmJ6WTN3YjN2d2ZVUk9tUmxrOXhxeUlVU1ZUamVILTk4LTdqU19MSmEybENKN2hy?oc=5",
-     "when": "03 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Integris Medtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Integris Medtech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUT3plMG1nSTV5eXpsRzRPRmRYeDVqMjJMS0dPR2Via180a0ZVaG0tNGZ0SkpCc21iaWN2YXZMTWxDSWtZVGI3UE52YUo0bndMSVVULV9tUW9qNHptS3c?oc=5",
-     "when": "04 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "InCred Holdings",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "InCred Holdings IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41dzBpSk1WbGR1NlY3T0tvU0lmNW5xbU4zUHh1dTQwRnM3NndFZHd4RXlHRDlhbnVlcnBpNVMyalJjTWVXc1ZjZHh5cG5PanIwN0I5WXlJekhtaUMz?oc=5",
+     "title": "SBL Infratech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01UnowQklBRVBlVHN0Zi0taHo3Y0dwWHoyMkx4WlVCOHR2SHloYjFkbjVGU0t5RTJEcTV5Y3RPR3g4T2hrWVdaWnhPN2oyZmZrT3pEaTlVaVptdw?oc=5",
      "when": "09 Dec"
     }
    ],
@@ -179,33 +174,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Rachana Infrastructure",
+   "name": "Arihant Academy",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Rachana Infrastructure IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05WTZCNFdtVFNYVU5TZXpGRXNPSGptcVFaRm1FSE5YQm5RQmNhRFBYazRnbEpXUWZqOW9odzM5enJwdEo2WU9hUnJtLUVzMzhUYXl3Y2dVNkZDM2lyV24xcVJROE5WZw?oc=5",
-     "when": "08 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Social Worth Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Social Worth Technologies IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhSlZWNzBfNzEwVVFmTHJLdzJDWUVRLWp0aFFDMW5FYS1lMlFpNVprQ1pwUjAySjRLOThXejJoM3ZIM012YUR0SWRORzVnSWMzNHdnS0ZTVWc2Z1pJRWozem8yU2poSUJ4aXc?oc=5",
+     "title": "Arihant Academy IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWVDFQZFBzVjVnU0xiTmZjRTctd2x4bVhCQnpoSkJSMXFDaVd4Z1NYR0MtLTFVOGwzV2lid21jcDFTTjB1dDlLT2hOOEdZWkVkeGxDSlljcDN0SGYt?oc=5",
      "when": "09 Dec"
     }
    ],
@@ -217,20 +193,34 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Yogiraj Powertech",
+   "name": "Nuvoco Vistas",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Yogiraj Powertech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iNEMtMUs1ZFNDVzFFMHlNSjl5akVZNjFBWE42UlExMnU0RFpLVDhXb1pvX3ZnYXk3RUpqbF9RbElfN3FDWUtpVTQ3T2RTV0tyNGh6OWJUX3hIT0pXRjBB?oc=5",
+     "title": "Nuvoco Vistas IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MZm1oRWtvSENhV0dQV0YxcFZETkhKNVk5ajh6UkhSZFRLZi1SSkNzT1o2ZjNlcWZCMjJOYS1oVTFYOVZUcDZmMGRQRFZhSm5fRWlqOFZSeUdFdw?oc=5",
      "when": "09 Dec"
-    },
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Cyber Media Research",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
     {
-     "title": "Yogiraj Powertech IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vRGJFV3pvNWM4QmltYjh4bV9IWVg0WnFjUGh4Um0yLTBTVjhGbjF2ekFHeEViMWZ2ZVpveTBkV0FBREF5dUR0TTMwb28xWndqanIxVWdLdmR6bGdmUVNmMWV2ZTVnbVJ1dGI3d0d2eHMtZw?oc=5",
-     "when": "03 Dec"
+     "title": "Cyber Media Research IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mc3NINEc2U0VocWF2UC1QcVFCTW93d1FWSnRwODVVSEotbGV1U2VrbnNnX2h2ZTRxRXg3UHA2NVRVcm9PSkx4TmwtZ0xfRGpEQ1Z3UnRDajJlVjFObXpBOHQ0WQ?oc=5",
+     "when": "09 Dec"
     }
    ],
    "score": 50,
