@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T17:23:12+00:00",
- "updatedIST": "10 Dec 2026, 10:53 PM IST",
+ "updatedAt": "2026-12-10T19:59:39+00:00",
+ "updatedIST": "11 Dec 2026, 01:29 AM IST",
  "ipos": [
   {
    "name": "Oyo parent to be lowest priced mainboard",
@@ -46,25 +46,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "OYO Parent PRISM Sets Lowest-Priced Mainboard",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "OYO Parent PRISM Sets Lowest-Priced Mainboard IPO in 10 Years - Rediff MoneyWiz",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1JkRlp6RUtNNmhJeURLNG83OU41Rk5wdk5CVVlaUDlvdC1qeE9kcnRqMXVuRkpoUDZrdFVwSG43VEhqdTlmZmpQcV9FcHJidEVrYmd2N2Z6NWd6UEZMMUxKRHRKUEZwMmpsVmdGdXlrNk5ldHZSYzI2aGgyUU9xSTBUSFo4X3FOZ0c2OVB3QWNJdVJjajl5YWRyN1hUV25zWjhCaVgwaF9Yek9lWFlZSk1fVkJwYW830gG4AUFVX3lxTE5zUmRGWnpFS002aEl5REs0bzc5TjVGTnB2TkJVWVpQOW90LWp4T2RydGoxdW5GSmhQNmt0VXBIbjdUSGp1OWZmalBxX0VwcmJ0RWtiZ3Y3Zno1Z3pQRkwxTEpEdEpQRnAyamxWZ0Z1eWs2TmV0dlJjMjZoaDJRT3FJMFRIWjhfcU5nRzY5UHdBY0l1UmNqOXlhZHI3WFRXbnNaOEJpWDBoX1h6T2VYWVlKTV9WQnBhbzc?oc=5",
-     "when": "07 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Equirus Capital",
    "status": "upcoming",
    "sme": false,
@@ -92,25 +73,6 @@
     {
      "title": "Paras Defence IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZGhqR0RmcUZOdVVZR0FNTHFySW00SGY0Sk5JSXNfc2NmLXJRdW5XMzBqY21QY0h3dEFRQ0RGcDg0UGNab2t1ZWh5aFYwMVV5RXhENFMyQ0FmQQ?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Gland Pharma",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Gland Pharma IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pMTk4ZUFBenNNWGtsSlZzWk8wV0VBTTFmWVhjRmc5d29EMTNmb1pSM2ExOXRCUU5LbEx2ZE03X1ZXdVM5Uy1hV2Nvc1hSdEU4ZDltYkVXQ3c?oc=5",
      "when": "09 Dec"
     }
    ],
@@ -225,6 +187,44 @@
     {
      "title": "Silicon Rental Solutions IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmTUtZd2Y3MndpQTNFQk1FanZUUGhpSWY0RFVweERIMGVGb2M0TFd6VDY2empZaERsc3lGbEtiNHdXdGl1aHZfMDF2NHFvamF3ODEyTUp4WTVoSHVKN1NHQ2pDOUxTbEV1?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "JFL Life Sciences",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "JFL Life Sciences IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nU0NIYnhBeTUtVUgyU3NfWWFaQlBVV1FVOVNEcVotcmd2S2R1a09ZZV9wOHQ1Y0I4cWtHRDRGY2JfQ293NzU1YTRja1BYbzEwcF9BOW85M09IVDR5Qnl3?oc=5",
+     "when": "08 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sigachi Industries",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sigachi Industries IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KcVU5eEduQTJkQUQwSS1NTTBPZ1VnWEFUNGJDWTQ3b2hLZWk1aTZxZGpWMGl5Rk9pNFhKZG5zU3JxUG9KTy1qU0tXNHFCbWpYN3BJMV8yQndXTGI2X29ERg?oc=5",
      "when": "09 Dec"
     }
    ],
