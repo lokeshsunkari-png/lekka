@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T15:38:02+00:00",
- "updatedIST": "09 Dec 2026, 09:08 PM IST",
+ "updatedAt": "2026-12-10T04:21:20+00:00",
+ "updatedIST": "10 Dec 2026, 09:51 AM IST",
  "ipos": [
   {
    "name": "Oyo parent to be lowest priced mainboard",
@@ -79,14 +79,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Samor Reality",
+   "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Samor Reality IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IUU5HNy04d0NVWE1IbUtKQ3lYMnVFR1ExRkpFd29PYks5M1VjY1hzYnJRQTZvMm9Qc05ncHlkNmJkNHB6SFpBaEJMWXdEVy1hMHNXVkJKMGNGQQ?oc=5",
+     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
      "when": "09 Dec"
     }
    ],
@@ -117,25 +117,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Anjali Labtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Atomberg Technologies",
    "status": "upcoming",
    "sme": false,
@@ -144,7 +125,7 @@
     {
      "title": "Atomberg Technologies IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
-     "when": "09 Dec"
+     "when": "10 Dec"
     }
    ],
    "score": 50,
@@ -202,6 +183,25 @@
      "title": "Nuvoco Vistas IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MZm1oRWtvSENhV0dQV0YxcFZETkhKNVk5ajh6UkhSZFRLZi1SSkNzT1o2ZjNlcWZCMjJOYS1oVTFYOVZUcDZmMGRQRFZhSm5fRWlqOFZSeUdFdw?oc=5",
      "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Encube Ethicals",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Encube Ethicals IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQS1dwN3Y3MW00eTJ2UjFNWGZ5dU9BSVdoSFdld3ljT1RRUFZzbmJ6WTN3YjN2d2ZVUk9tUmxrOXhxeUlVU1ZUamVILTk4LTdqU19MSmEybENKN2hy?oc=5",
+     "when": "03 Dec"
     }
    ],
    "score": 50,
