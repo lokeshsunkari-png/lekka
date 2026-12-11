@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T19:59:39+00:00",
- "updatedIST": "11 Dec 2026, 01:29 AM IST",
+ "updatedAt": "2026-12-11T10:28:02+00:00",
+ "updatedIST": "11 Dec 2026, 03:58 PM IST",
  "ipos": [
   {
    "name": "Oyo parent to be lowest priced mainboard",
@@ -30,12 +30,50 @@
     {
      "title": "Carlsberg India IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "10 Dec"
+     "when": "11 Dec"
     },
     {
      "title": "Carlsberg India IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5",
-     "when": "10 Dec"
+     "when": "11 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Atomberg Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Atomberg Technologies IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
+     "when": "11 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Hindprakash Industries",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Hindprakash Industries IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVFRqLVd5d2hVWWRQY3VtcWY5bFVqczN6RnZZa3F6ZTdDZjRVMkVlSmNyUmpHelV4N2ctNGxsTzdUZkJtcUM5bll4LUlfYlVfY3d5bXA5YV9sa1JReEFOSEFMTFdqUQ?oc=5",
+     "when": "11 Dec"
     }
    ],
    "score": 50,
@@ -74,25 +112,6 @@
      "title": "Paras Defence IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZGhqR0RmcUZOdVVZR0FNTHFySW00SGY0Sk5JSXNfc2NmLXJRdW5XMzBqY21QY0h3dEFRQ0RGcDg0UGNab2t1ZWh5aFYwMVV5RXhENFMyQ0FmQQ?oc=5",
      "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Atomberg Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Atomberg Technologies IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
-     "when": "10 Dec"
     }
    ],
    "score": 50,
@@ -160,6 +179,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Veritas Finance",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZFBIaUxVXzkyLVJkYVhJRkN6bG9WM0szR0twUmxvLWM0RjRERXdQZHBqVTlnMEZvVkZfX3dhamhhZFZpckdBQktJSU5Odk50c05hLWNYRjVWbmtl?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Cyber Media Research",
    "status": "upcoming",
    "sme": false,
@@ -187,44 +225,6 @@
     {
      "title": "Silicon Rental Solutions IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmTUtZd2Y3MndpQTNFQk1FanZUUGhpSWY0RFVweERIMGVGb2M0TFd6VDY2empZaERsc3lGbEtiNHdXdGl1aHZfMDF2NHFvamF3ODEyTUp4WTVoSHVKN1NHQ2pDOUxTbEV1?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "JFL Life Sciences",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "JFL Life Sciences IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nU0NIYnhBeTUtVUgyU3NfWWFaQlBVV1FVOVNEcVotcmd2S2R1a09ZZV9wOHQ1Y0I4cWtHRDRGY2JfQ293NzU1YTRja1BYbzEwcF9BOW85M09IVDR5Qnl3?oc=5",
-     "when": "08 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sigachi Industries",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sigachi Industries IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KcVU5eEduQTJkQUQwSS1NTTBPZ1VnWEFUNGJDWTQ3b2hLZWk1aTZxZGpWMGl5Rk9pNFhKZG5zU3JxUG9KTy1qU0tXNHFCbWpYN3BJMV8yQndXTGI2X29ERg?oc=5",
      "when": "09 Dec"
     }
    ],
