@@ -1,26 +1,7 @@
 {
- "updatedAt": "2026-12-12T04:23:10+00:00",
- "updatedIST": "12 Dec 2026, 09:53 AM IST",
+ "updatedAt": "2026-12-12T20:54:55+00:00",
+ "updatedIST": "13 Dec 2026, 02:24 AM IST",
  "ipos": [
-  {
-   "name": "OYO",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "OYO IPO booked 40% as QIBs drive demand on Day 1. Check key details - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU1A0eXRYRTlLMDNvdXFuQjVuZ2YwV2I1b0EyR1JHRHo1NDY2ZkpmRG9sYXNKRDJBa0poSnBxRExncEh4enh4YWd6WjVNdk9tSDA4NFZoQ3JUbGE1NHFoUlI2ekdaQnU2dzdxMDBpelBEbHdpVW9fMHFjbk5waUVVV2JESTA0QXBzMkltWGNsQS0tMF94SkFKRWRtdkphX1NKdjExd1RCbDQ1TE5icVNncGI4aHFaTVRXY0IzalNDc0d0SUxLUmVUaVQzT0hmVHRwd21taHpyMFJVeGtZS19la1FKLTVnUE94RG9pcVdOZGNGRWU5dThpd3NHMXdEUdIBgwJBVV95cUxPdVlvb3J6c0h3QUh5ZDVNc1hKX0FpMWhQQnJQSDV6TWFiMDNtSTFDX3BSY0JJclFlWm1oUGNOMEFva1FfR1UzMUV5SmtNN2R1RlVuNk5SUlpsX2d3T01NMTFtZ0Q4QUNIOHVoWTdPSGgzbmhCRnBpUnNVeGZHRGJHaVBVX2lkQ2Q0a2hrYzRqNFBIbHFJUmthajAwbWVDc0hsNXRzTUw2RTljV1ZMQnRSa29ENU1ZS0cwOVZwcnJWNVVoYkRiV01lSHNlbmVVM0w4U0dCdDE0Zkd2QkJQZXRuVGtKR2NxWDNTamxSeFJMcXE3VGI1azFrcnJlQkJBUTNhZ2w0?oc=5",
-     "when": "11 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
   {
    "name": "Oyo parent to be lowest priced mainboard",
    "status": "upcoming",
@@ -49,12 +30,31 @@
     {
      "title": "Carlsberg India IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "12 Dec"
+     "when": "13 Dec"
     },
     {
      "title": "Carlsberg India IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5",
      "when": "12 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Kalyan Jewellers India",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Kalyan Jewellers India IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5bnpkbzNQclZkYkJ2S0lDR01SWjAxVFduTWotZjBSVTVfQ0hvc1RidnJDeVZiLXBScVc1dG5KbVZ3XzcxQ2xsS3dNOS1NdV9xZjd3SHhla2F0Zk11QllncTBLMFBzZw?oc=5",
+     "when": "09 Dec"
     }
    ],
    "score": 50,
@@ -73,7 +73,26 @@
     {
      "title": "Atomberg Technologies IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
-     "when": "12 Dec"
+     "when": "11 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Windlas Biotech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcGlHeWZoUFlmQXpDb0RyMTlEUUNxWTI4M2NqSjluWnpIT3FqOVZLUFUwZlJUVGNoRk9ZU0VRTjQ2S05lRkllbXdyNnFra0dUQXNZTUl5bVpOZzVJ?oc=5",
+     "when": "09 Dec"
     }
    ],
    "score": 50,
@@ -112,63 +131,6 @@
      "title": "Paras Defence IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZGhqR0RmcUZOdVVZR0FNTHFySW00SGY0Sk5JSXNfc2NmLXJRdW5XMzBqY21QY0h3dEFRQ0RGcDg0UGNab2t1ZWh5aFYwMVV5RXhENFMyQ0FmQQ?oc=5",
      "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Windlas Biotech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcGlHeWZoUFlmQXpDb0RyMTlEUUNxWTI4M2NqSjluWnpIT3FqOVZLUFUwZlJUVGNoRk9ZU0VRTjQ2S05lRkllbXdyNnFra0dUQXNZTUl5bVpOZzVJ?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "SBL Infratech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "SBL Infratech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01UnowQklBRVBlVHN0Zi0taHo3Y0dwWHoyMkx4WlVCOHR2SHloYjFkbjVGU0t5RTJEcTV5Y3RPR3g4T2hrWVdaWnhPN2oyZmZrT3pEaTlVaVptdw?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "India Pesticides",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "India Pesticides IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VYVpSLXRlQWYwMXdTZlBuNW5wQWN2b3NqZm13UWF6UnpXN2NGSURzTW9ZTVAyM3BrN21qTU9rWm9CbEc4RHRMV1c5a0xuMmRDeFFpMDZFTWs?oc=5",
-     "when": "10 Dec"
     }
    ],
    "score": 50,
@@ -225,6 +187,44 @@
     {
      "title": "Cyber Media Research IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mc3NINEc2U0VocWF2UC1QcVFCTW93d1FWSnRwODVVSEotbGV1U2VrbnNnX2h2ZTRxRXg3UHA2NVRVcm9PSkx4TmwtZ0xfRGpEQ1Z3UnRDajJlVjFObXpBOHQ0WQ?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "India Pesticides",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "India Pesticides IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VYVpSLXRlQWYwMXdTZlBuNW5wQWN2b3NqZm13UWF6UnpXN2NGSURzTW9ZTVAyM3BrN21qTU9rWm9CbEc4RHRMV1c5a0xuMmRDeFFpMDZFTWs?oc=5",
+     "when": "10 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Veritas Finance",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZFBIaUxVXzkyLVJkYVhJRkN6bG9WM0szR0twUmxvLWM0RjRERXdQZHBqVTlnMEZvVkZfX3dhamhhZFZpckdBQktJSU5Odk50c05hLWNYRjVWbmtl?oc=5",
      "when": "09 Dec"
     }
    ],
