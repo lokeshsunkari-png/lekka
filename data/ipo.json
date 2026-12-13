@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T20:54:55+00:00",
- "updatedIST": "13 Dec 2026, 02:24 AM IST",
+ "updatedAt": "2026-12-13T09:12:20+00:00",
+ "updatedIST": "13 Dec 2026, 02:42 PM IST",
  "ipos": [
   {
    "name": "Oyo parent to be lowest priced mainboard",
@@ -35,7 +35,7 @@
     {
      "title": "Carlsberg India IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5",
-     "when": "12 Dec"
+     "when": "13 Dec"
     }
    ],
    "score": 50,
@@ -84,25 +84,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Windlas Biotech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcGlHeWZoUFlmQXpDb0RyMTlEUUNxWTI4M2NqSjluWnpIT3FqOVZLUFUwZlJUVGNoRk9ZU0VRTjQ2S05lRkllbXdyNnFra0dUQXNZTUl5bVpOZzVJ?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Equirus Capital",
    "status": "upcoming",
    "sme": false,
@@ -122,6 +103,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Anjali Labtech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "13 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Paras Defence",
    "status": "upcoming",
    "sme": false,
@@ -130,6 +130,25 @@
     {
      "title": "Paras Defence IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZGhqR0RmcUZOdVVZR0FNTHFySW00SGY0Sk5JSXNfc2NmLXJRdW5XMzBqY21QY0h3dEFRQ0RGcDg0UGNab2t1ZWh5aFYwMVV5RXhENFMyQ0FmQQ?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Windlas Biotech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcGlHeWZoUFlmQXpDb0RyMTlEUUNxWTI4M2NqSjluWnpIT3FqOVZLUFUwZlJUVGNoRk9ZU0VRTjQ2S05lRkllbXdyNnFra0dUQXNZTUl5bVpOZzVJ?oc=5",
      "when": "09 Dec"
     }
    ],
@@ -179,25 +198,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Cyber Media Research",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Cyber Media Research IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mc3NINEc2U0VocWF2UC1QcVFCTW93d1FWSnRwODVVSEotbGV1U2VrbnNnX2h2ZTRxRXg3UHA2NVRVcm9PSkx4TmwtZ0xfRGpEQ1Z3UnRDajJlVjFObXpBOHQ0WQ?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "India Pesticides",
    "status": "upcoming",
    "sme": false,
@@ -217,14 +217,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Veritas Finance",
+   "name": "Cyber Media Research",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZFBIaUxVXzkyLVJkYVhJRkN6bG9WM0szR0twUmxvLWM0RjRERXdQZHBqVTlnMEZvVkZfX3dhamhhZFZpckdBQktJSU5Odk50c05hLWNYRjVWbmtl?oc=5",
+     "title": "Cyber Media Research IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mc3NINEc2U0VocWF2UC1QcVFCTW93d1FWSnRwODVVSEotbGV1U2VrbnNnX2h2ZTRxRXg3UHA2NVRVcm9PSkx4TmwtZ0xfRGpEQ1Z3UnRDajJlVjFObXpBOHQ0WQ?oc=5",
      "when": "09 Dec"
     }
    ],
