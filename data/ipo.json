@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-14T01:11:35+00:00",
- "updatedIST": "14 Dec 2026, 06:41 AM IST",
+ "updatedAt": "2026-12-14T15:55:44+00:00",
+ "updatedIST": "14 Dec 2026, 09:25 PM IST",
  "ipos": [
   {
    "name": "Oyo parent to be lowest priced mainboard",
@@ -12,30 +12,6 @@
      "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price - TradingView",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHA3TnBzYl93SnlMdDZ1SU5xaFIwRzhVYVhrMGJ1TVJ2akhZekFqQlZnbzhmTVZ6X3M4QlZ5alRFR19UVXptZ0d6X0dFMU5fUERCUmsyWEhraW5CZG5DRUw3MlNOQXozOUVleXRmRXZOZnRmdDJRdm10Y3RpTnA0bS02UGVmQWRkODRaTnh0MjhnRDlMYlBlX2haTTlWbTF6UGRiaXloRnhFVTVXb3ptaHA0alZoUWVJWi1xd3FzVmtWb1RZeEVB?oc=5",
      "when": "07 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Carlsberg India",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Carlsberg India IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "14 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5",
-     "when": "14 Dec"
     }
    ],
    "score": 50,
@@ -122,6 +98,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Anjali Labtech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "14 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Paras Defence",
    "status": "upcoming",
    "sme": false,
@@ -160,44 +155,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Windlas Biotech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcGlHeWZoUFlmQXpDb0RyMTlEUUNxWTI4M2NqSjluWnpIT3FqOVZLUFUwZlJUVGNoRk9ZU0VRTjQ2S05lRkllbXdyNnFra0dUQXNZTUl5bVpOZzVJ?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Anjali Labtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "12 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Cyber Media Research",
    "status": "upcoming",
    "sme": false,
@@ -217,15 +174,53 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Jay Jalaram Tech",
+   "name": "Veritas Finance",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Jay Jalaram Tech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZDVUc1FWeTJiQkpGQXNhaTBiWkFuUWNlOXhBN1B0WGZGVlJld1RkNFhTZWs3aTZ2cDBkOS1LQjlVUUx5UGUzNk0zd01DTTZyc29YWjJtMmUzZXVmMlE?oc=5",
-     "when": "08 Dec"
+     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZFBIaUxVXzkyLVJkYVhJRkN6bG9WM0szR0twUmxvLWM0RjRERXdQZHBqVTlnMEZvVkZfX3dhamhhZFZpckdBQktJSU5Odk50c05hLWNYRjVWbmtl?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Harit Industries",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Harit Industries IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3bVZPTDJfTi16R1pZWldvR0lKSWVEa0Y0dDJjaXYwLVlldjVjVE82NVJNRk5ZeTNuVV9tTjhPNnpCazJoZzRScU1JX2NXclR3Q240TjkyYzNuTzhlYmc?oc=5",
+     "when": "14 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sansera Engineering",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sansera Engineering IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5YThFMDB5aGNLMUltSnVyY3pfcHM5ZnZBMjduZWRWS0F4a0NFQlo4Sm9uZVplTzFyR0sxdlkyN1hzdmx3NTVjTDc2eG5CVjl3RXo4eW9iTnVRdTdqSDRkc25n?oc=5",
+     "when": "10 Dec"
     }
    ],
    "score": 50,
