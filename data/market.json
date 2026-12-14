@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13T09:12:20+00:00",
- "updatedIST": "13 Dec 2026, 02:42 PM IST",
+ "updatedAt": "2026-12-14T01:11:34+00:00",
+ "updatedIST": "14 Dec 2026, 06:41 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -31,49 +31,49 @@
    "chg30Pct": -15.46
   },
   "brent": {
-   "last": 83.04,
-   "prev": 90.18,
-   "chgPct": -7.92,
+   "last": 83.77,
+   "prev": 84.77,
+   "chgPct": -1.18,
    "high52": 118.35,
    "low52": 58.92,
-   "offHighPct": -29.84,
-   "chg30Pct": -10.48
+   "offHighPct": -29.22,
+   "chg30Pct": -12.58
   },
   "usdinr": {
-   "last": 92.42,
+   "last": 92.32,
    "prev": 92.75,
-   "chgPct": -0.35,
+   "chgPct": -0.46,
    "high52": 96.88,
    "low52": 89.51,
-   "offHighPct": -4.6,
-   "chg30Pct": -1.72
+   "offHighPct": -4.71,
+   "chg30Pct": -1.82
   },
   "gold": {
-   "last": 121250.7,
-   "prev": 121318.71,
-   "chgPct": -0.06,
-   "high52": 172251.97,
-   "low52": 113856.53,
-   "offHighPct": -29.61,
-   "chg30Pct": -6.42,
-   "usdOz": 3743.7
+   "last": 121492.16,
+   "prev": 121116.88,
+   "chgPct": 0.31,
+   "high52": 172061.86,
+   "low52": 113730.87,
+   "offHighPct": -29.39,
+   "chg30Pct": -3.35,
+   "usdOz": 3755.3
   },
   "silver": {
-   "last": 141476.96,
-   "prev": 142192.73,
-   "chgPct": -0.5,
-   "high52": 372720.31,
-   "low52": 129720.13,
-   "offHighPct": -62.04,
-   "chg30Pct": -15.8,
-   "usdOz": 43.68
+   "last": 142430.5,
+   "prev": 140059.08,
+   "chgPct": 1.69,
+   "high52": 372308.96,
+   "low52": 129576.97,
+   "offHighPct": -61.74,
+   "chg30Pct": -11.9,
+   "usdOz": 44.02
   }
  },
  "alerts": [
   {
-   "id": "oil-low-20261213",
+   "id": "oil-low-20261214",
    "level": "good",
-   "title": "Brent crude $83",
+   "title": "Brent crude $84",
    "body": "Lower oil helps India: inflation, rupee and stocks. No change to your plan."
   }
  ],

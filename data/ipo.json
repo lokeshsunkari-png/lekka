@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13T09:12:20+00:00",
- "updatedIST": "13 Dec 2026, 02:42 PM IST",
+ "updatedAt": "2026-12-14T01:11:35+00:00",
+ "updatedIST": "14 Dec 2026, 06:41 AM IST",
  "ipos": [
   {
    "name": "Oyo parent to be lowest priced mainboard",
@@ -30,12 +30,12 @@
     {
      "title": "Carlsberg India IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "13 Dec"
+     "when": "14 Dec"
     },
     {
      "title": "Carlsberg India IPO GMP Today with Trend - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5",
-     "when": "13 Dec"
+     "when": "14 Dec"
     }
    ],
    "score": 50,
@@ -55,6 +55,25 @@
      "title": "Kalyan Jewellers India IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5bnpkbzNQclZkYkJ2S0lDR01SWjAxVFduTWotZjBSVTVfQ0hvc1RidnJDeVZiLXBScVc1dG5KbVZ3XzcxQ2xsS3dNOS1NdV9xZjd3SHhla2F0Zk11QllncTBLMFBzZw?oc=5",
      "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sterling and Wilson",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sterling and Wilson IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GQWFEb2pCWHQ3b2l6Tm9Fa1VveDA5MWFsbTM3dDhxN3k2V2lfZFFPWkNRZXl0MkZaUGdJRnZCaGtPMDYzMjJQSkp6RnhWS0hJNkFyZkRDU0h2dEI4UGN2QlN3?oc=5",
+     "when": "11 Dec"
     }
    ],
    "score": 50,
@@ -103,25 +122,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Anjali Labtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "13 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Paras Defence",
    "status": "upcoming",
    "sme": false,
@@ -130,25 +130,6 @@
     {
      "title": "Paras Defence IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZGhqR0RmcUZOdVVZR0FNTHFySW00SGY0Sk5JSXNfc2NmLXJRdW5XMzBqY21QY0h3dEFRQ0RGcDg0UGNab2t1ZWh5aFYwMVV5RXhENFMyQ0FmQQ?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Windlas Biotech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcGlHeWZoUFlmQXpDb0RyMTlEUUNxWTI4M2NqSjluWnpIT3FqOVZLUFUwZlJUVGNoRk9ZU0VRTjQ2S05lRkllbXdyNnFra0dUQXNZTUl5bVpOZzVJ?oc=5",
      "when": "09 Dec"
     }
    ],
@@ -179,15 +160,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sansera Engineering",
+   "name": "Windlas Biotech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sansera Engineering IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5YThFMDB5aGNLMUltSnVyY3pfcHM5ZnZBMjduZWRWS0F4a0NFQlo4Sm9uZVplTzFyR0sxdlkyN1hzdmx3NTVjTDc2eG5CVjl3RXo4eW9iTnVRdTdqSDRkc25n?oc=5",
-     "when": "10 Dec"
+     "title": "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcGlHeWZoUFlmQXpDb0RyMTlEUUNxWTI4M2NqSjluWnpIT3FqOVZLUFUwZlJUVGNoRk9ZU0VRTjQ2S05lRkllbXdyNnFra0dUQXNZTUl5bVpOZzVJ?oc=5",
+     "when": "09 Dec"
     }
    ],
    "score": 50,
@@ -198,15 +179,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "India Pesticides",
+   "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "India Pesticides IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VYVpSLXRlQWYwMXdTZlBuNW5wQWN2b3NqZm13UWF6UnpXN2NGSURzTW9ZTVAyM3BrN21qTU9rWm9CbEc4RHRMV1c5a0xuMmRDeFFpMDZFTWs?oc=5",
-     "when": "10 Dec"
+     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "12 Dec"
     }
    ],
    "score": 50,
@@ -226,6 +207,25 @@
      "title": "Cyber Media Research IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mc3NINEc2U0VocWF2UC1QcVFCTW93d1FWSnRwODVVSEotbGV1U2VrbnNnX2h2ZTRxRXg3UHA2NVRVcm9PSkx4TmwtZ0xfRGpEQ1Z3UnRDajJlVjFObXpBOHQ0WQ?oc=5",
      "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Jay Jalaram Tech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Jay Jalaram Tech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZDVUc1FWeTJiQkpGQXNhaTBiWkFuUWNlOXhBN1B0WGZGVlJld1RkNFhTZWs3aTZ2cDBkOS1LQjlVUUx5UGUzNk0zd01DTTZyc29YWjJtMmUzZXVmMlE?oc=5",
+     "when": "08 Dec"
     }
    ],
    "score": 50,
