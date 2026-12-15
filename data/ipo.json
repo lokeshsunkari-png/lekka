@@ -1,26 +1,7 @@
 {
- "updatedAt": "2026-12-15T12:53:12+00:00",
- "updatedIST": "15 Dec 2026, 06:23 PM IST",
+ "updatedAt": "2026-12-15T22:18:16+00:00",
+ "updatedIST": "16 Dec 2026, 03:48 AM IST",
  "ipos": [
-  {
-   "name": "Carlsberg India",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Carlsberg India IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "15 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
   {
    "name": "India Pesticides",
    "status": "upcoming",
@@ -60,15 +41,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sterling and Wilson",
+   "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sterling and Wilson IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GQWFEb2pCWHQ3b2l6Tm9Fa1VveDA5MWFsbTM3dDhxN3k2V2lfZFFPWkNRZXl0MkZaUGdJRnZCaGtPMDYzMjJQSkp6RnhWS0hJNkFyZkRDU0h2dEI4UGN2QlN3?oc=5",
-     "when": "11 Dec"
+     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
@@ -98,15 +79,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Anjali Labtech",
+   "name": "Apar Advertisers",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "15 Dec"
+     "title": "Apar Advertisers IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
@@ -136,15 +117,34 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Apar Advertisers",
+   "name": "Ujin Pharma",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Apar Advertisers IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
-     "when": "14 Dec"
+     "title": "Ujin Pharma IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZZGQtcTNPOWdUbndpN2xRdTFXeGY2eHdKeTJXUElNb0ozZDZlQnZUWFRYR1pkdi1RRUMxcVNDSlhrZXlIaHdsT0w5dGlPTmhJVFR6VVo2aw?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "RBL Bank",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -174,15 +174,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Krsnaa Diagnostics",
+   "name": "Advanced Enzyme Technologies",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Krsnaa Diagnostics IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RUlPWlc3cERoTFVSemEtSEJmd1JjUmVKVDRaLUdVYXpjVWpmdnJ5SUQxdTVla00xLThDT1lmWm0wWF95My1mY1BLUktSdThPVUNFcFg3OHBXQzRBSmpJUw?oc=5",
-     "when": "09 Dec"
+     "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -193,20 +193,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Dasra Healthcare",
+   "name": "Krsnaa Diagnostics",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Dasra Healthcare IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zQ3ltdU5tNExjcWZ2VjRQTEhLT0xrMVBaWDNxQUJqZnNhYmllcTJKelFtbmVjVzBSR05CQUZQMWN3QmYxQjVnSDNENm9fdWk1UFJRc3JFZnhHUjVXTmc?oc=5",
-     "when": "15 Dec"
-    },
-    {
-     "title": "Dasra Healthcare IPO 2026: Date, Price Band, Issue Size & Key Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUdOSHVhbFdqbTZDUDdHcGlEX01vbWJ1el9lYVJQdktlcFR3WkdFeFJhcG1HbDVpTmZIM2dYRGVHQTY0OEVQc25CVGl2cFZYMFdxNzBIY2RiWHhoQmV4ZWlVeWZRcG9iOHpreW5vMEMtUEdBbGlkVVllSXZ3TGljb0cxU3ZLOVdPQUE?oc=5",
-     "when": "14 Dec"
+     "title": "Krsnaa Diagnostics IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RUlPWlc3cERoTFVSemEtSEJmd1JjUmVKVDRaLUdVYXpjVWpmdnJ5SUQxdTVla00xLThDT1lmWm0wWF95My1mY1BLUktSdThPVUNFcFg3OHBXQzRBSmpJUw?oc=5",
+     "when": "09 Dec"
     }
    ],
    "score": 50,
