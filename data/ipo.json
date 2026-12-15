@@ -1,55 +1,17 @@
 {
- "updatedAt": "2026-12-14T18:04:34+00:00",
- "updatedIST": "14 Dec 2026, 11:34 PM IST",
+ "updatedAt": "2026-12-15T12:53:12+00:00",
+ "updatedIST": "15 Dec 2026, 06:23 PM IST",
  "ipos": [
   {
-   "name": "OYO",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "OYO IPO booked 40% as QIBs drive demand on Day 1. Check key details - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU1A0eXRYRTlLMDNvdXFuQjVuZ2YwV2I1b0EyR1JHRHo1NDY2ZkpmRG9sYXNKRDJBa0poSnBxRExncEh4enh4YWd6WjVNdk9tSDA4NFZoQ3JUbGE1NHFoUlI2ekdaQnU2dzdxMDBpelBEbHdpVW9fMHFjbk5waUVVV2JESTA0QXBzMkltWGNsQS0tMF94SkFKRWRtdkphX1NKdjExd1RCbDQ1TE5icVNncGI4aHFaTVRXY0IzalNDc0d0SUxLUmVUaVQzT0hmVHRwd21taHpyMFJVeGtZS19la1FKLTVnUE94RG9pcVdOZGNGRWU5dThpd3NHMXdEUdIBgwJBVV95cUxPdVlvb3J6c0h3QUh5ZDVNc1hKX0FpMWhQQnJQSDV6TWFiMDNtSTFDX3BSY0JJclFlWm1oUGNOMEFva1FfR1UzMUV5SmtNN2R1RlVuNk5SUlpsX2d3T01NMTFtZ0Q4QUNIOHVoWTdPSGgzbmhCRnBpUnNVeGZHRGJHaVBVX2lkQ2Q0a2hrYzRqNFBIbHFJUmthajAwbWVDc0hsNXRzTUw2RTljV1ZMQnRSa29ENU1ZS0cwOVZwcnJWNVVoYkRiV01lSHNlbmVVM0w4U0dCdDE0Zkd2QkJQZXRuVGtKR2NxWDNTamxSeFJMcXE3VGI1azFrcnJlQkJBUTNhZ2w0?oc=5",
-     "when": "11 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Kalyan Jewellers India",
+   "name": "Carlsberg India",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Kalyan Jewellers India IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5bnpkbzNQclZkYkJ2S0lDR01SWjAxVFduTWotZjBSVTVfQ0hvc1RidnJDeVZiLXBScVc1dG5KbVZ3XzcxQ2xsS3dNOS1NdV9xZjd3SHhla2F0Zk11QllncTBLMFBzZw?oc=5",
-     "when": "09 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Atomberg Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Atomberg Technologies IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
-     "when": "11 Dec"
+     "title": "Carlsberg India IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -79,6 +41,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Kalyan Jewellers India",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Kalyan Jewellers India IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5bnpkbzNQclZkYkJ2S0lDR01SWjAxVFduTWotZjBSVTVfQ0hvc1RidnJDeVZiLXBScVc1dG5KbVZ3XzcxQ2xsS3dNOS1NdV9xZjd3SHhla2F0Zk11QllncTBLMFBzZw?oc=5",
+     "when": "09 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Sterling and Wilson",
    "status": "upcoming",
    "sme": false,
@@ -98,15 +79,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Equirus Capital",
+   "name": "Atomberg Technologies",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Equirus Capital IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sV0tsUGE0NndIVzlrVFQ0cVJ1czZwaGo4aVlSOE9yZkNjbDVtYi1xV1BkZXp5Mktkd08yZEVUb01CODJ4RVJFTFBMcDllQnlkZWNqcnBjTXpkaDhf?oc=5",
-     "when": "09 Dec"
+     "title": "Atomberg Technologies IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
+     "when": "11 Dec"
     }
    ],
    "score": 50,
@@ -125,7 +106,7 @@
     {
      "title": "Anjali Labtech IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "14 Dec"
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -144,6 +125,25 @@
     {
      "title": "Harit Industries IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3bVZPTDJfTi16R1pZWldvR0lKSWVEa0Y0dDJjaXYwLVlldjVjVE82NVJNRk5ZeTNuVV9tTjhPNnpCazJoZzRScU1JX2NXclR3Q240TjkyYzNuTzhlYmc?oc=5",
+     "when": "14 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Apar Advertisers",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Apar Advertisers IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
      "when": "14 Dec"
     }
    ],
@@ -174,33 +174,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Apar Advertisers",
+   "name": "Krsnaa Diagnostics",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Apar Advertisers IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
-     "when": "14 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Veritas Finance",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZFBIaUxVXzkyLVJkYVhJRkN6bG9WM0szR0twUmxvLWM0RjRERXdQZHBqVTlnMEZvVkZfX3dhamhhZFZpckdBQktJSU5Odk50c05hLWNYRjVWbmtl?oc=5",
+     "title": "Krsnaa Diagnostics IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RUlPWlc3cERoTFVSemEtSEJmd1JjUmVKVDRaLUdVYXpjVWpmdnJ5SUQxdTVla00xLThDT1lmWm0wWF95My1mY1BLUktSdThPVUNFcFg3OHBXQzRBSmpJUw?oc=5",
      "when": "09 Dec"
     }
    ],
@@ -212,15 +193,39 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Carlsberg India",
+   "name": "Dasra Healthcare",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xM0I5aGxROTh5d21hYVNSaDlxajZ4S0E3M1lQbllnX2poWUUwYmQ0Umx2X09PMjlkclFLamlrRERESnBJcnJOLXAxblJVX2htQTdRWlI1dw?oc=5",
+     "title": "Dasra Healthcare IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zQ3ltdU5tNExjcWZ2VjRQTEhLT0xrMVBaWDNxQUJqZnNhYmllcTJKelFtbmVjVzBSR05CQUZQMWN3QmYxQjVnSDNENm9fdWk1UFJRc3JFZnhHUjVXTmc?oc=5",
+     "when": "15 Dec"
+    },
+    {
+     "title": "Dasra Healthcare IPO 2026: Date, Price Band, Issue Size & Key Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUdOSHVhbFdqbTZDUDdHcGlEX01vbWJ1el9lYVJQdktlcFR3WkdFeFJhcG1HbDVpTmZIM2dYRGVHQTY0OEVQc25CVGl2cFZYMFdxNzBIY2RiWHhoQmV4ZWlVeWZRcG9iOHpreW5vMEMtUEdBbGlkVVllSXZ3TGljb0cxU3ZLOVdPQUE?oc=5",
      "when": "14 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Aditya Birla Sun Life AMC",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Aditya Birla Sun Life AMC IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXclphY0JjTFBFOWdaem52cFdReUU4RHJaVVdVVGsxSzF5YW42YndRSDN3eXM0U0J0Mk11QVIxQlFkWkZtUUZFcjBmMjVyLTZyYlp4aWdXdTctYU1IRnhxWkFyN3NsYjZ0V2c?oc=5",
+     "when": "09 Dec"
     }
    ],
    "score": 50,
