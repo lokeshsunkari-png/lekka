@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T13:47:12+00:00",
- "updatedIST": "16 Dec 2026, 07:17 PM IST",
+ "updatedAt": "2026-12-16T18:09:56+00:00",
+ "updatedIST": "16 Dec 2026, 11:39 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -31,13 +31,13 @@
    "chg30Pct": -7.03
   },
   "brent": {
-   "last": 83.83,
+   "last": 84.6,
    "prev": 83.17,
-   "chgPct": 0.79,
+   "chgPct": 1.72,
    "high52": 118.35,
    "low52": 58.92,
-   "offHighPct": -29.17,
-   "chg30Pct": -9.31
+   "offHighPct": -28.52,
+   "chg30Pct": -8.48
   },
   "usdinr": {
    "last": 92.08,
@@ -49,31 +49,37 @@
    "chg30Pct": -2.0
   },
   "gold": {
-   "last": 117784.27,
+   "last": 117516.44,
    "prev": 120623.93,
-   "chgPct": -2.35,
+   "chgPct": -2.58,
    "high52": 171618.28,
    "low52": 113437.67,
-   "offHighPct": -31.37,
-   "chg30Pct": -5.27,
-   "usdOz": 3650.1
+   "offHighPct": -31.52,
+   "chg30Pct": -5.48,
+   "usdOz": 3641.8
   },
   "silver": {
-   "last": 135787.03,
+   "last": 135044.84,
    "prev": 138555.69,
-   "chgPct": -2.0,
+   "chgPct": -2.53,
    "high52": 371349.13,
    "low52": 129242.91,
-   "offHighPct": -63.43,
-   "chg30Pct": -10.06,
-   "usdOz": 42.08
+   "offHighPct": -63.63,
+   "chg30Pct": -10.55,
+   "usdOz": 41.85
   }
  },
  "alerts": [
   {
+   "id": "gold-move-20261216",
+   "level": "tip",
+   "title": "Gold fell 2.6% today",
+   "body": "Keep buying only your monthly gold SIP. No lumpsum."
+  },
+  {
    "id": "oil-low-20261216",
    "level": "good",
-   "title": "Brent crude $84",
+   "title": "Brent crude $85",
    "body": "Lower oil helps India: inflation, rupee and stocks. No change to your plan."
   }
  ],
