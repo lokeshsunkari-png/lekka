@@ -1,43 +1,43 @@
 {
- "updatedAt": "2026-12-16T18:09:56+00:00",
- "updatedIST": "16 Dec 2026, 11:39 PM IST",
+ "updatedAt": "2026-12-17T00:24:40+00:00",
+ "updatedIST": "17 Dec 2026, 05:54 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
-   "last": 25666.7,
-   "prev": 25900.6,
-   "chgPct": -0.9,
+   "last": 25900.6,
+   "prev": 25931.5,
+   "chgPct": -0.12,
    "high52": 26328.55,
    "low52": 22231.8,
-   "offHighPct": -2.51,
-   "chg30Pct": 1.49
+   "offHighPct": -1.63,
+   "chg30Pct": 3.01
   },
   "sensex": {
    "last": 83528.36,
-   "prev": 84459.91,
-   "chgPct": -1.1,
+   "prev": 84602.55,
+   "chgPct": -1.27,
    "high52": 85762.01,
    "low52": 71593.24,
    "offHighPct": -2.6,
-   "chg30Pct": 1.73
+   "chg30Pct": 2.37
   },
   "vix": {
-   "last": 14.58,
-   "prev": 14.25,
-   "chgPct": 2.3,
+   "last": 14.25,
+   "prev": 14.97,
+   "chgPct": -4.81,
    "high52": 27.89,
    "low52": 9.15,
-   "offHighPct": -47.73,
-   "chg30Pct": -7.03
+   "offHighPct": -48.91,
+   "chg30Pct": -8.06
   },
   "brent": {
-   "last": 84.6,
+   "last": 84.87,
    "prev": 83.17,
-   "chgPct": 1.72,
+   "chgPct": 2.04,
    "high52": 118.35,
    "low52": 58.92,
-   "offHighPct": -28.52,
-   "chg30Pct": -8.48
+   "offHighPct": -28.29,
+   "chg30Pct": -8.19
   },
   "usdinr": {
    "last": 92.08,
@@ -49,35 +49,29 @@
    "chg30Pct": -2.0
   },
   "gold": {
-   "last": 117516.44,
+   "last": 118833.01,
    "prev": 120623.93,
-   "chgPct": -2.58,
+   "chgPct": -1.48,
    "high52": 171618.28,
    "low52": 113437.67,
-   "offHighPct": -31.52,
-   "chg30Pct": -5.48,
-   "usdOz": 3641.8
+   "offHighPct": -30.76,
+   "chg30Pct": -4.42,
+   "usdOz": 3682.6
   },
   "silver": {
-   "last": 135044.84,
+   "last": 137900.63,
    "prev": 138555.69,
-   "chgPct": -2.53,
+   "chgPct": -0.47,
    "high52": 371349.13,
    "low52": 129242.91,
-   "offHighPct": -63.63,
-   "chg30Pct": -10.55,
-   "usdOz": 41.85
+   "offHighPct": -62.86,
+   "chg30Pct": -8.66,
+   "usdOz": 42.73
   }
  },
  "alerts": [
   {
-   "id": "gold-move-20261216",
-   "level": "tip",
-   "title": "Gold fell 2.6% today",
-   "body": "Keep buying only your monthly gold SIP. No lumpsum."
-  },
-  {
-   "id": "oil-low-20261216",
+   "id": "oil-low-20261217",
    "level": "good",
    "title": "Brent crude $85",
    "body": "Lower oil helps India: inflation, rupee and stocks. No change to your plan."

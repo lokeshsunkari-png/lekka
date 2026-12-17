@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T18:09:57+00:00",
- "updatedIST": "16 Dec 2026, 11:39 PM IST",
+ "updatedAt": "2026-12-17T00:24:40+00:00",
+ "updatedIST": "17 Dec 2026, 05:54 AM IST",
  "ipos": [
   {
    "name": "OYO",
@@ -12,6 +12,79 @@
      "title": "OYO IPO booked 40% as QIBs drive demand on Day 1. Check key details - The Economic Times",
      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU1A0eXRYRTlLMDNvdXFuQjVuZ2YwV2I1b0EyR1JHRHo1NDY2ZkpmRG9sYXNKRDJBa0poSnBxRExncEh4enh4YWd6WjVNdk9tSDA4NFZoQ3JUbGE1NHFoUlI2ekdaQnU2dzdxMDBpelBEbHdpVW9fMHFjbk5waUVVV2JESTA0QXBzMkltWGNsQS0tMF94SkFKRWRtdkphX1NKdjExd1RCbDQ1TE5icVNncGI4aHFaTVRXY0IzalNDc0d0SUxLUmVUaVQzT0hmVHRwd21taHpyMFJVeGtZS19la1FKLTVnUE94RG9pcVdOZGNGRWU5dThpd3NHMXdEUdIBgwJBVV95cUxPdVlvb3J6c0h3QUh5ZDVNc1hKX0FpMWhQQnJQSDV6TWFiMDNtSTFDX3BSY0JJclFlWm1oUGNOMEFva1FfR1UzMUV5SmtNN2R1RlVuNk5SUlpsX2d3T01NMTFtZ0Q4QUNIOHVoWTdPSGgzbmhCRnBpUnNVeGZHRGJHaVBVX2lkQ2Q0a2hrYzRqNFBIbHFJUmthajAwbWVDc0hsNXRzTUw2RTljV1ZMQnRSa29ENU1ZS0cwOVZwcnJWNVVoYkRiV01lSHNlbmVVM0w4U0dCdDE0Zkd2QkJQZXRuVGtKR2NxWDNTamxSeFJMcXE3VGI1azFrcnJlQkJBUTNhZ2w0?oc=5",
      "when": "11 Dec"
+    },
+    {
+     "title": "OYO IPO: Rs 3,350-crore issue opens for subscription; should you apply? 5 key factors to know - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2p1eVVMZWZQbk9sb28yNy0yY29QdmdzT21NaUw2X0cwdHZQR1dDckhmOFRxQnJTV2Q0TUFMckxvQ2hxa3lDLUpIRUNzVk9yczdQUFpLRnpzVnRMUG9Qd2NjT1hPdDktYXNiT2dhNHNYZVBpendyQkYtNVhmRGREckROQzFWak1QTGdUU0E3ZEw0aUM3bHJ3N3dDY04ydkJIRmtYZFJtYkZKczZYR3VoTkhwWDRxWVhqUFVtVWpubHN0ZEtEUWZaNWllRndhTWpEUWY3SnY3RmV2MzlSaS1oUEx5ZDVUa2hvUThjM0hhNi3SAfYBQVVfeXFMTS1mRzJfNHVXY3d1VTdsTDFIUzJaUDBVZ0FmY0kxLUQwXzZtbTU1TmNPLXVaRUZvcGJrQlVoM1djdjNxYnRpSXZ2MWQwcGVwX19qRzFER0lTcWdvWDZVWE5VTTNNUE1vTHhISm9md1lSaUtiR01sZ1BuR1RuNktYR19GeHV5b0ZVTGI3dGVzU2ltVXRSeWVTZjVyTTNvNVkzSFp6UDMyRnhSTXQwTVhHV28zSnpBOEdsSUNSdnZPdlpRaGFzMlhHTkp1OW05TkM4NzdqaUc5emVqRTNETGozbWpWcERHcVRJNVVmdE4wRmFJR0pKWk9R?oc=5",
+     "when": "11 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Laurus Labs",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Laurus Labs IPO Subscription Status: Subscribed 0x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTnFKTUpERXZISmMtaEV3dXNkVDYyZnlUT2U4WXY1NDEtb3pKQXA4MVJqLU5RckNTTGk5QjVQZW1LRjA4VjByMWNsUWNYM0RMVDRSQWpyM29oQzd6OGU1Vkc4TTNMV00?oc=5",
+     "when": "15 Dec"
+    }
+   ],
+   "subscription": 0,
+   "score": 35,
+   "verdict": "SKIP",
+   "reasons": [
+    "subscribed 0.0× so far"
+   ],
+   "guess": "−15% to +5% (guess)"
+  },
+  {
+   "name": "APPL Containers Ltd",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "APPL Containers Ltd IPO: ₹306.72 Crore Mainboard Issue Opens December 17 - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFBjWTRycm5BcTdPdkMxc3lYRzRoV1ZINk9GZjk0V1FxNzE1QmM5Q2RINlZjYl9XdEpBNnBYMEJMSE1vNHFmUTc3WWlEaTlZeHBBbmNFOWpuajdZMm5JVHFFSU1DVUJ1X3J6d2NPbXIxN3VIZ1VDNGNKSW9ZUThpdFFXVE5vajJNVXhucXl1OE1lWWNmWUFRRHpnX1g?oc=5",
+     "when": "11 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Carlsberg India",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
+     "when": "17 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO 2026: Dates, Price Band and Review - Univest",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lWFQ5ZUNKWUxDeGFQczZfbkJKSV84bmpUazI2ekhiMHcza0c5c005YnNaY0lnd1o2bTdtZWdnZFVlTGJqbXhqa0UyR1FsUEk4WnJ3T3QybG50Sl9UdExXQkN3M05HSFFuTHdURDJUeTBjWHNVUktYblpnRQ?oc=5",
+     "when": "15 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO - 12 IPOs to track this week. Check price bands, issue sizes before subscription - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVS1xaE5qUE1UNUJlUGhOSjRWQTE2QlNfNFJQOXhuR1FIeVV6MEZpT3dObF9laVY5WGVmZG4zd1JTZ3duRnBLQ01faXNYWU9ER1loYTJ4UjMtaVZNc0JtWFk2ZjllWHRtNjlYTUVFRHp1MVFiQ0tKZm02OGdMV2ZaY3lMVGdua3hCS1FLZHhfU3RLMDEzMk1VZHNab2NpRlJtRWcyNm8tSU52dG0xZWRJeUw5MjN3dGJvakF6aC1jUWdSUUZVcFJkVnlHRFAtUG5uNDVTTENVSU9rTmVhNzB0YXMxdnAwcEFqbGFfNzF0UjR1VUlFMUxvRV9mMW4?oc=5",
+     "when": "14 Dec"
     }
    ],
    "score": 50,
@@ -49,25 +122,6 @@
     {
      "title": "Apar Advertisers IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
      "when": "16 Dec"
     }
    ],
@@ -117,20 +171,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Dasra Healthcare",
+   "name": "InCred Holdings",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Dasra Healthcare IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zQ3ltdU5tNExjcWZ2VjRQTEhLT0xrMVBaWDNxQUJqZnNhYmllcTJKelFtbmVjVzBSR05CQUZQMWN3QmYxQjVnSDNENm9fdWk1UFJRc3JFZnhHUjVXTmc?oc=5",
+     "title": "InCred Holdings IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lN3BJVDBSYk93MXd2WGppdnp1RFJwbi15NnAzVjFxUVhfUEVpaE1lOFphdHBNdndPcVEtbTZaeFM4Z2FzbmtKU3hObWJ6SHZmbHhXSmVmLVBpcWxpQlN2RFRwcHdETEZWQzlMSg?oc=5",
      "when": "16 Dec"
-    },
-    {
-     "title": "Dasra Healthcare IPO 2026: Date, Price Band, Issue Size & Key Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUdOSHVhbFdqbTZDUDdHcGlEX01vbWJ1el9lYVJQdktlcFR3WkdFeFJhcG1HbDVpTmZIM2dYRGVHQTY0OEVQc25CVGl2cFZYMFdxNzBIY2RiWHhoQmV4ZWlVeWZRcG9iOHpreW5vMEMtUEdBbGlkVVllSXZ3TGljb0cxU3ZLOVdPQUE?oc=5",
-     "when": "14 Dec"
     }
    ],
    "score": 50,
@@ -160,52 +209,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "InCred Holdings",
+   "name": "PlatinumOne Business",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "InCred Holdings IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lN3BJVDBSYk93MXd2WGppdnp1RFJwbi15NnAzVjFxUVhfUEVpaE1lOFphdHBNdndPcVEtbTZaeFM4Z2FzbmtKU3hObWJ6SHZmbHhXSmVmLVBpcWxpQlN2RFRwcHdETEZWQzlMSg?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Atomberg Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Atomberg Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
-     "when": "11 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Spandana Sphoorty",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Spandana Sphoorty IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzT3RJWVJ2VC11SHNZWDZEMVBNekxnTjk2VGVQaTlKT1ZCVkJJSnREaEJzcDZKUzlSM0plcWVNRWJjMms2ZHA3czF6akVPYW85U3pEUTVKUHd0RVRzeS13?oc=5",
+     "title": "PlatinumOne Business IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8ycE5KR3RFLVRSM0tWcGM1MjI2bmtVN3dRTVJPV3VqdHEtQXBQd1dLTC11OFBSbDFtSGpKZzhVbmc3X1ROaWoxTVRpYlVqcUQyWEZfdF84SmhlTi10bTBLd1JEYw?oc=5",
      "when": "10 Dec"
     }
    ],
@@ -217,15 +228,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Krishna Buildspace",
+   "name": "Darshan Orna",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Krishna Buildspace IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRGg1ZTlLeXBKdEw0amVvanRPN1l1dG53MGE3dzZDNDROZmo4OXNNLUtlbmVDaTNxY3pfNDNMUDgyc2Nrd1RDMHdzcWdNMDRaQzF3am5oM1d0S05OS2JURA?oc=5",
-     "when": "16 Dec"
+     "title": "Darshan Orna IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54c1BxeUFmRGhsczZtV2d4ZHFwcHhpd2VKRTA5T3FXYnhrVUxBYjBZYUV0NXZiZE55ZDBOSENfaW1kNVNnNlJCbFF3NWdybXh5bVM3dWg4Ukc?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
