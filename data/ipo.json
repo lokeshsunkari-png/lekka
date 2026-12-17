@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T15:15:11+00:00",
- "updatedIST": "17 Dec 2026, 08:45 PM IST",
+ "updatedAt": "2026-12-17T15:36:26+00:00",
+ "updatedIST": "17 Dec 2026, 09:06 PM IST",
  "ipos": [
   {
    "name": "OYO",
@@ -38,11 +38,6 @@
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO: Price Band, Issue Size, Dates and Business Overview - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFo5UWlIY3VaMFFzMFJrckdvY3dtR3c3LTVZdTZsREItZjJiMjg1TTIwRGlsaE56RlRVTUo1QU1KT2FLaHFTM1NsNnlPdFNVMDQzNDNaV1JVWnVKM1Y4NGFIUzM4TnhPajZJZ0tCOFdEV3dfeTF1Ml9XZDM5WmpUdVpUVzFtaC1FMmpnUFZOZ0g0N3B5OE5seGp4WFBDMjA?oc=5",
-     "when": "14 Dec"
-    },
-    {
      "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
      "when": "17 Dec"
@@ -51,6 +46,11 @@
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
      "when": "17 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO 2026: Dates, Price Band and Review - Univest",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lWFQ5ZUNKWUxDeGFQczZfbkJKSV84bmpUazI2ekhiMHcza0c5c005YnNaY0lnd1o2bTdtZWdnZFVlTGJqbXhqa0UyR1FsUEk4WnJ3T3QybG50Sl9UdExXQkN3M05HSFFuTHdURDJUeTBjWHNVUktYblpnRQ?oc=5",
+     "when": "15 Dec"
     }
    ],
    "subscription": 0.8,
@@ -119,25 +119,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sterling and Wilson",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sterling and Wilson IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GQWFEb2pCWHQ3b2l6Tm9Fa1VveDA5MWFsbTM3dDhxN3k2V2lfZFFPWkNRZXl0MkZaUGdJRnZCaGtPMDYzMjJQSkp6RnhWS0hJNkFyZkRDU0h2dEI4UGN2QlN3?oc=5",
-     "when": "11 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
@@ -190,6 +171,25 @@
      "title": "Darshan Orna IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54c1BxeUFmRGhsczZtV2d4ZHFwcHhpd2VKRTA5T3FXYnhrVUxBYjBZYUV0NXZiZE55ZDBOSENfaW1kNVNnNlJCbFF3NWdybXh5bVM3dWg4Ukc?oc=5",
      "when": "15 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sterling and Wilson",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sterling and Wilson IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GQWFEb2pCWHQ3b2l6Tm9Fa1VveDA5MWFsbTM3dDhxN3k2V2lfZFFPWkNRZXl0MkZaUGdJRnZCaGtPMDYzMjJQSkp6RnhWS0hJNkFyZkRDU0h2dEI4UGN2QlN3?oc=5",
+     "when": "11 Dec"
     }
    ],
    "score": 50,
