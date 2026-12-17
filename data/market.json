@@ -1,43 +1,43 @@
 {
- "updatedAt": "2026-12-17T15:36:25+00:00",
- "updatedIST": "17 Dec 2026, 09:06 PM IST",
+ "updatedAt": "2026-12-17T19:50:11+00:00",
+ "updatedIST": "18 Dec 2026, 01:20 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
    "last": 25660.25,
-   "prev": 25666.7,
-   "chgPct": -0.03,
+   "prev": 25900.6,
+   "chgPct": -0.93,
    "high52": 26328.55,
    "low52": 22231.8,
    "offHighPct": -2.54,
-   "chg30Pct": 1.07
+   "chg30Pct": 1.46
   },
   "sensex": {
    "last": 83527.41,
-   "prev": 83537.32,
-   "chgPct": -0.01,
+   "prev": 84459.91,
+   "chgPct": -1.1,
    "high52": 85762.01,
    "low52": 71593.24,
    "offHighPct": -2.61,
-   "chg30Pct": 1.21
+   "chg30Pct": 1.73
   },
   "vix": {
    "last": 14.16,
-   "prev": 14.58,
-   "chgPct": -2.86,
+   "prev": 14.25,
+   "chgPct": -0.61,
    "high52": 27.89,
    "low52": 9.15,
    "offHighPct": -49.22,
-   "chg30Pct": -8.74
+   "chg30Pct": -9.67
   },
   "brent": {
-   "last": 86.79,
+   "last": 87.41,
    "prev": 86.18,
-   "chgPct": 0.71,
+   "chgPct": 1.43,
    "high52": 118.35,
    "low52": 59.68,
-   "offHighPct": -26.67,
-   "chg30Pct": -6.82
+   "offHighPct": -26.14,
+   "chg30Pct": -6.15
   },
   "usdinr": {
    "last": 92.28,
@@ -49,26 +49,33 @@
    "chg30Pct": -1.27
   },
   "gold": {
-   "last": 119353.71,
+   "last": 120682.88,
    "prev": 117678.5,
-   "chgPct": 1.42,
+   "chgPct": 2.55,
    "high52": 171996.63,
    "low52": 113687.75,
-   "offHighPct": -30.61,
-   "chg30Pct": -4.49,
-   "usdOz": 3690.6
+   "offHighPct": -29.83,
+   "chg30Pct": -3.43,
+   "usdOz": 3731.7
   },
   "silver": {
-   "last": 140161.21,
+   "last": 141972.25,
    "prev": 133825.82,
-   "chgPct": 4.73,
+   "chgPct": 6.09,
    "high52": 372167.8,
    "low52": 129527.84,
-   "offHighPct": -62.34,
-   "chg30Pct": -8.35,
-   "usdOz": 43.34
+   "offHighPct": -61.85,
+   "chg30Pct": -7.16,
+   "usdOz": 43.9
   }
  },
- "alerts": [],
+ "alerts": [
+  {
+   "id": "gold-move-20261218",
+   "level": "warn",
+   "title": "Gold jumped 2.5% today",
+   "body": "Keep buying only your monthly gold SIP. No lumpsum."
+  }
+ ],
  "note": "Gold/silver = international price × USD/INR × India duty+GST factor (estimate). Jeweller rates differ by city and making charges."
 }
