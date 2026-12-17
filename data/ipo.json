@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T19:50:12+00:00",
- "updatedIST": "18 Dec 2026, 01:20 AM IST",
+ "updatedAt": "2026-12-17T23:42:46+00:00",
+ "updatedIST": "18 Dec 2026, 05:12 AM IST",
  "ipos": [
   {
    "name": "OYO",
@@ -9,19 +9,14 @@
    "source": "news",
    "headlines": [
     {
-     "title": "OYO IPO: Rs 3,350-crore issue opens for subscription; should you apply? 5 key factors to know - Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2p1eVVMZWZQbk9sb28yNy0yY29QdmdzT21NaUw2X0cwdHZQR1dDckhmOFRxQnJTV2Q0TUFMckxvQ2hxa3lDLUpIRUNzVk9yczdQUFpLRnpzVnRMUG9Qd2NjT1hPdDktYXNiT2dhNHNYZVBpendyQkYtNVhmRGREckROQzFWak1QTGdUU0E3ZEw0aUM3bHJ3N3dDY04ydkJIRmtYZFJtYkZKczZYR3VoTkhwWDRxWVhqUFVtVWpubHN0ZEtEUWZaNWllRndhTWpEUWY3SnY3RmV2MzlSaS1oUEx5ZDVUa2hvUThjM0hhNi3SAfYBQVVfeXFMTS1mRzJfNHVXY3d1VTdsTDFIUzJaUDBVZ0FmY0kxLUQwXzZtbTU1TmNPLXVaRUZvcGJrQlVoM1djdjNxYnRpSXZ2MWQwcGVwX19qRzFER0lTcWdvWDZVWE5VTTNNUE1vTHhISm9md1lSaUtiR01sZ1BuR1RuNktYR19GeHV5b0ZVTGI3dGVzU2ltVXRSeWVTZjVyTTNvNVkzSFp6UDMyRnhSTXQwTVhHV28zSnpBOEdsSUNSdnZPdlpRaGFzMlhHTkp1OW05TkM4NzdqaUc5emVqRTNETGozbWpWcERHcVRJNVVmdE4wRmFJR0pKWk9R?oc=5",
-     "when": "11 Dec"
-    },
-    {
      "title": "OYO IPO booked 40% as QIBs drive demand on Day 1. Check key details - The Economic Times",
      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU1A0eXRYRTlLMDNvdXFuQjVuZ2YwV2I1b0EyR1JHRHo1NDY2ZkpmRG9sYXNKRDJBa0poSnBxRExncEh4enh4YWd6WjVNdk9tSDA4NFZoQ3JUbGE1NHFoUlI2ekdaQnU2dzdxMDBpelBEbHdpVW9fMHFjbk5waUVVV2JESTA0QXBzMkltWGNsQS0tMF94SkFKRWRtdkphX1NKdjExd1RCbDQ1TE5icVNncGI4aHFaTVRXY0IzalNDc0d0SUxLUmVUaVQzT0hmVHRwd21taHpyMFJVeGtZS19la1FKLTVnUE94RG9pcVdOZGNGRWU5dThpd3NHMXdEUdIBgwJBVV95cUxPdVlvb3J6c0h3QUh5ZDVNc1hKX0FpMWhQQnJQSDV6TWFiMDNtSTFDX3BSY0JJclFlWm1oUGNOMEFva1FfR1UzMUV5SmtNN2R1RlVuNk5SUlpsX2d3T01NMTFtZ0Q4QUNIOHVoWTdPSGgzbmhCRnBpUnNVeGZHRGJHaVBVX2lkQ2Q0a2hrYzRqNFBIbHFJUmthajAwbWVDc0hsNXRzTUw2RTljV1ZMQnRSa29ENU1ZS0cwOVZwcnJWNVVoYkRiV01lSHNlbmVVM0w4U0dCdDE0Zkd2QkJQZXRuVGtKR2NxWDNTamxSeFJMcXE3VGI1azFrcnJlQkJBUTNhZ2w0?oc=5",
      "when": "11 Dec"
     },
     {
-     "title": "OYO IPO ends Day 3 with 1.74x subscription; retail investor portion booked over 2.6 times - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRXcxTUpheXdqRlBPMkNuSV8xRk56WXI5M2ZGMjdScFRWZE00Y0pCbzdWdEpkNWZwQV9scG1UOVNBdS03TkdoQkJjUnh6TGc0MUVYUlRILUtMNGNVQjlaQ0tIby11WXJEUHpmQWNnMHEyeXdVTHJabnk5alAzbDJSODZZM3pYOXRGZjVmWjF5WkJqTWJsVk11b3ItNHVPeHBEQ0ZpOFBrUTdLaDRSYjV0R2I1S0xYZEJIUFdIa1RaSTJvdU4wNkdCa1dEUGx6VXJvWG1MREtsWUhrMEMtZDFXM3dSekVRemxVNzB5Mi16RVNUTzRf0gH6AUFVX3lxTE9wZzNIM3hyWnJodEhKMDFFbGEyN0lvRWdKTzJGbUFiamxRSDBCSG5JRWhfbzQ4ZTd5TTNkVWkySG5fT3dhcHMyS3laZmNTT3JneVN1TW55dWJyenFFYXRuQWJFNGQteXdYNkFTcnVQcmVqVXlDcEV3Q1p1cUNVSzlkUmhVU1lFY1dCVll4b3NIazJ4S0hIa2RPQW0yb2stbkVTUjZmTXZKTXREZGpYNjBLbkNXRk9RRVkwXzl6YlBjLXlreHoyMUIxUExfb0xOaDczSGVwbndXLUt6dkZBZDVHWFN1clV6eXNxcXBuZmFMVTQtbE01Vnl5Mnc?oc=5",
-     "when": "15 Dec"
+     "title": "OYO IPO: Rs 3,350-crore issue opens for subscription; should you apply? 5 key factors to know - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2p1eVVMZWZQbk9sb28yNy0yY29QdmdzT21NaUw2X0cwdHZQR1dDckhmOFRxQnJTV2Q0TUFMckxvQ2hxa3lDLUpIRUNzVk9yczdQUFpLRnpzVnRMUG9Qd2NjT1hPdDktYXNiT2dhNHNYZVBpendyQkYtNVhmRGREckROQzFWak1QTGdUU0E3ZEw0aUM3bHJ3N3dDY04ydkJIRmtYZFJtYkZKczZYR3VoTkhwWDRxWVhqUFVtVWpubHN0ZEtEUWZaNWllRndhTWpEUWY3SnY3RmV2MzlSaS1oUEx5ZDVUa2hvUThjM0hhNi3SAfYBQVVfeXFMTS1mRzJfNHVXY3d1VTdsTDFIUzJaUDBVZ0FmY0kxLUQwXzZtbTU1TmNPLXVaRUZvcGJrQlVoM1djdjNxYnRpSXZ2MWQwcGVwX19qRzFER0lTcWdvWDZVWE5VTTNNUE1vTHhISm9md1lSaUtiR01sZ1BuR1RuNktYR19GeHV5b0ZVTGI3dGVzU2ltVXRSeWVTZjVyTTNvNVkzSFp6UDMyRnhSTXQwTVhHV28zSnpBOEdsSUNSdnZPdlpRaGFzMlhHTkp1OW05TkM4NzdqaUc5emVqRTNETGozbWpWcERHcVRJNVVmdE4wRmFJR0pKWk9R?oc=5",
+     "when": "11 Dec"
     }
    ],
    "score": 50,
@@ -38,19 +33,19 @@
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
-     "when": "17 Dec"
+     "title": "Carlsberg India IPO: Dates, Price Band, Details & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaTZXY3N4cDhLQkJFRi1ickJEMmd2MDFNTmpJTF9MMGxaWHNGRHhLNVE2MDFqTnZ0RXNsMGtRNTh2d0M5Q3BqQVkybElNQ0thZ0tkejBwRko2V2ZDYWRUYW5wSQ?oc=5",
+     "when": "12 Dec"
     },
     {
      "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "17 Dec"
+     "when": "18 Dec"
     },
     {
-     "title": "Carlsberg India IPO 2026: Dates, Price Band and Review - Univest",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lWFQ5ZUNKWUxDeGFQczZfbkJKSV84bmpUazI2ekhiMHcza0c5c005YnNaY0lnd1o2bTdtZWdnZFVlTGJqbXhqa0UyR1FsUEk4WnJ3T3QybG50Sl9UdExXQkN3M05HSFFuTHdURDJUeTBjWHNVUktYblpnRQ?oc=5",
-     "when": "15 Dec"
+     "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
+     "when": "17 Dec"
     }
    ],
    "subscription": 0.8,
@@ -87,14 +82,33 @@
    "source": "news",
    "headlines": [
     {
-     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "17 Dec"
-    },
-    {
      "title": "Anjali Labtech IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSUNVelBMSlhMNTlRTW0wV3VIYXVkcXphaUdDaUZ3SHRIbTdtVDhBTUgxbEE3TEpFVDhuakdNWDlCRWh4eUhNdmpacHNKQWJWdVM5X0dxRlF1MHZwSGg3Zk93?oc=5",
      "when": "16 Dec"
+    },
+    {
+     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "18 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Ujin Pharma",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Ujin Pharma IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LVkVZc2dKWWs2SktPM1VhYTdPZFIxSUNaNTU2Z3VXcy1TdXNnRTVlVG1Nc214RW1IcTl5RFRQOXdLTXlQZm82dHIzNkY2Rm83dW5QaHowOXdRYkZHLXc?oc=5",
+     "when": "18 Dec"
     }
    ],
    "score": 50,
@@ -171,25 +185,6 @@
      "title": "Darshan Orna IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54c1BxeUFmRGhsczZtV2d4ZHFwcHhpd2VKRTA5T3FXYnhrVUxBYjBZYUV0NXZiZE55ZDBOSENfaW1kNVNnNlJCbFF3NWdybXh5bVM3dWg4Ukc?oc=5",
      "when": "15 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sterling and Wilson",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sterling and Wilson IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GQWFEb2pCWHQ3b2l6Tm9Fa1VveDA5MWFsbTM3dDhxN3k2V2lfZFFPWkNRZXl0MkZaUGdJRnZCaGtPMDYzMjJQSkp6RnhWS0hJNkFyZkRDU0h2dEI4UGN2QlN3?oc=5",
-     "when": "11 Dec"
     }
    ],
    "score": 50,
