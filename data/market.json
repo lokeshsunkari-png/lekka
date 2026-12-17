@@ -1,81 +1,74 @@
 {
- "updatedAt": "2026-12-17T00:24:40+00:00",
- "updatedIST": "17 Dec 2026, 05:54 AM IST",
+ "updatedAt": "2026-12-17T07:27:28+00:00",
+ "updatedIST": "17 Dec 2026, 12:57 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
-   "last": 25900.6,
-   "prev": 25931.5,
-   "chgPct": -0.12,
+   "last": 25655.95,
+   "prev": 25666.7,
+   "chgPct": -0.04,
    "high52": 26328.55,
    "low52": 22231.8,
-   "offHighPct": -1.63,
-   "chg30Pct": 3.01
+   "offHighPct": -2.55,
+   "chg30Pct": 1.06
   },
   "sensex": {
-   "last": 83528.36,
-   "prev": 84602.55,
-   "chgPct": -1.27,
+   "last": 83458.19,
+   "prev": 83537.32,
+   "chgPct": -0.09,
    "high52": 85762.01,
    "low52": 71593.24,
-   "offHighPct": -2.6,
-   "chg30Pct": 2.37
+   "offHighPct": -2.69,
+   "chg30Pct": 1.12
   },
   "vix": {
-   "last": 14.25,
-   "prev": 14.97,
-   "chgPct": -4.81,
+   "last": 14.29,
+   "prev": 14.58,
+   "chgPct": -2.02,
    "high52": 27.89,
    "low52": 9.15,
-   "offHighPct": -48.91,
-   "chg30Pct": -8.06
+   "offHighPct": -48.78,
+   "chg30Pct": -7.96
   },
   "brent": {
-   "last": 84.87,
-   "prev": 83.17,
-   "chgPct": 2.04,
+   "last": 86.36,
+   "prev": 86.18,
+   "chgPct": 0.21,
    "high52": 118.35,
-   "low52": 58.92,
-   "offHighPct": -28.29,
-   "chg30Pct": -8.19
+   "low52": 59.68,
+   "offHighPct": -27.03,
+   "chg30Pct": -7.28
   },
   "usdinr": {
-   "last": 92.08,
-   "prev": 92.18,
-   "chgPct": -0.11,
+   "last": 92.19,
+   "prev": 92.01,
+   "chgPct": 0.2,
    "high52": 96.88,
    "low52": 89.51,
-   "offHighPct": -4.95,
-   "chg30Pct": -2.0
+   "offHighPct": -4.84,
+   "chg30Pct": -1.37
   },
   "gold": {
-   "last": 118833.01,
-   "prev": 120623.93,
-   "chgPct": -1.48,
-   "high52": 171618.28,
-   "low52": 113437.67,
-   "offHighPct": -30.76,
-   "chg30Pct": -4.42,
-   "usdOz": 3682.6
+   "last": 119611.42,
+   "prev": 117559.91,
+   "chgPct": 1.75,
+   "high52": 171823.29,
+   "low52": 113573.18,
+   "offHighPct": -30.39,
+   "chg30Pct": -4.19,
+   "usdOz": 3702.3
   },
   "silver": {
-   "last": 137900.63,
-   "prev": 138555.69,
-   "chgPct": -0.47,
-   "high52": 371349.13,
-   "low52": 129242.91,
-   "offHighPct": -62.86,
-   "chg30Pct": -8.66,
-   "usdOz": 42.73
+   "last": 140133.04,
+   "prev": 133690.96,
+   "chgPct": 4.82,
+   "high52": 371792.75,
+   "low52": 129397.31,
+   "offHighPct": -62.31,
+   "chg30Pct": -8.27,
+   "usdOz": 43.38
   }
  },
- "alerts": [
-  {
-   "id": "oil-low-20261217",
-   "level": "good",
-   "title": "Brent crude $85",
-   "body": "Lower oil helps India: inflation, rupee and stocks. No change to your plan."
-  }
- ],
+ "alerts": [],
  "note": "Gold/silver = international price × USD/INR × India duty+GST factor (estimate). Jeweller rates differ by city and making charges."
 }
