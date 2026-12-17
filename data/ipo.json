@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T08:58:59+00:00",
- "updatedIST": "17 Dec 2026, 02:28 PM IST",
+ "updatedAt": "2026-12-17T15:15:11+00:00",
+ "updatedIST": "17 Dec 2026, 08:45 PM IST",
  "ipos": [
   {
    "name": "OYO",
@@ -38,9 +38,9 @@
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
-     "when": "17 Dec"
+     "title": "Carlsberg India IPO: Price Band, Issue Size, Dates and Business Overview - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFo5UWlIY3VaMFFzMFJrckdvY3dtR3c3LTVZdTZsREItZjJiMjg1TTIwRGlsaE56RlRVTUo1QU1KT2FLaHFTM1NsNnlPdFNVMDQzNDNaV1JVWnVKM1Y4NGFIUzM4TnhPajZJZ0tCOFdEV3dfeTF1Ml9XZDM5WmpUdVpUVzFtaC1FMmpnUFZOZ0g0N3B5OE5seGp4WFBDMjA?oc=5",
+     "when": "14 Dec"
     },
     {
      "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
@@ -48,16 +48,16 @@
      "when": "17 Dec"
     },
     {
-     "title": "Carlsberg India IPO 2026: Dates, Price Band and Review - Univest",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lWFQ5ZUNKWUxDeGFQczZfbkJKSV84bmpUazI2ekhiMHcza0c5c005YnNaY0lnd1o2bTdtZWdnZFVlTGJqbXhqa0UyR1FsUEk4WnJ3T3QybG50Sl9UdExXQkN3M05HSFFuTHdURDJUeTBjWHNVUktYblpnRQ?oc=5",
-     "when": "15 Dec"
+     "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
+     "when": "17 Dec"
     }
    ],
-   "subscription": 0.27,
+   "subscription": 0.8,
    "score": 35,
    "verdict": "SKIP",
    "reasons": [
-    "subscribed 0.3× so far"
+    "subscribed 0.8× so far"
    ],
    "guess": "−15% to +5% (guess)"
   },
@@ -119,82 +119,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Veritas Finance",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qYThQdkFFVnVmYXVzd1ZVLTh2UmRSWU5rRmpzTllTMnFtVFdQUU5jeHhUTG9rQURkMDB0YUo4ejdqc0EwSjJwMXBZYk15MUVKRGdtUGtpaWRtYUdjTGVPTTUtejBRd0dfUEFLXw?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "InCred Holdings",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "InCred Holdings IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lN3BJVDBSYk93MXd2WGppdnp1RFJwbi15NnAzVjFxUVhfUEVpaE1lOFphdHBNdndPcVEtbTZaeFM4Z2FzbmtKU3hObWJ6SHZmbHhXSmVmLVBpcWxpQlN2RFRwcHdETEZWQzlMSg?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Darshan Orna",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Darshan Orna IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54c1BxeUFmRGhsczZtV2d4ZHFwcHhpd2VKRTA5T3FXYnhrVUxBYjBZYUV0NXZiZE55ZDBOSENfaW1kNVNnNlJCbFF3NWdybXh5bVM3dWg4Ukc?oc=5",
-     "when": "15 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Apar Advertisers",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Sterling and Wilson",
    "status": "upcoming",
    "sme": false,
@@ -238,15 +162,91 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "ICICI Prudential Life Insurance Company",
+   "name": "Apar Advertisers",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "ICICI Prudential Life Insurance Company IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93T2dKSlk0cWJJTlZodzQzYTdScUttSW9CY1M0WXpRTVNjNk4tR1VLR2hSS2VQb1NvZTZRMlgtQ2hhbFByYTNnOVVNODJka2UwUGdjTjg2X0VZWWJmc29nTWZCYzJJM1NJMElLb1BISXljSHFfWHg0Z3I5TjE?oc=5",
+     "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Darshan Orna",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Darshan Orna IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54c1BxeUFmRGhsczZtV2d4ZHFwcHhpd2VKRTA5T3FXYnhrVUxBYjBZYUV0NXZiZE55ZDBOSENfaW1kNVNnNlJCbFF3NWdybXh5bVM3dWg4Ukc?oc=5",
      "when": "15 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sobo Films",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sobo Films IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5relFPcmNCd0FpRmdhMFlnX05JT3dfaXEzaUs2VWd2eHFHRWY1X29WR0pKcDhrVVI2c0kzQ1h5STRsa3VVQ2dId0lKbUJXYVdOd3EyVXdReDkwOXhQWko4MVNENVA2QQ?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Atomberg Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Atomberg Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
+     "when": "11 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Dasra Healthcare",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Dasra Healthcare IPO 2026: Date, Price Band, Issue Size & Key Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUdOSHVhbFdqbTZDUDdHcGlEX01vbWJ1el9lYVJQdktlcFR3WkdFeFJhcG1HbDVpTmZIM2dYRGVHQTY0OEVQc25CVGl2cFZYMFdxNzBIY2RiWHhoQmV4ZWlVeWZRcG9iOHpreW5vMEMtUEdBbGlkVVllSXZ3TGljb0cxU3ZLOVdPQUE?oc=5",
+     "when": "14 Dec"
     }
    ],
    "score": 50,
