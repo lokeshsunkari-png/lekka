@@ -1,31 +1,7 @@
 {
- "updatedAt": "2026-12-17T23:42:46+00:00",
- "updatedIST": "18 Dec 2026, 05:12 AM IST",
+ "updatedAt": "2026-12-18T05:40:50+00:00",
+ "updatedIST": "18 Dec 2026, 11:10 AM IST",
  "ipos": [
-  {
-   "name": "OYO",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "OYO IPO booked 40% as QIBs drive demand on Day 1. Check key details - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU1A0eXRYRTlLMDNvdXFuQjVuZ2YwV2I1b0EyR1JHRHo1NDY2ZkpmRG9sYXNKRDJBa0poSnBxRExncEh4enh4YWd6WjVNdk9tSDA4NFZoQ3JUbGE1NHFoUlI2ekdaQnU2dzdxMDBpelBEbHdpVW9fMHFjbk5waUVVV2JESTA0QXBzMkltWGNsQS0tMF94SkFKRWRtdkphX1NKdjExd1RCbDQ1TE5icVNncGI4aHFaTVRXY0IzalNDc0d0SUxLUmVUaVQzT0hmVHRwd21taHpyMFJVeGtZS19la1FKLTVnUE94RG9pcVdOZGNGRWU5dThpd3NHMXdEUdIBgwJBVV95cUxPdVlvb3J6c0h3QUh5ZDVNc1hKX0FpMWhQQnJQSDV6TWFiMDNtSTFDX3BSY0JJclFlWm1oUGNOMEFva1FfR1UzMUV5SmtNN2R1RlVuNk5SUlpsX2d3T01NMTFtZ0Q4QUNIOHVoWTdPSGgzbmhCRnBpUnNVeGZHRGJHaVBVX2lkQ2Q0a2hrYzRqNFBIbHFJUmthajAwbWVDc0hsNXRzTUw2RTljV1ZMQnRSa29ENU1ZS0cwOVZwcnJWNVVoYkRiV01lSHNlbmVVM0w4U0dCdDE0Zkd2QkJQZXRuVGtKR2NxWDNTamxSeFJMcXE3VGI1azFrcnJlQkJBUTNhZ2w0?oc=5",
-     "when": "11 Dec"
-    },
-    {
-     "title": "OYO IPO: Rs 3,350-crore issue opens for subscription; should you apply? 5 key factors to know - Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2p1eVVMZWZQbk9sb28yNy0yY29QdmdzT21NaUw2X0cwdHZQR1dDckhmOFRxQnJTV2Q0TUFMckxvQ2hxa3lDLUpIRUNzVk9yczdQUFpLRnpzVnRMUG9Qd2NjT1hPdDktYXNiT2dhNHNYZVBpendyQkYtNVhmRGREckROQzFWak1QTGdUU0E3ZEw0aUM3bHJ3N3dDY04ydkJIRmtYZFJtYkZKczZYR3VoTkhwWDRxWVhqUFVtVWpubHN0ZEtEUWZaNWllRndhTWpEUWY3SnY3RmV2MzlSaS1oUEx5ZDVUa2hvUThjM0hhNi3SAfYBQVVfeXFMTS1mRzJfNHVXY3d1VTdsTDFIUzJaUDBVZ0FmY0kxLUQwXzZtbTU1TmNPLXVaRUZvcGJrQlVoM1djdjNxYnRpSXZ2MWQwcGVwX19qRzFER0lTcWdvWDZVWE5VTTNNUE1vTHhISm9md1lSaUtiR01sZ1BuR1RuNktYR19GeHV5b0ZVTGI3dGVzU2ltVXRSeWVTZjVyTTNvNVkzSFp6UDMyRnhSTXQwTVhHV28zSnpBOEdsSUNSdnZPdlpRaGFzMlhHTkp1OW05TkM4NzdqaUc5emVqRTNETGozbWpWcERHcVRJNVVmdE4wRmFJR0pKWk9R?oc=5",
-     "when": "11 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
   {
    "name": "Carlsberg India",
    "status": "open",
@@ -100,15 +76,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Ujin Pharma",
+   "name": "RBL Bank",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Ujin Pharma IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LVkVZc2dKWWs2SktPM1VhYTdPZFIxSUNaNTU2Z3VXcy1TdXNnRTVlVG1Nc214RW1IcTl5RFRQOXdLTXlQZm82dHIzNkY2Rm83dW5QaHowOXdRYkZHLXc?oc=5",
-     "when": "18 Dec"
+     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -119,15 +95,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "RBL Bank",
+   "name": "Ujin Pharma",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
-     "when": "15 Dec"
+     "title": "Ujin Pharma IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LVkVZc2dKWWs2SktPM1VhYTdPZFIxSUNaNTU2Z3VXcy1TdXNnRTVlVG1Nc214RW1IcTl5RFRQOXdLTXlQZm82dHIzNkY2Rm83dW5QaHowOXdRYkZHLXc?oc=5",
+     "when": "18 Dec"
     }
    ],
    "score": 50,
@@ -157,15 +133,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Apar Advertisers",
+   "name": "Ndr Invit Trust",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
-     "when": "16 Dec"
+     "title": "Ndr Invit Trust IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PazQtZjdqcHlIMDQ4MkM5Nnp0azRXZTAxT1R1eFZ3YWVCbWkyYnF5Y0JuT1JVLTdqT3R4a2h2VG1TTW8xZ2JKaEdYR0Y3ckhBMTlER2xselZIcXFWSGU2YV9uSQ?oc=5",
+     "when": "18 Dec"
     }
    ],
    "score": 50,
@@ -242,6 +218,25 @@
      "title": "Dasra Healthcare IPO 2026: Date, Price Band, Issue Size & Key Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUdOSHVhbFdqbTZDUDdHcGlEX01vbWJ1el9lYVJQdktlcFR3WkdFeFJhcG1HbDVpTmZIM2dYRGVHQTY0OEVQc25CVGl2cFZYMFdxNzBIY2RiWHhoQmV4ZWlVeWZRcG9iOHpreW5vMEMtUEdBbGlkVVllSXZ3TGljb0cxU3ZLOVdPQUE?oc=5",
      "when": "14 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Appl Containers",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
+     "when": "18 Dec"
     }
    ],
    "score": 50,
