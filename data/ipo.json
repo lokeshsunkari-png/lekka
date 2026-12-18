@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-18T05:40:50+00:00",
- "updatedIST": "18 Dec 2026, 11:10 AM IST",
+ "updatedAt": "2026-12-18T08:56:27+00:00",
+ "updatedIST": "18 Dec 2026, 02:26 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -14,42 +14,43 @@
      "when": "12 Dec"
     },
     {
+     "title": "Carlsberg India IPO: Price Band, Issue Size, Dates and Business Overview - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFo5UWlIY3VaMFFzMFJrckdvY3dtR3c3LTVZdTZsREItZjJiMjg1TTIwRGlsaE56RlRVTUo1QU1KT2FLaHFTM1NsNnlPdFNVMDQzNDNaV1JVWnVKM1Y4NGFIUzM4TnhPajZJZ0tCOFdEV3dfeTF1Ml9XZDM5WmpUdVpUVzFtaC1FMmpnUFZOZ0g0N3B5OE5seGp4WFBDMjA?oc=5",
+     "when": "14 Dec"
+    },
+    {
      "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
      "when": "18 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
-     "when": "17 Dec"
     }
    ],
-   "subscription": 0.8,
+   "subscription": 1.46,
    "score": 35,
    "verdict": "SKIP",
    "reasons": [
-    "subscribed 0.8× so far"
+    "subscribed 1.5× so far"
    ],
    "guess": "−15% to +5% (guess)"
   },
   {
-   "name": "APPL Containers Ltd",
-   "status": "upcoming",
+   "name": "Cosmic CRF",
+   "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "APPL Containers Ltd IPO: ₹306.72 Crore Mainboard Issue Opens December 17 - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFBjWTRycm5BcTdPdkMxc3lYRzRoV1ZINk9GZjk0V1FxNzE1QmM5Q2RINlZjYl9XdEpBNnBYMEJMSE1vNHFmUTc3WWlEaTlZeHBBbmNFOWpuajdZMm5JVHFFSU1DVUJ1X3J6d2NPbXIxN3VIZ1VDNGNKSW9ZUThpdFFXVE5vajJNVXhucXl1OE1lWWNmWUFRRHpnX1g?oc=5",
-     "when": "11 Dec"
+     "title": "Cosmic CRF IPO Subscription Status: Subscribed 0x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JVkZwN0tJbEpKbVh0M04zSXBkT1BYdUVhTmV3SzFYM21XTFItdmR1RjU0WXV2UXRPbWJVZnVvMVRmU01MQ0Y4X29DZG5jRTlublVzMWZDVmU0ZElnX1FMUHR4aEg5QQ?oc=5",
+     "when": "12 Dec"
     }
    ],
-   "score": 50,
-   "verdict": "OPTIONAL",
+   "subscription": 0,
+   "score": 35,
+   "verdict": "SKIP",
    "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
+    "subscribed 0.0× so far"
    ],
-   "guess": "unknown until bids come in"
+   "guess": "−15% to +5% (guess)"
   },
   {
    "name": "Anjali Labtech",
@@ -60,7 +61,7 @@
     {
      "title": "Anjali Labtech IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSUNVelBMSlhMNTlRTW0wV3VIYXVkcXphaUdDaUZ3SHRIbTdtVDhBTUgxbEE3TEpFVDhuakdNWDlCRWh4eUhNdmpacHNKQWJWdVM5X0dxRlF1MHZwSGg3Zk93?oc=5",
-     "when": "16 Dec"
+     "when": "17 Dec"
     },
     {
      "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
@@ -76,15 +77,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "RBL Bank",
+   "name": "APPL Containers Ltd",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
-     "when": "15 Dec"
+     "title": "APPL Containers Ltd IPO: ₹306.72 Crore Mainboard Issue Opens December 17 - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFBjWTRycm5BcTdPdkMxc3lYRzRoV1ZINk9GZjk0V1FxNzE1QmM5Q2RINlZjYl9XdEpBNnBYMEJMSE1vNHFmUTc3WWlEaTlZeHBBbmNFOWpuajdZMm5JVHFFSU1DVUJ1X3J6d2NPbXIxN3VIZ1VDNGNKSW9ZUThpdFFXVE5vajJNVXhucXl1OE1lWWNmWUFRRHpnX1g?oc=5",
+     "when": "11 Dec"
     }
    ],
    "score": 50,
@@ -133,15 +134,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Ndr Invit Trust",
+   "name": "RBL Bank",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Ndr Invit Trust IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PazQtZjdqcHlIMDQ4MkM5Nnp0azRXZTAxT1R1eFZ3YWVCbWkyYnF5Y0JuT1JVLTdqT3R4a2h2VG1TTW8xZ2JKaEdYR0Y3ckhBMTlER2xselZIcXFWSGU2YV9uSQ?oc=5",
-     "when": "18 Dec"
+     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -190,25 +191,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Atomberg Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Atomberg Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNzVVeU9iRkRPekktRktDa3I2dEZIMkM4UGhZVlJSeXFKTTRtWjBTdEpXc1hlQnhiSV9NUVA4Q0xuOG4tNEx6MlZYSUU0aFlmRU56TjlXak81N05XWUhMYjJycmY?oc=5",
-     "when": "11 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Dasra Healthcare",
    "status": "upcoming",
    "sme": false,
@@ -237,6 +219,25 @@
      "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
      "when": "18 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Svatantra Microfin",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Svatantra Microfin IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RjNYeTVVU3Q2SkZYZzRhZjh2QVJwRjZkYVJKNV91b29yZXl1Zm10UWEyUDd2WFU5MXNDaHdqZUgxckVUS2RVcjZOU2Nrdl9FMk9wZ1RQdEtUb0FaMklRVQ?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
