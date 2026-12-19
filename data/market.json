@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-19T08:13:36+00:00",
- "updatedIST": "19 Dec 2026, 01:43 PM IST",
+ "updatedAt": "2026-12-19T14:25:20+00:00",
+ "updatedIST": "19 Dec 2026, 07:55 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
-   "last": 25728.6,
+   "last": 25728.55,
    "prev": 25660.25,
    "chgPct": 0.27,
    "high52": 26328.55,
@@ -24,11 +24,11 @@
   "vix": {
    "last": 13.39,
    "prev": 14.16,
-   "chgPct": -5.44,
+   "chgPct": -5.42,
    "high52": 27.89,
    "low52": 9.15,
-   "offHighPct": -51.99,
-   "chg30Pct": -14.0
+   "offHighPct": -51.98,
+   "chg30Pct": -13.99
   },
   "brent": {
    "last": 87.8,

@@ -1,13 +1,38 @@
 {
- "updatedAt": "2026-12-19T08:13:37+00:00",
- "updatedIST": "19 Dec 2026, 01:43 PM IST",
+ "updatedAt": "2026-12-19T14:25:20+00:00",
+ "updatedIST": "19 Dec 2026, 07:55 PM IST",
  "ipos": [
+  {
+   "name": "Vans Electroengineerings",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Vans Electroengineerings IPO Subscription Status: Subscribed 628.71x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oZHR5eEpIcUVaQUxvRktPS2xvbk1VZXhEbklrUl9ULTcxaTJyUDFYN3V0ODJXUE5FZ0pNVlZMaFNyQlQ0UzBHazd1b05ld0tvX1M4RTR3VWJzV3VqWlg5Q3l1XzEyX3VJQnNyQ3Nsd1hzUmpuUE1jcw?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "subscription": 628.71,
+   "score": 75,
+   "verdict": "CONSIDER (5% bucket only)",
+   "reasons": [
+    "subscribed 628.7× so far"
+   ],
+   "guess": "+15% to +40% (guess)"
+  },
   {
    "name": "Carlsberg India",
    "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
+    {
+     "title": "Carlsberg India IPO: Price Band, Issue Size, Dates and Business Overview - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFo5UWlIY3VaMFFzMFJrckdvY3dtR3c3LTVZdTZsREItZjJiMjg1TTIwRGlsaE56RlRVTUo1QU1KT2FLaHFTM1NsNnlPdFNVMDQzNDNaV1JVWnVKM1Y4NGFIUzM4TnhPajZJZ0tCOFdEV3dfeTF1Ml9XZDM5WmpUdVpUVzFtaC1FMmpnUFZOZ0g0N3B5OE5seGp4WFBDMjA?oc=5",
+     "when": "14 Dec"
+    },
     {
      "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
@@ -17,11 +42,6 @@
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
      "when": "17 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Day 2 Subscription 18 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmZibU9oMUM2MEhQNjkwTTdKSXlyc0hhUDdVNm1qSzkwMFE5eXgyS0R1MkVQck5Yb1FCa2pVNHF5VlJqdC15bUtCaDFqNk1hbXczWGVBcExKZV8tXzY2MnZ1anRHMl9xUmpTR0ltUGRqc0R1QTNFLW91eGVYcTlMdS1MU0lzVXlNWk5UcjV2Z3B4b0tWYVdhX0tFZkxnY0NLRGc?oc=5",
-     "when": "18 Dec"
     }
    ],
    "subscription": 2.32,
@@ -42,30 +62,6 @@
      "title": "Tenneco Clean Air India IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHU3hfdkg0YnBFQjNhS0xMU0NybmFuNUdjYWU3UGRZZXJNT1dHR2FZVzFoSFlwMDRXV21RcXREUzFHWl9Oc05mT0RTV0g0ZjNCSkN4M1ZnR0xEX1RJVk1hdUFkSzQ4ODh3cVdDQ2MtcGNQM05EMWoyZnNR?oc=5",
      "when": "18 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Anjali Labtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSUNVelBMSlhMNTlRTW0wV3VIYXVkcXphaUdDaUZ3SHRIbTdtVDhBTUgxbEE3TEpFVDhuakdNWDlCRWh4eUhNdmpacHNKQWJWdVM5X0dxRlF1MHZwSGg3Zk93?oc=5",
-     "when": "17 Dec"
-    },
-    {
-     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "19 Dec"
     }
    ],
    "score": 50,
@@ -100,6 +96,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Anjali Labtech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "19 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Ndr Invit Trust",
    "status": "upcoming",
    "sme": false,
@@ -119,14 +134,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "RBL Bank",
+   "name": "Advanced Enzyme Technologies",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
+     "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
      "when": "15 Dec"
     }
    ],
@@ -138,14 +153,33 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Advanced Enzyme Technologies",
+   "name": "Veritas Finance",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
+     "title": "Veritas Finance IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQmd5NkxoX1d4WmJ5RFhLblV6WlVFQjRqRHo4STlzVDFPcGZ2VkxvZHg0ODdaUDVnRjloTjdrYlh3YkgzRVpuMWpwdEpHeHV2UW9MTEV5RmFRcWZuQ1c3ZGxzVQ?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "RBL Bank",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
      "when": "15 Dec"
     }
    ],
@@ -195,53 +229,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sillverton Industries",
+   "name": "Zetwerk Manufacturing",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sillverton Industries IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMGRfTWhhdF82VzlqNWhtekF6LTc3d1dWMktJU25XazY0VlNOWWZUbUZEXzdONjFLYTVTa19ZR2lGTXhINDk5ZnJRa0ZUOUVxdFV3T0NsNENiVTJQZTNxbE1IcVY?oc=5",
-     "when": "19 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Appl Containers",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
-     "when": "17 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Dasra Healthcare",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Dasra Healthcare IPO 2026: Date, Price Band, Issue Size & Key Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUdOSHVhbFdqbTZDUDdHcGlEX01vbWJ1el9lYVJQdktlcFR3WkdFeFJhcG1HbDVpTmZIM2dYRGVHQTY0OEVQc25CVGl2cFZYMFdxNzBIY2RiWHhoQmV4ZWlVeWZRcG9iOHpreW5vMEMtUEdBbGlkVVllSXZ3TGljb0cxU3ZLOVdPQUE?oc=5",
-     "when": "14 Dec"
+     "title": "Zetwerk Manufacturing IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZcU5FQ3ZHWG1ZS1JaNzVrbTlGek5SeW5vQ2pBVEQwNTl2d2lfdVJXRW1nN2VYblhfcXk0SHNtZ3ZsWlBFdHhiU3Z6LU1uZWY4NzZoaWdDSGZwMTJtd2JCRWRhcTU?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
