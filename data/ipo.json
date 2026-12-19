@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T14:25:20+00:00",
- "updatedIST": "19 Dec 2026, 07:55 PM IST",
+ "updatedAt": "2026-12-19T19:11:33+00:00",
+ "updatedIST": "20 Dec 2026, 12:41 AM IST",
  "ipos": [
   {
    "name": "Vans Electroengineerings",
@@ -53,6 +53,31 @@
    "guess": "−15% to +5% (guess)"
   },
   {
+   "name": "Anjali Labtech",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "18 Dec"
+    },
+    {
+     "title": "Anjali Labtech IPO Subscription Status: Subscribed 2.93x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NeEVLbzZsMmJDWms0ank5OThTSjQ3UmZDMWY5NkJldzAyc3Ffc2o1NXdaelgxN01Fdi1UblBtamFuV3NYSHFFR004andLTzhzbjI4eVdyLVBzRWdYcnRTQVBJWDJlYjFab3pJ?oc=5",
+     "when": "18 Dec"
+    }
+   ],
+   "subscription": 2.93,
+   "score": 35,
+   "verdict": "SKIP",
+   "reasons": [
+    "subscribed 2.9× so far"
+   ],
+   "guess": "−15% to +5% (guess)"
+  },
+  {
    "name": "Tenneco Clean Air India",
    "status": "upcoming",
    "sme": false,
@@ -96,25 +121,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Anjali Labtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "19 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Ndr Invit Trust",
    "status": "upcoming",
    "sme": false,
@@ -134,15 +140,20 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Advanced Enzyme Technologies",
+   "name": "Veritas Finance",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
-     "when": "15 Dec"
+     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qYThQdkFFVnVmYXVzd1ZVLTh2UmRSWU5rRmpzTllTMnFtVFdQUU5jeHhUTG9rQURkMDB0YUo4ejdqc0EwSjJwMXBZYk15MUVKRGdtUGtpaWRtYUdjTGVPTTUtejBRd0dfUEFLXw?oc=5",
+     "when": "16 Dec"
+    },
+    {
+     "title": "Veritas Finance IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQmd5NkxoX1d4WmJ5RFhLblV6WlVFQjRqRHo4STlzVDFPcGZ2VkxvZHg0ODdaUDVnRjloTjdrYlh3YkgzRVpuMWpwdEpHeHV2UW9MTEV5RmFRcWZuQ1c3ZGxzVQ?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
@@ -153,15 +164,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Veritas Finance",
+   "name": "Advanced Enzyme Technologies",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Veritas Finance IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQmd5NkxoX1d4WmJ5RFhLblV6WlVFQjRqRHo4STlzVDFPcGZ2VkxvZHg0ODdaUDVnRjloTjdrYlh3YkgzRVpuMWpwdEpHeHV2UW9MTEV5RmFRcWZuQ1c3ZGxzVQ?oc=5",
-     "when": "16 Dec"
+     "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -229,15 +240,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Zetwerk Manufacturing",
+   "name": "Sagar Defence Engineering",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Zetwerk Manufacturing IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZcU5FQ3ZHWG1ZS1JaNzVrbTlGek5SeW5vQ2pBVEQwNTl2d2lfdVJXRW1nN2VYblhfcXk0SHNtZ3ZsWlBFdHhiU3Z6LU1uZWY4NzZoaWdDSGZwMTJtd2JCRWRhcTU?oc=5",
-     "when": "16 Dec"
+     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
+     "when": "19 Dec"
     }
    ],
    "score": 50,
