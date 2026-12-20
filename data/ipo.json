@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T08:29:18+00:00",
- "updatedIST": "20 Dec 2026, 01:59 PM IST",
+ "updatedAt": "2026-12-20T15:21:32+00:00",
+ "updatedIST": "20 Dec 2026, 08:51 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -67,30 +67,6 @@
      "title": "Tenneco Clean Air India IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHU3hfdkg0YnBFQjNhS0xMU0NybmFuNUdjYWU3UGRZZXJNT1dHR2FZVzFoSFlwMDRXV21RcXREUzFHWl9Oc05mT0RTV0g0ZjNCSkN4M1ZnR0xEX1RJVk1hdUFkSzQ4ODh3cVdDQ2MtcGNQM05EMWoyZnNR?oc=5",
      "when": "18 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Milestone Gears",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Milestone Gears IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rSzVPRnBJbWZDeTNvb3hFaVhrZFB6LXNNWjFhWkNrMW5hVXNMQWZpcHZIbi1OSl9FWmFhVmdwRlNzWF9yZjVaWWdqNlJUc2JMdUwwUFBhdGVEWmpxMElBV0N6UFJGZlhXYTlFOWtLZw?oc=5",
-     "when": "13 Dec"
-    },
-    {
-     "title": "Milestone Gears IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84MmpSOTlPaWsxMTIwS1RjU1J1QXloVlpEX290cHhnVGcwQms3NENJaGNMQ2c0Ul9ldUNLMUc1alRUakRKRlVneHlDUXRMT3UySldxdUJST2MyMEN0VjFBWjMzMA?oc=5",
-     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -182,6 +158,44 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "WOL 3D India Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "WOL 3D India Limited IPO, GMP, Details, Price, And Review IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAza0VSenRnZmUzWFRXR08xcVkwV2dvTjJrWTdJMW1JMWE0YWlXb3l3ZWFOMnpjN0lBc2N4b3ViSndrZmIyRUVIOEZiaWQ3VFA1UEJzVEdXTlpOdDJxdUk5c1FfcHlzTmtwbUlpc0FJOWVNclQ3?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Milestone Gears",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Milestone Gears IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84MmpSOTlPaWsxMTIwS1RjU1J1QXloVlpEX290cHhnVGcwQms3NENJaGNMQ2c0Ul9ldUNLMUc1alRUakRKRlVneHlDUXRMT3UySldxdUJST2MyMEN0VjFBWjMzMA?oc=5",
+     "when": "15 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Advanced Enzyme Technologies",
    "status": "upcoming",
    "sme": false,
@@ -228,25 +242,6 @@
     {
      "title": "Sobo Films IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5relFPcmNCd0FpRmdhMFlnX05JT3dfaXEzaUs2VWd2eHFHRWY1X29WR0pKcDhrVVI2c0kzQ1h5STRsa3VVQ2dId0lKbUJXYVdOd3EyVXdReDkwOXhQWko4MVNENVA2QQ?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Omara Ventures",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Omara Ventures IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KckhiTEwzanhLN1RobkFCejNQenc0bDQyeVoyVHIzMVJYRjNWcEtvcnduZHVlTDlrcnRQQnpWRTY4SllWczZpbS1QQmk1alpRWXVNWHg0dXpPNDQ?oc=5",
      "when": "16 Dec"
     }
    ],
