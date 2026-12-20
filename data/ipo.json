@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T19:27:18+00:00",
- "updatedIST": "21 Dec 2026, 12:57 AM IST",
+ "updatedAt": "2026-12-20T23:44:05+00:00",
+ "updatedIST": "21 Dec 2026, 05:14 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -9,11 +9,6 @@
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO: Price Band, Issue Size, Dates and Business Overview - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFo5UWlIY3VaMFFzMFJrckdvY3dtR3c3LTVZdTZsREItZjJiMjg1TTIwRGlsaE56RlRVTUo1QU1KT2FLaHFTM1NsNnlPdFNVMDQzNDNaV1JVWnVKM1Y4NGFIUzM4TnhPajZJZ0tCOFdEV3dfeTF1Ml9XZDM5WmpUdVpUVzFtaC1FMmpnUFZOZ0g0N3B5OE5seGp4WFBDMjA?oc=5",
-     "when": "14 Dec"
-    },
-    {
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
      "when": "17 Dec"
@@ -21,6 +16,11 @@
     {
      "title": "Carlsberg India IPO Day 2 Subscription 18 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmZibU9oMUM2MEhQNjkwTTdKSXlyc0hhUDdVNm1qSzkwMFE5eXgyS0R1MkVQck5Yb1FCa2pVNHF5VlJqdC15bUtCaDFqNk1hbXczWGVBcExKZV8tXzY2MnZ1anRHMl9xUmpTR0ltUGRqc0R1QTNFLW91eGVYcTlMdS1MU0lzVXlNWk5UcjV2Z3B4b0tWYVdhX0tFZkxnY0NLRGc?oc=5",
+     "when": "18 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO Subscription Status: Subscribed 2.32x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
      "when": "18 Dec"
     }
    ],
@@ -120,25 +120,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Ndr Invit Trust",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Ndr Invit Trust IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PazQtZjdqcHlIMDQ4MkM5Nnp0azRXZTAxT1R1eFZ3YWVCbWkyYnF5Y0JuT1JVLTdqT3R4a2h2VG1TTW8xZ2JKaEdYR0Y3ckhBMTlER2xselZIcXFWSGU2YV9uSQ?oc=5",
-     "when": "18 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Social Worth Technologies",
    "status": "upcoming",
    "sme": false,
@@ -148,44 +129,6 @@
      "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
      "when": "17 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "WOL 3D India Limited",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "WOL 3D India Limited IPO, GMP, Details, Price, And Review IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAza0VSenRnZmUzWFRXR08xcVkwV2dvTjJrWTdJMW1JMWE0YWlXb3l3ZWFOMnpjN0lBc2N4b3ViSndrZmIyRUVIOEZiaWQ3VFA1UEJzVEdXTlpOdDJxdUk5c1FfcHlzTmtwbUlpc0FJOWVNclQ3?oc=5",
-     "when": "17 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Milestone Gears",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Milestone Gears IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84MmpSOTlPaWsxMTIwS1RjU1J1QXloVlpEX290cHhnVGcwQms3NENJaGNMQ2c0Ul9ldUNLMUc1alRUakRKRlVneHlDUXRMT3UySldxdUJST2MyMEN0VjFBWjMzMA?oc=5",
-     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -215,6 +158,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "WOL 3D India Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "WOL 3D India Limited IPO, GMP, Details, Price, And Review IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAza0VSenRnZmUzWFRXR08xcVkwV2dvTjJrWTdJMW1JMWE0YWlXb3l3ZWFOMnpjN0lBc2N4b3ViSndrZmIyRUVIOEZiaWQ3VFA1UEJzVEdXTlpOdDJxdUk5c1FfcHlzTmtwbUlpc0FJOWVNclQ3?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Advanced Enzyme Technologies",
    "status": "upcoming",
    "sme": false,
@@ -223,6 +185,25 @@
     {
      "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
+     "when": "15 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Milestone Gears",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Milestone Gears IPO GMP, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84MmpSOTlPaWsxMTIwS1RjU1J1QXloVlpEX290cHhnVGcwQms3NENJaGNMQ2c0Ul9ldUNLMUc1alRUakRKRlVneHlDUXRMT3UySldxdUJST2MyMEN0VjFBWjMzMA?oc=5",
      "when": "15 Dec"
     }
    ],
@@ -243,6 +224,25 @@
      "title": "Darshan Orna IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54c1BxeUFmRGhsczZtV2d4ZHFwcHhpd2VKRTA5T3FXYnhrVUxBYjBZYUV0NXZiZE55ZDBOSENfaW1kNVNnNlJCbFF3NWdybXh5bVM3dWg4Ukc?oc=5",
      "when": "15 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Omara Ventures",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Omara Ventures IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KckhiTEwzanhLN1RobkFCejNQenc0bDQyeVoyVHIzMVJYRjNWcEtvcnduZHVlTDlrcnRQQnpWRTY4SllWczZpbS1QQmk1alpRWXVNWHg0dXpPNDQ?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
