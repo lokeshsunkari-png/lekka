@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T19:34:40+00:00",
- "updatedIST": "22 Dec 2026, 01:04 AM IST",
+ "updatedAt": "2026-12-21T23:09:52+00:00",
+ "updatedIST": "22 Dec 2026, 04:39 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -8,11 +8,6 @@
    "sme": false,
    "source": "news",
    "headlines": [
-    {
-     "title": "Carlsberg India IPO: Dates, Price Band, Details & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaTZXY3N4cDhLQkJFRi1ickJEMmd2MDFNTmpJTF9MMGxaWHNGRHhLNVE2MDFqTnZ0RXNsMGtRNTh2d0M5Q3BqQVkybElNQ0thZ0tkejBwRko2V2ZDYWRUYW5wSQ?oc=5",
-     "when": "17 Dec"
-    },
     {
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
@@ -22,6 +17,11 @@
      "title": "Carlsberg India IPO Day 3 Subscription 21 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkhNQ3oxOUdJcnBwbWZYVFlRRFhKVTdScnFVTTFxOUFQZTlobnl6X0N5YzM2eXRlUE9mNU80Q0ZNSjBON05udG5aVEh5eWZTdGJIQ0tlT3N6dDlaeEtld0hKWXZ4cUZRWDZ4Tk1KbVJyR1J3aW43RlFoMl8tYnVKV1FYMmVKdE45WHlyWHZ2bGUxcDF2Q0hna3dmcGdHa2F2MkE?oc=5",
      "when": "21 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
+     "when": "22 Dec"
     }
    ],
    "subscription": 64.75,
@@ -71,7 +71,26 @@
     {
      "title": "Transline Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5",
-     "when": "21 Dec"
+     "when": "22 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Anupam Rasayan India",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anupam Rasayan India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVGd4azJZcnFfLUNBZ2luNXBJb3JJLWxuc0twLTFsTkRrbml3UGZsbUR2Q25RYUVubU5wb2otUUhjNXlUSG1wUkRRZ2hQU1llR3VTSGhIZTBSOHBuajJsMXVtWQ?oc=5",
+     "when": "19 Dec"
     }
    ],
    "score": 50,
@@ -101,6 +120,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Absolut Vodka-maker Pernod Ricard India confidentially files",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWVMNi1sbkZsR3RNc3Z1a3d3Zi1IUXRwU1dxamNxanRBUkg3UnZZUENlYlRDc3VVY0hCbExNaklqZEVXVzJjMWYzYUR2VjdsUE1fMm8tNFgtbC12cnJNU0VncWRidkxIVVZ5UDBsQjBRYVJfYkI1OTA4Q0pqQVJXWmNGMzJwRmJLRXhJcGFuRHRqZlBRYWNuQkY0YUFUY2RiNThibGFKc3VZakpCSTg3dkxxVU5PMU5WeWNoa0U4OWhJNk40SFhOOThzYms3OHdlMDRiT3VHZlBUSENSTkdPS0VkamNTLTF20gHuAUFVX3lxTE0yZGNMX2owU2F3ZmhoaWNNVl9MdG5sb2NfSDFveml2UllQaWlZY3ozSndjVnNSNGFadmFldk9HR25YeHpQdDJWZDJIeTF5WFh6dWNWSTBPMlFZOFg5a3Z5UmFUZ0JrcWhtRF9uMXo3LXVjMnk3T0xEMFo2U29DVjlFdS1INHNCNklXY2tEYlc0d3RlcnpjOGtST2FEOFc1TFpKeWd0QXcxWVVzbGxqQmhzVGs2RlAtZGtQcF9NR3pFWUZwVUVMcVVhakNPS2dBcE1SSUw5WEdlRmRxR1dQbXptSUVsbzdTcDU5cy1HbHc?oc=5",
+     "when": "21 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "India",
    "status": "upcoming",
    "sme": false,
@@ -114,25 +152,6 @@
     {
      "title": "India IPO Daily Market & IPO Updates | 17th December 2026 - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGRsU2IyaExYeHhXUDF6a3NGVEJySkhaSURYTWp2MmxROEpkRDZGT2VzSmtSNXlBa204UVZ4Tk4xNjJCSzZ2MVgteUtxLWpkMEN4SGZKVlVYSUVXYnc0cnJsaXh2X2xWVU9RYU5QZTRoaktGODZvS1ZVVk8yNjdBM0w4M3hNZ1NtX2M2RERXMDNBVzVpa0ZJ?oc=5",
-     "when": "17 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Rulka Electricals Limited",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Rulka Electricals Limited IPO Date, Price, GMP, Review, Detail - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUU4bXlWa1dLTTlSY0Nfel8xWHZTazI2YW1zNTVKNVZLUkJ0eTl0STlnYWxOMHdqNkZVOFViaEJkRlF3TG9fQ1hRS05DTmhRLVlJWGk1WTlvUnRZN1V2b1AtUlhkZjREQ0stdjRlN1V1Q1VIaHduLW84eXNjblNzQlRNWHdsN1Q2?oc=5",
      "when": "17 Dec"
     }
    ],
@@ -233,26 +252,7 @@
     {
      "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
-     "when": "21 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Omara Ventures",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Omara Ventures IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KckhiTEwzanhLN1RobkFCejNQenc0bDQyeVoyVHIzMVJYRjNWcEtvcnduZHVlTDlrcnRQQnpWRTY4SllWczZpbS1QQmk1alpRWXVNWHg0dXpPNDQ?oc=5",
-     "when": "16 Dec"
+     "when": "22 Dec"
     }
    ],
    "score": 50,
