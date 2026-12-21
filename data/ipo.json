@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T23:44:05+00:00",
- "updatedIST": "21 Dec 2026, 05:14 AM IST",
+ "updatedAt": "2026-12-21T05:57:59+00:00",
+ "updatedIST": "21 Dec 2026, 11:27 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -9,6 +9,11 @@
    "source": "news",
    "headlines": [
     {
+     "title": "Carlsberg India IPO: Price Band, Issue Size, Dates and Business Overview - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFo5UWlIY3VaMFFzMFJrckdvY3dtR3c3LTVZdTZsREItZjJiMjg1TTIwRGlsaE56RlRVTUo1QU1KT2FLaHFTM1NsNnlPdFNVMDQzNDNaV1JVWnVKM1Y4NGFIUzM4TnhPajZJZ0tCOFdEV3dfeTF1Ml9XZDM5WmpUdVpUVzFtaC1FMmpnUFZOZ0g0N3B5OE5seGp4WFBDMjA?oc=5",
+     "when": "14 Dec"
+    },
+    {
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
      "when": "17 Dec"
@@ -16,11 +21,6 @@
     {
      "title": "Carlsberg India IPO Day 2 Subscription 18 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmZibU9oMUM2MEhQNjkwTTdKSXlyc0hhUDdVNm1qSzkwMFE5eXgyS0R1MkVQck5Yb1FCa2pVNHF5VlJqdC15bUtCaDFqNk1hbXczWGVBcExKZV8tXzY2MnZ1anRHMl9xUmpTR0ltUGRqc0R1QTNFLW91eGVYcTlMdS1MU0lzVXlNWk5UcjV2Z3B4b0tWYVdhX0tFZkxnY0NLRGc?oc=5",
-     "when": "18 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Subscription Status: Subscribed 2.32x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
      "when": "18 Dec"
     }
    ],
@@ -86,6 +86,11 @@
      "title": "Transline Technologies IPO – Date, Price, Review, Details and RHP - Multibagg AI",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JeDJjSG1vaW0tQ0l4VnZHTWY4OEc0TGdjU1NtWk5vUHphWjZWZmg4bzBXMFpnRU1uaHFqOElxcUtISWFWQXBLbzcwTWswdDBhUTF3R2h4bFh5NGdzcXpreG5ObFFjYmh3WHgxb0l3?oc=5",
      "when": "16 Dec"
+    },
+    {
+     "title": "Transline Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5",
+     "when": "21 Dec"
     }
    ],
    "score": 50,
@@ -120,6 +125,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Ndr Invit Trust",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Ndr Invit Trust IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PazQtZjdqcHlIMDQ4MkM5Nnp0azRXZTAxT1R1eFZ3YWVCbWkyYnF5Y0JuT1JVLTdqT3R4a2h2VG1TTW8xZ2JKaEdYR0Y3ckhBMTlER2xselZIcXFWSGU2YV9uSQ?oc=5",
+     "when": "18 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Social Worth Technologies",
    "status": "upcoming",
    "sme": false,
@@ -139,15 +163,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "RBL Bank",
+   "name": "Rulka Electricals Limited",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
-     "when": "15 Dec"
+     "title": "Rulka Electricals Limited IPO Date, Price, GMP, Review, Detail - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUU4bXlWa1dLTTlSY0Nfel8xWHZTazI2YW1zNTVKNVZLUkJ0eTl0STlnYWxOMHdqNkZVOFViaEJkRlF3TG9fQ1hRS05DTmhRLVlJWGk1WTlvUnRZN1V2b1AtUlhkZjREQ0stdjRlN1V1Q1VIaHduLW84eXNjblNzQlRNWHdsN1Q2?oc=5",
+     "when": "17 Dec"
     }
    ],
    "score": 50,
@@ -177,15 +201,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Advanced Enzyme Technologies",
+   "name": "India",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
-     "when": "15 Dec"
+     "title": "India IPO Daily Market & IPO Updates | 17th December 2026 - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGRsU2IyaExYeHhXUDF6a3NGVEJySkhaSURYTWp2MmxROEpkRDZGT2VzSmtSNXlBa204UVZ4Tk4xNjJCSzZ2MVgteUtxLWpkMEN4SGZKVlVYSUVXYnc0cnJsaXh2X2xWVU9RYU5QZTRoaktGODZvS1ZVVk8yNjdBM0w4M3hNZ1NtX2M2RERXMDNBVzVpa0ZJ?oc=5",
+     "when": "17 Dec"
     }
    ],
    "score": 50,
@@ -215,34 +239,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Darshan Orna",
+   "name": "RBL Bank",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Darshan Orna IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54c1BxeUFmRGhsczZtV2d4ZHFwcHhpd2VKRTA5T3FXYnhrVUxBYjBZYUV0NXZiZE55ZDBOSENfaW1kNVNnNlJCbFF3NWdybXh5bVM3dWg4Ukc?oc=5",
+     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
      "when": "15 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Omara Ventures",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Omara Ventures IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KckhiTEwzanhLN1RobkFCejNQenc0bDQyeVoyVHIzMVJYRjNWcEtvcnduZHVlTDlrcnRQQnpWRTY4SllWczZpbS1QQmk1alpRWXVNWHg0dXpPNDQ?oc=5",
-     "when": "16 Dec"
     }
    ],
    "score": 50,
