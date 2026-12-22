@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T11:53:16+00:00",
- "updatedIST": "22 Dec 2026, 05:23 PM IST",
+ "updatedAt": "2026-12-22T17:12:12+00:00",
+ "updatedIST": "22 Dec 2026, 10:42 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -8,6 +8,11 @@
    "sme": false,
    "source": "news",
    "headlines": [
+    {
+     "title": "Carlsberg India IPO: Dates, Price Band, Details & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaTZXY3N4cDhLQkJFRi1ickJEMmd2MDFNTmpJTF9MMGxaWHNGRHhLNVE2MDFqTnZ0RXNsMGtRNTh2d0M5Q3BqQVkybElNQ0thZ0tkejBwRko2V2ZDYWRUYW5wSQ?oc=5",
+     "when": "17 Dec"
+    },
     {
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
@@ -17,11 +22,6 @@
      "title": "Carlsberg India IPO Day 3 Subscription 21 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkhNQ3oxOUdJcnBwbWZYVFlRRFhKVTdScnFVTTFxOUFQZTlobnl6X0N5YzM2eXRlUE9mNU80Q0ZNSjBON05udG5aVEh5eWZTdGJIQ0tlT3N6dDlaeEtld0hKWXZ4cUZRWDZ4Tk1KbVJyR1J3aW43RlFoMl8tYnVKV1FYMmVKdE45WHlyWHZ2bGUxcDF2Q0hna3dmcGdHa2F2MkE?oc=5",
      "when": "21 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
-     "when": "22 Dec"
     }
    ],
    "subscription": 64.75,
@@ -33,29 +33,44 @@
    "guess": "+15% to +40% (guess)"
   },
   {
-   "name": "Sagar Defence Engineering",
+   "name": "Shellz India",
    "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
-     "when": "22 Dec"
-    },
-    {
-     "title": "Sagar Defence Engineering IPO Subscription Status: Subscribed 0.08x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iZXZ0cWEwX1Z5V1c1TklLUUxCaE5KM0dqNnZXY3Z4bG01SWZ3U2VwYWpGcFBOeEh4RFRYSWR3ZVphemhOZ1p1clNyaWJGblZNdFYySWNNd2JMR2E5T2FxRjdqNHk0U19XMEdvQzBPTldxeU5JNnhUMDhR?oc=5",
-     "when": "22 Dec"
+     "title": "Shellz India IPO Subscription Status: Subscribed 58.54x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYmo1cDNLeWhTRm5icm84OXdscDFfcmEtRTVsVDhHYjIxOTBnZWl2azQ1V0RMeVZrLTlZd09hcUwwTkV6dllMeHZQLWttbFZhd0ZVUlZmM2pEXzE0TmFWMXQwQVZNUXEx?oc=5",
+     "when": "16 Dec"
     }
    ],
-   "subscription": 0.08,
-   "score": 35,
-   "verdict": "SKIP",
+   "subscription": 58.54,
+   "score": 75,
+   "verdict": "CONSIDER (5% bucket only)",
    "reasons": [
-    "subscribed 0.1× so far"
+    "subscribed 58.5× so far"
    ],
-   "guess": "−15% to +5% (guess)"
+   "guess": "+15% to +40% (guess)"
+  },
+  {
+   "name": "Vans Electroengineerings",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Vans Electroengineerings IPO Subscription Status: Subscribed 628.71x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oZHR5eEpIcUVaQUxvRktPS2xvbk1VZXhEbklrUl9ULTcxaTJyUDFYN3V0ODJXUE5FZ0pNVlZMaFNyQlQ0UzBHazd1b05ld0tvX1M4RTR3VWJzV3VqWlg5Q3l1XzEyX3VJQnNyQ3Nsd1hzUmpuUE1jcw?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "subscription": 628.71,
+   "score": 75,
+   "verdict": "CONSIDER (5% bucket only)",
+   "reasons": [
+    "subscribed 628.7× so far"
+   ],
+   "guess": "+15% to +40% (guess)"
   },
   {
    "name": "India",
@@ -69,14 +84,14 @@
      "when": "22 Dec"
     },
     {
+     "title": "India IPO Daily Market & IPO Updates | 22th December 2026 - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZGdVZ2FhWC1RU25YeXlXZGttWW5pdk9tQlJNVTFYbjZzMVJGdk1Yai1OclY1WW9aRmVYUktiY2g0dS00SUhVTVdDRW5nTXRFazdwNzh0Q0JuUGJ6SjhaR09OWmxQYmRUQ3BWcmtaWTFucG03eEJmbmp4aFRzNkFUbm5vNXNRZDQ5SXl1MXJxOFVuUEczYU1v?oc=5",
+     "when": "22 Dec"
+    },
+    {
      "title": "India IPO Daily Market & IPO Updates | 21th December 2026 - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFhyY3Z4RHQtSnNwV2M5dFFGUzBBWjEyNFgwZHh0ZlFQMDZqcjVuWlJ2Vml4T2ZJLTBKdHFoVlNFb05ydm5fRFVPb2RBdmhqdVFYTGxLQU5TU0pQdnptWHJLajBMZHpVTklvSGpwS2lLeTZsVTEyQm1UQUdoQjdUVnRLdG9nWWlNZldkLWQ2eHRPVHJKdXI4?oc=5",
      "when": "21 Dec"
-    },
-    {
-     "title": "India IPO Daily Market & IPO Updates | 17th December 2026 - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGRsU2IyaExYeHhXUDF6a3NGVEJySkhaSURYTWp2MmxROEpkRDZGT2VzSmtSNXlBa204UVZ4Tk4xNjJCSzZ2MVgteUtxLWpkMEN4SGZKVlVYSUVXYnc0cnJsaXh2X2xWVU9RYU5QZTRoaktGODZvS1ZVVk8yNjdBM0w4M3hNZ1NtX2M2RERXMDNBVzVpa0ZJ?oc=5",
-     "when": "17 Dec"
     }
    ],
    "score": 50,
@@ -96,25 +111,6 @@
      "title": "Anupam Rasayan India IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVGd4azJZcnFfLUNBZ2luNXBJb3JJLWxuc0twLTFsTkRrbml3UGZsbUR2Q25RYUVubU5wb2otUUhjNXlUSG1wUkRRZ2hQU1llR3VTSGhIZTBSOHBuajJsMXVtWQ?oc=5",
      "when": "19 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Social Worth Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
-     "when": "17 Dec"
     }
    ],
    "score": 50,
@@ -163,6 +159,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Social Worth Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Veritas Finance",
    "status": "upcoming",
    "sme": false,
@@ -172,11 +187,6 @@
      "title": "Veritas Finance IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQmd5NkxoX1d4WmJ5RFhLblV6WlVFQjRqRHo4STlzVDFPcGZ2VkxvZHg0ODdaUDVnRjloTjdrYlh3YkgzRVpuMWpwdEpHeHV2UW9MTEV5RmFRcWZuQ1c3ZGxzVQ?oc=5",
      "when": "16 Dec"
-    },
-    {
-     "title": "Veritas Finance IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qYThQdkFFVnVmYXVzd1ZVLTh2UmRSWU5rRmpzTllTMnFtVFdQUU5jeHhUTG9rQURkMDB0YUo4ejdqc0EwSjJwMXBZYk15MUVKRGdtUGtpaWRtYUdjTGVPTTUtejBRd0dfUEFLXw?oc=5",
-     "when": "16 Dec"
     }
    ],
    "score": 50,
@@ -187,34 +197,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "RBL Bank",
+   "name": "Sagar Defence Engineering",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
-     "when": "15 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Advanced Enzyme Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Advanced Enzyme Technologies IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBicEtOeDZnQVpuT0lNRUlHN005cDlPeTQ3UVZoWVg2bmtUX2tXYkVvLXJLbWFBdVpxSk11dzRpUWtUOUVVR0RiT1VLcjdpQnFzUWhueUMwU0JrMEVfR3Q5SEV4LUY4R0N3MTFwVW5R?oc=5",
-     "when": "15 Dec"
+     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
+     "when": "22 Dec"
     }
    ],
    "score": 50,
