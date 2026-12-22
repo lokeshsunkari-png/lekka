@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T17:12:12+00:00",
- "updatedIST": "22 Dec 2026, 10:42 PM IST",
+ "updatedAt": "2026-12-22T19:30:13+00:00",
+ "updatedIST": "23 Dec 2026, 01:00 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -49,26 +49,6 @@
    "verdict": "CONSIDER (5% bucket only)",
    "reasons": [
     "subscribed 58.5× so far"
-   ],
-   "guess": "+15% to +40% (guess)"
-  },
-  {
-   "name": "Vans Electroengineerings",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Vans Electroengineerings IPO Subscription Status: Subscribed 628.71x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oZHR5eEpIcUVaQUxvRktPS2xvbk1VZXhEbklrUl9ULTcxaTJyUDFYN3V0ODJXUE5FZ0pNVlZMaFNyQlQ0UzBHazd1b05ld0tvX1M4RTR3VWJzV3VqWlg5Q3l1XzEyX3VJQnNyQ3Nsd1hzUmpuUE1jcw?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "subscription": 628.71,
-   "score": 75,
-   "verdict": "CONSIDER (5% bucket only)",
-   "reasons": [
-    "subscribed 628.7× so far"
    ],
    "guess": "+15% to +40% (guess)"
   },
@@ -178,6 +158,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Rudra Gas Enterprise Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Rudra Gas Enterprise Limited IPO Date, Price, GMP, Review, Detail - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFZOSlJOTEl1ZkV4ZXFtTmdoVWFZMy01OVpQWmNISDd3UE4yQXNOdk9BRDdRR3ljUGZDYUZpRUFGZ1pJTEhUQUN0V003bEJUWG1QZGwySkNHQUZvTmRQYWVhTHVBcDJ0bEpJUG5jN2NlZHVHT0tnUnFHRUpVMTliSmhGalQ4cnFLUWpKeQ?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Veritas Finance",
    "status": "upcoming",
    "sme": false,
@@ -243,11 +242,6 @@
     {
      "title": "Sobo Films IPO Date, Price Band, Issue Size - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5relFPcmNCd0FpRmdhMFlnX05JT3dfaXEzaUs2VWd2eHFHRWY1X29WR0pKcDhrVVI2c0kzQ1h5STRsa3VVQ2dId0lKbUJXYVdOd3EyVXdReDkwOXhQWko4MVNENVA2QQ?oc=5",
-     "when": "16 Dec"
-    },
-    {
-     "title": "Sobo Films IPO GMP Today with Trend - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81YVVMd3UzY1l4UnpwanFVWXpQekQ3djd6RnZaSzlyc1BmYWlnaGVyb3lLaVlFYmo2eU5sNWtnTzIwWThTTWxKY3pzODdCWW53Y0M3bDN3?oc=5",
      "when": "16 Dec"
     }
    ],
