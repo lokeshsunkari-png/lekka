@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T09:38:35+00:00",
- "updatedIST": "22 Dec 2026, 03:08 PM IST",
+ "updatedAt": "2026-12-22T11:53:16+00:00",
+ "updatedIST": "22 Dec 2026, 05:23 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -8,11 +8,6 @@
    "sme": false,
    "source": "news",
    "headlines": [
-    {
-     "title": "Carlsberg India IPO: Dates, Price Band, Details & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaTZXY3N4cDhLQkJFRi1ickJEMmd2MDFNTmpJTF9MMGxaWHNGRHhLNVE2MDFqTnZ0RXNsMGtRNTh2d0M5Q3BqQVkybElNQ0thZ0tkejBwRko2V2ZDYWRUYW5wSQ?oc=5",
-     "when": "17 Dec"
-    },
     {
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
@@ -22,6 +17,11 @@
      "title": "Carlsberg India IPO Day 3 Subscription 21 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkhNQ3oxOUdJcnBwbWZYVFlRRFhKVTdScnFVTTFxOUFQZTlobnl6X0N5YzM2eXRlUE9mNU80Q0ZNSjBON05udG5aVEh5eWZTdGJIQ0tlT3N6dDlaeEtld0hKWXZ4cUZRWDZ4Tk1KbVJyR1J3aW43RlFoMl8tYnVKV1FYMmVKdE45WHlyWHZ2bGUxcDF2Q0hna3dmcGdHa2F2MkE?oc=5",
      "when": "21 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
+     "when": "22 Dec"
     }
    ],
    "subscription": 64.75,
@@ -29,26 +29,6 @@
    "verdict": "CONSIDER (5% bucket only)",
    "reasons": [
     "subscribed 64.8× so far"
-   ],
-   "guess": "+15% to +40% (guess)"
-  },
-  {
-   "name": "Shellz India",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Shellz India IPO Subscription Status: Subscribed 58.54x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYmo1cDNLeWhTRm5icm84OXdscDFfcmEtRTVsVDhHYjIxOTBnZWl2azQ1V0RMeVZrLTlZd09hcUwwTkV6dllMeHZQLWttbFZhd0ZVUlZmM2pEXzE0TmFWMXQwQVZNUXEx?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "subscription": 58.54,
-   "score": 75,
-   "verdict": "CONSIDER (5% bucket only)",
-   "reasons": [
-    "subscribed 58.5× so far"
    ],
    "guess": "+15% to +40% (guess)"
   },
@@ -126,6 +106,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Social Worth Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Absolut Vodka-maker Pernod Ricard India confidentially files",
    "status": "upcoming",
    "sme": false,
@@ -154,25 +153,6 @@
      "title": "Transline Technologies IPO – Date, Price, Review, Details and RHP - Multibagg AI",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JeDJjSG1vaW0tQ0l4VnZHTWY4OEc0TGdjU1NtWk5vUHphWjZWZmg4bzBXMFpnRU1uaHFqOElxcUtISWFWQXBLbzcwTWswdDBhUTF3R2h4bFh5NGdzcXpreG5ObFFjYmh3WHgxb0l3?oc=5",
      "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Social Worth Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
-     "when": "17 Dec"
     }
    ],
    "score": 50,
@@ -254,6 +234,30 @@
      "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
      "when": "18 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sobo Films",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sobo Films IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5relFPcmNCd0FpRmdhMFlnX05JT3dfaXEzaUs2VWd2eHFHRWY1X29WR0pKcDhrVVI2c0kzQ1h5STRsa3VVQ2dId0lKbUJXYVdOd3EyVXdReDkwOXhQWko4MVNENVA2QQ?oc=5",
+     "when": "16 Dec"
+    },
+    {
+     "title": "Sobo Films IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81YVVMd3UzY1l4UnpwanFVWXpQekQ3djd6RnZaSzlyc1BmYWlnaGVyb3lLaVlFYmo2eU5sNWtnTzIwWThTTWxKY3pzODdCWW53Y0M3bDN3?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
