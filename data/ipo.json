@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T23:09:52+00:00",
- "updatedIST": "22 Dec 2026, 04:39 AM IST",
+ "updatedAt": "2026-12-22T03:59:45+00:00",
+ "updatedIST": "22 Dec 2026, 09:29 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -29,6 +29,26 @@
    "verdict": "CONSIDER (5% bucket only)",
    "reasons": [
     "subscribed 64.8× so far"
+   ],
+   "guess": "+15% to +40% (guess)"
+  },
+  {
+   "name": "Vans Electroengineerings",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Vans Electroengineerings IPO Subscription Status: Subscribed 628.71x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oZHR5eEpIcUVaQUxvRktPS2xvbk1VZXhEbklrUl9ULTcxaTJyUDFYN3V0ODJXUE5FZ0pNVlZMaFNyQlQ0UzBHazd1b05ld0tvX1M4RTR3VWJzV3VqWlg5Q3l1XzEyX3VJQnNyQ3Nsd1hzUmpuUE1jcw?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "subscription": 628.71,
+   "score": 75,
+   "verdict": "CONSIDER (5% bucket only)",
+   "reasons": [
+    "subscribed 628.7× so far"
    ],
    "guess": "+15% to +40% (guess)"
   },
@@ -67,11 +87,6 @@
      "title": "Transline Technologies IPO – Date, Price, Review, Details and RHP - Multibagg AI",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JeDJjSG1vaW0tQ0l4VnZHTWY4OEc0TGdjU1NtWk5vUHphWjZWZmg4bzBXMFpnRU1uaHFqOElxcUtISWFWQXBLbzcwTWswdDBhUTF3R2h4bFh5NGdzcXpreG5ObFFjYmh3WHgxb0l3?oc=5",
      "when": "16 Dec"
-    },
-    {
-     "title": "Transline Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5",
-     "when": "22 Dec"
     }
    ],
    "score": 50,
@@ -120,15 +135,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Absolut Vodka-maker Pernod Ricard India confidentially files",
+   "name": "RBL Bank",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWVMNi1sbkZsR3RNc3Z1a3d3Zi1IUXRwU1dxamNxanRBUkg3UnZZUENlYlRDc3VVY0hCbExNaklqZEVXVzJjMWYzYUR2VjdsUE1fMm8tNFgtbC12cnJNU0VncWRidkxIVVZ5UDBsQjBRYVJfYkI1OTA4Q0pqQVJXWmNGMzJwRmJLRXhJcGFuRHRqZlBRYWNuQkY0YUFUY2RiNThibGFKc3VZakpCSTg3dkxxVU5PMU5WeWNoa0U4OWhJNk40SFhOOThzYms3OHdlMDRiT3VHZlBUSENSTkdPS0VkamNTLTF20gHuAUFVX3lxTE0yZGNMX2owU2F3ZmhoaWNNVl9MdG5sb2NfSDFveml2UllQaWlZY3ozSndjVnNSNGFadmFldk9HR25YeHpQdDJWZDJIeTF5WFh6dWNWSTBPMlFZOFg5a3Z5UmFUZ0JrcWhtRF9uMXo3LXVjMnk3T0xEMFo2U29DVjlFdS1INHNCNklXY2tEYlc0d3RlcnpjOGtST2FEOFc1TFpKeWd0QXcxWVVzbGxqQmhzVGs2RlAtZGtQcF9NR3pFWUZwVUVMcVVhakNPS2dBcE1SSUw5WEdlRmRxR1dQbXptSUVsbzdTcDU5cy1HbHc?oc=5",
-     "when": "21 Dec"
+     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
+     "when": "15 Dec"
     }
    ],
    "score": 50,
@@ -206,25 +221,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "RBL Bank",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "RBL Bank IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iQWVZNk1JUi1JRjlzdFcwNmpYRWZDRUZxQ2hTQTBvaHgyTllKd1RXdHE5cVhnMlRwdGgzZzNPekhSTkY4ck5jcUI1OGR2dEZoTFhV?oc=5",
-     "when": "15 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Advanced Enzyme Technologies",
    "status": "upcoming",
    "sme": false,
@@ -244,15 +240,20 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sagar Defence Engineering",
+   "name": "Sobo Films",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
-     "when": "22 Dec"
+     "title": "Sobo Films IPO Date, Price Band, Issue Size - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5relFPcmNCd0FpRmdhMFlnX05JT3dfaXEzaUs2VWd2eHFHRWY1X29WR0pKcDhrVVI2c0kzQ1h5STRsa3VVQ2dId0lKbUJXYVdOd3EyVXdReDkwOXhQWko4MVNENVA2QQ?oc=5",
+     "when": "16 Dec"
+    },
+    {
+     "title": "Sobo Films IPO GMP Today with Trend - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81YVVMd3UzY1l4UnpwanFVWXpQekQ3djd6RnZaSzlyc1BmYWlnaGVyb3lLaVlFYmo2eU5sNWtnTzIwWThTTWxKY3pzODdCWW53Y0M3bDN3?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
