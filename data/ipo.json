@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T19:30:13+00:00",
- "updatedIST": "23 Dec 2026, 01:00 AM IST",
+ "updatedAt": "2026-12-23T00:35:48+00:00",
+ "updatedIST": "23 Dec 2026, 06:05 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -53,6 +53,26 @@
    "guess": "+15% to +40% (guess)"
   },
   {
+   "name": "Vans Electroengineerings",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Vans Electroengineerings IPO Subscription Status: Subscribed 628.71x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oZHR5eEpIcUVaQUxvRktPS2xvbk1VZXhEbklrUl9ULTcxaTJyUDFYN3V0ODJXUE5FZ0pNVlZMaFNyQlQ0UzBHazd1b05ld0tvX1M4RTR3VWJzV3VqWlg5Q3l1XzEyX3VJQnNyQ3Nsd1hzUmpuUE1jcw?oc=5",
+     "when": "16 Dec"
+    }
+   ],
+   "subscription": 628.71,
+   "score": 75,
+   "verdict": "CONSIDER (5% bucket only)",
+   "reasons": [
+    "subscribed 628.7× so far"
+   ],
+   "guess": "+15% to +40% (guess)"
+  },
+  {
    "name": "India",
    "status": "upcoming",
    "sme": false,
@@ -101,6 +121,30 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Atomberg Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Atomberg Technologies IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zNjgxTkZ1Wm9kOWIzOVhJcnp4QWcxS3FyN19EckJmcDgzVkRvbjdsUjdsci1XLTFBMHppeTBjNGNpSjVDeFpwUjlYcXB6YWtUVy1UeUNkUUt4SEZSNmljUmItelZqcExEYUZv?oc=5",
+     "when": "18 Dec"
+    },
+    {
+     "title": "Atomberg Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NRFZnRnlGNXBFWjcyRXJZNVJveF9JVm11bFZsWHowZkRjdTBKNWU5cDZQNmtzMjZmd1VFdk91ZEFXRHJtTUgtMWtIRDB0aF9acFlZQ2VtNjl0YmZHbk5Dblp6QkJSXzcwNkxlRzFncm5VaVdR?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Absolut Vodka-maker Pernod Ricard India confidentially files",
    "status": "upcoming",
    "sme": false,
@@ -139,6 +183,44 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Sagar Defence Engineering",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
+     "when": "23 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Eco Fuel Systems",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Eco Fuel Systems IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12TU1DRnJiWHAtdklXOWdBLU1aeHU2WjV1M2R2RG4zMlZqVEdlZWRTT0U2NVM0MFFpcF82T0ZGbHM2Q1R3dGpaeDNuWXlpVUR0SXU2djU4N2R0bFRmTGM0MDlvaWk3eXotRkRHLWUzYU0?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Social Worth Technologies",
    "status": "upcoming",
    "sme": false,
@@ -158,25 +240,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Rudra Gas Enterprise Limited",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Rudra Gas Enterprise Limited IPO Date, Price, GMP, Review, Detail - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFZOSlJOTEl1ZkV4ZXFtTmdoVWFZMy01OVpQWmNISDd3UE4yQXNOdk9BRDdRR3ljUGZDYUZpRUFGZ1pJTEhUQUN0V003bEJUWG1QZGwySkNHQUZvTmRQYWVhTHVBcDJ0bEpJUG5jN2NlZHVHT0tnUnFHRUpVMTliSmhGalQ4cnFLUWpKeQ?oc=5",
-     "when": "17 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Veritas Finance",
    "status": "upcoming",
    "sme": false,
@@ -185,63 +248,6 @@
     {
      "title": "Veritas Finance IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQmd5NkxoX1d4WmJ5RFhLblV6WlVFQjRqRHo4STlzVDFPcGZ2VkxvZHg0ODdaUDVnRjloTjdrYlh3YkgzRVpuMWpwdEpHeHV2UW9MTEV5RmFRcWZuQ1c3ZGxzVQ?oc=5",
-     "when": "16 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
-     "when": "22 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Anjali Labtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "18 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sobo Films",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sobo Films IPO Date, Price Band, Issue Size - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5relFPcmNCd0FpRmdhMFlnX05JT3dfaXEzaUs2VWd2eHFHRWY1X29WR0pKcDhrVVI2c0kzQ1h5STRsa3VVQ2dId0lKbUJXYVdOd3EyVXdReDkwOXhQWko4MVNENVA2QQ?oc=5",
      "when": "16 Dec"
     }
    ],
