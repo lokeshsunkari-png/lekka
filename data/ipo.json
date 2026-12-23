@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T07:28:01+00:00",
- "updatedIST": "23 Dec 2026, 12:58 PM IST",
+ "updatedAt": "2026-12-23T09:16:07+00:00",
+ "updatedIST": "23 Dec 2026, 02:46 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -14,14 +14,14 @@
      "when": "17 Dec"
     },
     {
+     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
+     "when": "21 Dec"
+    },
+    {
      "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
      "when": "17 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Day 3 Subscription 21 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkhNQ3oxOUdJcnBwbWZYVFlRRFhKVTdScnFVTTFxOUFQZTlobnl6X0N5YzM2eXRlUE9mNU80Q0ZNSjBON05udG5aVEh5eWZTdGJIQ0tlT3N6dDlaeEtld0hKWXZ4cUZRWDZ4Tk1KbVJyR1J3aW43RlFoMl8tYnVKV1FYMmVKdE45WHlyWHZ2bGUxcDF2Q0hna3dmcGdHa2F2MkE?oc=5",
-     "when": "21 Dec"
     }
    ],
    "subscription": 64.75,
@@ -33,44 +33,48 @@
    "guess": "+15% to +40% (guess)"
   },
   {
-   "name": "Shellz India",
+   "name": "Sagar Defence Engineering",
    "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Shellz India IPO Subscription Status: Subscribed 58.54x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYmo1cDNLeWhTRm5icm84OXdscDFfcmEtRTVsVDhHYjIxOTBnZWl2azQ1V0RMeVZrLTlZd09hcUwwTkV6dllMeHZQLWttbFZhd0ZVUlZmM2pEXzE0TmFWMXQwQVZNUXEx?oc=5",
-     "when": "16 Dec"
+     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
+     "when": "23 Dec"
+    },
+    {
+     "title": "Sagar Defence Engineering IPO Subscription Status: Subscribed 0.18x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iZXZ0cWEwX1Z5V1c1TklLUUxCaE5KM0dqNnZXY3Z4bG01SWZ3U2VwYWpGcFBOeEh4RFRYSWR3ZVphemhOZ1p1clNyaWJGblZNdFYySWNNd2JMR2E5T2FxRjdqNHk0U19XMEdvQzBPTldxeU5JNnhUMDhR?oc=5",
+     "when": "22 Dec"
     }
    ],
-   "subscription": 58.54,
-   "score": 75,
-   "verdict": "CONSIDER (5% bucket only)",
+   "subscription": 0.18,
+   "score": 35,
+   "verdict": "SKIP",
    "reasons": [
-    "subscribed 58.5× so far"
+    "subscribed 0.2× so far"
    ],
-   "guess": "+15% to +40% (guess)"
+   "guess": "−15% to +5% (guess)"
   },
   {
-   "name": "Vans Electroengineerings",
-   "status": "open",
+   "name": "Carlsberg",
+   "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Vans Electroengineerings IPO Subscription Status: Subscribed 628.71x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oZHR5eEpIcUVaQUxvRktPS2xvbk1VZXhEbklrUl9ULTcxaTJyUDFYN3V0ODJXUE5FZ0pNVlZMaFNyQlQ0UzBHazd1b05ld0tvX1M4RTR3VWJzV3VqWlg5Q3l1XzEyX3VJQnNyQ3Nsd1hzUmpuUE1jcw?oc=5",
-     "when": "16 Dec"
+     "title": "Carlsberg IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42WFdDeHFOM284UTZGR2VzMnZ0cU1oSFRSbm12TUNTSnBJQ3JwN0tEc3BhOE5ib1phalJLRWQwMnFjRmdSLWtiMTFmT2NKTE1iUUZ1VEQ4YmpMLWNqMkE?oc=5",
+     "when": "21 Dec"
     }
    ],
-   "subscription": 628.71,
-   "score": 75,
-   "verdict": "CONSIDER (5% bucket only)",
+   "score": 50,
+   "verdict": "OPTIONAL",
    "reasons": [
-    "subscribed 628.7× so far"
+    "bidding not started / no subscription data yet — the strongest signal is missing"
    ],
-   "guess": "+15% to +40% (guess)"
+   "guess": "unknown until bids come in"
   },
   {
    "name": "India",
@@ -92,25 +96,6 @@
      "title": "India IPO Daily Market & IPO Updates | 21th December 2026 - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFhyY3Z4RHQtSnNwV2M5dFFGUzBBWjEyNFgwZHh0ZlFQMDZqcjVuWlJ2Vml4T2ZJLTBKdHFoVlNFb05ydm5fRFVPb2RBdmhqdVFYTGxLQU5TU0pQdnptWHJLajBMZHpVTklvSGpwS2lLeTZsVTEyQm1UQUdoQjdUVnRLdG9nWWlNZldkLWQ2eHRPVHJKdXI4?oc=5",
      "when": "21 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Anupam Rasayan India",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anupam Rasayan India IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVGd4azJZcnFfLUNBZ2luNXBJb3JJLWxuc0twLTFsTkRrbml3UGZsbUR2Q25RYUVubU5wb2otUUhjNXlUSG1wUkRRZ2hQU1llR3VTSGhIZTBSOHBuajJsMXVtWQ?oc=5",
-     "when": "19 Dec"
     }
    ],
    "score": 50,
@@ -145,15 +130,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Absolut Vodka-maker Pernod Ricard India confidentially files",
+   "name": "Transline Technologies",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWVMNi1sbkZsR3RNc3Z1a3d3Zi1IUXRwU1dxamNxanRBUkg3UnZZUENlYlRDc3VVY0hCbExNaklqZEVXVzJjMWYzYUR2VjdsUE1fMm8tNFgtbC12cnJNU0VncWRidkxIVVZ5UDBsQjBRYVJfYkI1OTA4Q0pqQVJXWmNGMzJwRmJLRXhJcGFuRHRqZlBRYWNuQkY0YUFUY2RiNThibGFKc3VZakpCSTg3dkxxVU5PMU5WeWNoa0U4OWhJNk40SFhOOThzYms3OHdlMDRiT3VHZlBUSENSTkdPS0VkamNTLTF20gHuAUFVX3lxTE0yZGNMX2owU2F3ZmhoaWNNVl9MdG5sb2NfSDFveml2UllQaWlZY3ozSndjVnNSNGFadmFldk9HR25YeHpQdDJWZDJIeTF5WFh6dWNWSTBPMlFZOFg5a3Z5UmFUZ0JrcWhtRF9uMXo3LXVjMnk3T0xEMFo2U29DVjlFdS1INHNCNklXY2tEYlc0d3RlcnpjOGtST2FEOFc1TFpKeWd0QXcxWVVzbGxqQmhzVGs2RlAtZGtQcF9NR3pFWUZwVUVMcVVhakNPS2dBcE1SSUw5WEdlRmRxR1dQbXptSUVsbzdTcDU5cy1HbHc?oc=5",
-     "when": "21 Dec"
+     "title": "Transline Technologies IPO – Date, Price, Review, Details and RHP - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JeDJjSG1vaW0tQ0l4VnZHTWY4OEc0TGdjU1NtWk5vUHphWjZWZmg4bzBXMFpnRU1uaHFqOElxcUtISWFWQXBLbzcwTWswdDBhUTF3R2h4bFh5NGdzcXpreG5ObFFjYmh3WHgxb0l3?oc=5",
+     "when": "16 Dec"
     }
    ],
    "score": 50,
@@ -164,15 +149,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Transline Technologies",
+   "name": "Absolut Vodka-maker Pernod Ricard India confidentially files",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Transline Technologies IPO – Date, Price, Review, Details and RHP - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JeDJjSG1vaW0tQ0l4VnZHTWY4OEc0TGdjU1NtWk5vUHphWjZWZmg4bzBXMFpnRU1uaHFqOElxcUtISWFWQXBLbzcwTWswdDBhUTF3R2h4bFh5NGdzcXpreG5ObFFjYmh3WHgxb0l3?oc=5",
-     "when": "16 Dec"
+     "title": "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWVMNi1sbkZsR3RNc3Z1a3d3Zi1IUXRwU1dxamNxanRBUkg3UnZZUENlYlRDc3VVY0hCbExNaklqZEVXVzJjMWYzYUR2VjdsUE1fMm8tNFgtbC12cnJNU0VncWRidkxIVVZ5UDBsQjBRYVJfYkI1OTA4Q0pqQVJXWmNGMzJwRmJLRXhJcGFuRHRqZlBRYWNuQkY0YUFUY2RiNThibGFKc3VZakpCSTg3dkxxVU5PMU5WeWNoa0U4OWhJNk40SFhOOThzYms3OHdlMDRiT3VHZlBUSENSTkdPS0VkamNTLTF20gHuAUFVX3lxTE0yZGNMX2owU2F3ZmhoaWNNVl9MdG5sb2NfSDFveml2UllQaWlZY3ozSndjVnNSNGFadmFldk9HR25YeHpQdDJWZDJIeTF5WFh6dWNWSTBPMlFZOFg5a3Z5UmFUZ0JrcWhtRF9uMXo3LXVjMnk3T0xEMFo2U29DVjlFdS1INHNCNklXY2tEYlc0d3RlcnpjOGtST2FEOFc1TFpKeWd0QXcxWVVzbGxqQmhzVGs2RlAtZGtQcF9NR3pFWUZwVUVMcVVhakNPS2dBcE1SSUw5WEdlRmRxR1dQbXptSUVsbzdTcDU5cy1HbHc?oc=5",
+     "when": "21 Dec"
     }
    ],
    "score": 50,
@@ -202,15 +187,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Veritas Finance",
+   "name": "Anupam Rasayan India",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Veritas Finance IPO GMP, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQmd5NkxoX1d4WmJ5RFhLblV6WlVFQjRqRHo4STlzVDFPcGZ2VkxvZHg0ODdaUDVnRjloTjdrYlh3YkgzRVpuMWpwdEpHeHV2UW9MTEV5RmFRcWZuQ1c3ZGxzVQ?oc=5",
-     "when": "16 Dec"
+     "title": "Anupam Rasayan India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVGd4azJZcnFfLUNBZ2luNXBJb3JJLWxuc0twLTFsTkRrbml3UGZsbUR2Q25RYUVubU5wb2otUUhjNXlUSG1wUkRRZ2hQU1llR3VTSGhIZTBSOHBuajJsMXVtWQ?oc=5",
+     "when": "19 Dec"
     }
    ],
    "score": 50,
@@ -221,14 +206,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sagar Defence Engineering",
+   "name": "Ecofuel Systems",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
+     "title": "Ecofuel Systems IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YTmNPZy1kVkYwSTBWX1AyYUZsYUtVbDBxa0RNT2x2YWRlOGZTQVJIZ2tKczV3Z2FCemQ3d0VxMzZyNEF6RENaajVwRmVPVGNELW9xdGlqNTk5TWRM?oc=5",
      "when": "23 Dec"
     }
    ],
@@ -240,15 +225,34 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Lalbaba Engineering",
+   "name": "Battery Smart",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Lalbaba Engineering IPO, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jWFRjd1NQV2lNRWxwdUt5aHhEWDBULW9LVWZNVzNNTXpLWW5vbjNCOENpR3FIMkprUU5kOXd0Y2M2N1Robk1ydGwwR0FBRlc2MUNxZ0x2SUVQb1M0cGRJaGZwQmFueWZ4?oc=5",
-     "when": "17 Dec"
+     "title": "Battery Smart IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNGNYQ0puVHFyTjdtYW9hd3AtMWJZMmdsNlc3bUR0UTdZYmRkRzVDdU5TSzJNelpCcjdDUGJMeHpmdW91ZnpiVWZMeFh6MENkQTNRanJiNTVjdw?oc=5",
+     "when": "22 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Altius Telecom Infrastructure Trust InvIT",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Altius Telecom Infrastructure Trust InvIT IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ta0dpc08yNVdXT1hPdktJWGRPaUZVN1NvVHB2OHFGd2F6eGJhRmt4OUVVOUNvRVA1UTZ3TnVraTJ5MElRVDB3dXh0MlB5SFUyYUd5Sl9wdE9rSHhuTGcySkpJUTBueVNSTkpXNnFzMlhxTDJ3aC1YTHZjZ1Z4OEk?oc=5",
+     "when": "19 Dec"
     }
    ],
    "score": 50,
