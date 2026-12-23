@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T00:35:48+00:00",
- "updatedIST": "23 Dec 2026, 06:05 AM IST",
+ "updatedAt": "2026-12-23T07:28:01+00:00",
+ "updatedIST": "23 Dec 2026, 12:58 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -183,44 +183,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sagar Defence Engineering",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
-     "when": "23 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Eco Fuel Systems",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Eco Fuel Systems IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12TU1DRnJiWHAtdklXOWdBLU1aeHU2WjV1M2R2RG4zMlZqVEdlZWRTT0U2NVM0MFFpcF82T0ZGbHM2Q1R3dGpaeDNuWXlpVUR0SXU2djU4N2R0bFRmTGM0MDlvaWk3eXotRkRHLWUzYU0?oc=5",
-     "when": "17 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Social Worth Technologies",
    "status": "upcoming",
    "sme": false,
@@ -249,6 +211,44 @@
      "title": "Veritas Finance IPO GMP, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuQmd5NkxoX1d4WmJ5RFhLblV6WlVFQjRqRHo4STlzVDFPcGZ2VkxvZHg0ODdaUDVnRjloTjdrYlh3YkgzRVpuMWpwdEpHeHV2UW9MTEV5RmFRcWZuQ1c3ZGxzVQ?oc=5",
      "when": "16 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sagar Defence Engineering",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
+     "when": "23 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Lalbaba Engineering",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Lalbaba Engineering IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jWFRjd1NQV2lNRWxwdUt5aHhEWDBULW9LVWZNVzNNTXpLWW5vbjNCOENpR3FIMkprUU5kOXd0Y2M2N1Robk1ydGwwR0FBRlc2MUNxZ0x2SUVQb1M0cGRJaGZwQmFueWZ4?oc=5",
+     "when": "17 Dec"
     }
    ],
    "score": 50,
