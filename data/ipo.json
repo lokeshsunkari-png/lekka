@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T16:39:04+00:00",
- "updatedIST": "23 Dec 2026, 10:09 PM IST",
+ "updatedAt": "2026-12-23T21:25:12+00:00",
+ "updatedIST": "24 Dec 2026, 02:55 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -9,8 +9,8 @@
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO Day 1 Subscription 17 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHptWjJBRG4za3V6QjZQRnF6RUZWZG4tTHNQWnp1YmRnTktwVldxay1UUF9oTjZGa3N4UEF2SHJ2VHE0Q05McXBRa3Jqb015bFlzQnczYXd6Y0VIWlJGdG8yZnFuZWVhSFBXVnp1WkFpekc4TUpXMnJUWnJFeS1xb2NXOG55NWtlZEx4ZUlpMVBEOVlQMEJ2c005eWxGX1UtcUE?oc=5",
+     "title": "Carlsberg India IPO: Dates, Price Band, Details & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaTZXY3N4cDhLQkJFRi1ickJEMmd2MDFNTmpJTF9MMGxaWHNGRHhLNVE2MDFqTnZ0RXNsMGtRNTh2d0M5Q3BqQVkybElNQ0thZ0tkejBwRko2V2ZDYWRUYW5wSQ?oc=5",
      "when": "17 Dec"
     },
     {
@@ -115,30 +115,6 @@
      "title": "Atomberg Technologies IPO, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zNjgxTkZ1Wm9kOWIzOVhJcnp4QWcxS3FyN19EckJmcDgzVkRvbjdsUjdsci1XLTFBMHppeTBjNGNpSjVDeFpwUjlYcXB6YWtUVy1UeUNkUUt4SEZSNmljUmItelZqcExEYUZv?oc=5",
      "when": "18 Dec"
-    },
-    {
-     "title": "Atomberg Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NRFZnRnlGNXBFWjcyRXJZNVJveF9JVm11bFZsWHowZkRjdTBKNWU5cDZQNmtzMjZmd1VFdk91ZEFXRHJtTUgtMWtIRDB0aF9acFlZQ2VtNjl0YmZHbk5Dblp6QkJSXzcwNkxlRzFncm5VaVdR?oc=5",
-     "when": "17 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Social Worth Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
-     "when": "17 Dec"
     }
    ],
    "score": 50,
@@ -168,6 +144,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Social Worth Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Bagmane Prime Office REIT",
    "status": "upcoming",
    "sme": false,
@@ -177,6 +172,44 @@
      "title": "Bagmane Prime Office REIT IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rRHY1VFNUR2tZbXltdXdDVkd0a2oxYXg1bTBJWlY4TElhbWhhX3QtbFU4eWdhZ3lOZVJhZnNULU84cG5KaTNZeG9ocnhsQi1QeWl6RnBIMlNqN3Y4S3hVVnZYTmlTYml2azVuc0V4OE5XNlJ1cG5jeE9LZDg?oc=5",
      "when": "20 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Hotel Polo Towers",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Hotel Polo Towers IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JRTJuc3dSVm5WS2JVZEdLaTNRQWgyVjBfcGRUZXVJb0dTUjBRR0hHNnpEbTVXQmQ5TmpPU1pUZnlkb1pSbC1Sd0Q2SzNNblN3cTdFc2I0d0lVZk9mc3dILS1lbzJTUQ?oc=5",
+     "when": "17 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Anjali LabTech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali LabTech IPO Review: Financial Performance, Business Model & Investment Outlook - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ1BTZkJoVWZPT25hX214YUlmdHA2UktsdzdOVDN3TTFlZklNMVJZZlBDRVBYcncyUExiMkdWeTZMZzJwZi1PdnUyM0dOT09LYWptNEJIYzJNZUROOW9qN0Q5NmZteUZlTjNHUDlCbklscVowV1cyZm01bUZkYU9qRzcwUm5Zak1jSFEtcGRaXzhUODZQdldQaWFjdGdzb1NJdlBSZEpxM3lhbTEzdmdkTlROMnBKaWhucnZaRE9jUTg0bldQZ1RUbmNsUUlxbnl4MjVuRHM1NNIB3AFBVV95cUxOU0w1b0luc082MTVqcGhkZERwTXNnbTdad0RjeHJ2RHZrVW5ZVkcwbWhzWnhQSEEtUEdUb0t3VmFwV0xiaWhPZ1ZTQmpuYVNKdnRNck9ZeDhaNXRsZjR3S3NSWDZqVzN5RmZOS0c1cDVFQVY4dDJvbXlTcXp4MGd3eTlobkJzTkpzblRFckQyZzl0MkN4SkROV296NldKems5MG9ERGptNlc5cDgxWnBJRE5LaTlDMnpzRjJmNHhPMUhHclFNTlhGNDZObmZvd2ttckRpWENCbUlaM1Z5?oc=5",
+     "when": "18 Dec"
     }
    ],
    "score": 50,
@@ -215,44 +248,6 @@
      "title": "Battery Smart IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNGNYQ0puVHFyTjdtYW9hd3AtMWJZMmdsNlc3bUR0UTdZYmRkRzVDdU5TSzJNelpCcjdDUGJMeHpmdW91ZnpiVWZMeFh6MENkQTNRanJiNTVjdw?oc=5",
      "when": "22 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Altius Telecom Infrastructure Trust InvIT",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Altius Telecom Infrastructure Trust InvIT IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ta0dpc08yNVdXT1hPdktJWGRPaUZVN1NvVHB2OHFGd2F6eGJhRmt4OUVVOUNvRVA1UTZ3TnVraTJ5MElRVDB3dXh0MlB5SFUyYUd5Sl9wdE9rSHhuTGcySkpJUTBueVNSTkpXNnFzMlhxTDJ3aC1YTHZjZ1Z4OEk?oc=5",
-     "when": "19 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sillverton Industries",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sillverton Industries IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMGRfTWhhdF82VzlqNWhtekF6LTc3d1dWMktJU25XazY0VlNOWWZUbUZEXzdONjFLYTVTa19ZR2lGTXhINDk5ZnJRa0ZUOUVxdFV3T0NsNENiVTJQZTNxbE1IcVY?oc=5",
-     "when": "21 Dec"
     }
    ],
    "score": 50,
