@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T02:49:49+00:00",
- "updatedIST": "24 Dec 2026, 08:19 AM IST",
+ "updatedAt": "2026-12-24T09:34:06+00:00",
+ "updatedIST": "24 Dec 2026, 03:04 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -8,11 +8,6 @@
    "sme": false,
    "source": "news",
    "headlines": [
-    {
-     "title": "Carlsberg India IPO: Dates, Price Band, Details & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaTZXY3N4cDhLQkJFRi1ickJEMmd2MDFNTmpJTF9MMGxaWHNGRHhLNVE2MDFqTnZ0RXNsMGtRNTh2d0M5Q3BqQVkybElNQ0thZ0tkejBwRko2V2ZDYWRUYW5wSQ?oc=5",
-     "when": "17 Dec"
-    },
     {
      "title": "Carlsberg India IPO Day 3 Subscription 21 Dec 2026 - Univest",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkhNQ3oxOUdJcnBwbWZYVFlRRFhKVTdScnFVTTFxOUFQZTlobnl6X0N5YzM2eXRlUE9mNU80Q0ZNSjBON05udG5aVEh5eWZTdGJIQ0tlT3N6dDlaeEtld0hKWXZ4cUZRWDZ4Tk1KbVJyR1J3aW43RlFoMl8tYnVKV1FYMmVKdE45WHlyWHZ2bGUxcDF2Q0hna3dmcGdHa2F2MkE?oc=5",
@@ -22,6 +17,11 @@
      "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
      "when": "21 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO Analysis: Apply or Avoid? - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
+     "when": "24 Dec"
     }
    ],
    "subscription": 64.75,
@@ -39,21 +39,26 @@
    "source": "news",
    "headlines": [
     {
+     "title": "Sagar Defence Engineering IPO – Date, Price, Review, Details and RHP - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1dWVqS08zLThDeWEtZ0pSZHF3UlctZV9IcmsyM08wTHUxWmRBZEQyNnRRUmZKZTN4QzlVUE9tT2s1MmVONTRLVGhWQnNNMXExODhZUXF0TFk3aHhnWlhQUzBUMS1kQXBsNDFtTmhIYWdTUQ?oc=5",
+     "when": "24 Dec"
+    },
+    {
      "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
      "when": "22 Dec"
     },
     {
-     "title": "Sagar Defence Engineering IPO Subscription Status: Subscribed 0.25x - IPO Watch",
+     "title": "Sagar Defence Engineering IPO Subscription Status: Subscribed 1.00x - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iZXZ0cWEwX1Z5V1c1TklLUUxCaE5KM0dqNnZXY3Z4bG01SWZ3U2VwYWpGcFBOeEh4RFRYSWR3ZVphemhOZ1p1clNyaWJGblZNdFYySWNNd2JMR2E5T2FxRjdqNHk0U19XMEdvQzBPTldxeU5JNnhUMDhR?oc=5",
      "when": "22 Dec"
     }
    ],
-   "subscription": 0.25,
+   "subscription": 1.0,
    "score": 35,
    "verdict": "SKIP",
    "reasons": [
-    "subscribed 0.2× so far"
+    "subscribed 1.0× so far"
    ],
    "guess": "−15% to +5% (guess)"
   },
@@ -66,25 +71,6 @@
     {
      "title": "Carlsberg IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42WFdDeHFOM284UTZGR2VzMnZ0cU1oSFRSbm12TUNTSnBJQ3JwN0tEc3BhOE5ib1phalJLRWQwMnFjRmdSLWtiMTFmT2NKTE1iUUZ1VEQ4YmpMLWNqMkE?oc=5",
-     "when": "21 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sagar Defence Engineering Ltd",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sagar Defence Engineering Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRmtqM2lQam9lV0ppYWZXMVRfN3lrZVo2RUVYS2pSd0trSWRKN09uM2QzcHVPSElqc0x6TUpBYk55MlRYMkh3eXljWE1UcHNrZFZTUWpNSUdNRnRLYzlDamVOVE5sOUdFcUt4Sjdn?oc=5",
      "when": "21 Dec"
     }
    ],
@@ -163,15 +149,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Social Worth Technologies",
+   "name": "Bagmane Prime Office REIT",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Social Worth Technologies IPO Date, Price Band, Subscription & Allotment. - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMVNZZWFtaWFDVzlRbDVJeE0wQVUwdjl3X1M0eFV6OVFFd1BVbjBOWHdDUHV6V0E3SWZPS2k5aENJSllFNEN3cngzWkVoalhYbDhqSzY0eldqeWVsejl0VmVhTktmRUZMSEFYbmFrc1A?oc=5",
-     "when": "17 Dec"
+     "title": "Bagmane Prime Office REIT IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rRHY1VFNUR2tZbXltdXdDVkd0a2oxYXg1bTBJWlY4TElhbWhhX3QtbFU4eWdhZ3lOZVJhZnNULU84cG5KaTNZeG9ocnhsQi1QeWl6RnBIMlNqN3Y4S3hVVnZYTmlTYml2azVuc0V4OE5XNlJ1cG5jeE9LZDg?oc=5",
+     "when": "20 Dec"
     }
    ],
    "score": 50,
@@ -201,25 +187,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Bagmane Prime Office REIT",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Bagmane Prime Office REIT IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rRHY1VFNUR2tZbXltdXdDVkd0a2oxYXg1bTBJWlY4TElhbWhhX3QtbFU4eWdhZ3lOZVJhZnNULU84cG5KaTNZeG9ocnhsQi1QeWl6RnBIMlNqN3Y4S3hVVnZYTmlTYml2azVuc0V4OE5XNlJ1cG5jeE9LZDg?oc=5",
-     "when": "20 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Anjali LabTech",
    "status": "upcoming",
    "sme": false,
@@ -239,15 +206,53 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Lalbaba Engineering",
+   "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Lalbaba Engineering IPO, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jWFRjd1NQV2lNRWxwdUt5aHhEWDBULW9LVWZNVzNNTXpLWW5vbjNCOENpR3FIMkprUU5kOXd0Y2M2N1Robk1ydGwwR0FBRlc2MUNxZ0x2SUVQb1M0cGRJaGZwQmFueWZ4?oc=5",
-     "when": "17 Dec"
+     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "22 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Ecofuel Systems",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Ecofuel Systems IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YTmNPZy1kVkYwSTBWX1AyYUZsYUtVbDBxa0RNT2x2YWRlOGZTQVJIZ2tKczV3Z2FCemQ3d0VxMzZyNEF6RENaajVwRmVPVGNELW9xdGlqNTk5TWRM?oc=5",
+     "when": "21 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Conceptia Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5",
+     "when": "24 Dec"
     }
    ],
    "score": 50,
