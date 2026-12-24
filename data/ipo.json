@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T10:45:06+00:00",
- "updatedIST": "24 Dec 2026, 04:15 PM IST",
+ "updatedAt": "2026-12-24T16:48:50+00:00",
+ "updatedIST": "24 Dec 2026, 10:18 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -49,16 +49,16 @@
      "when": "22 Dec"
     },
     {
-     "title": "Sagar Defence Engineering IPO Subscription Status: Subscribed 1.00x - IPO Watch",
+     "title": "Sagar Defence Engineering IPO Subscription Status: Subscribed 1.74x - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iZXZ0cWEwX1Z5V1c1TklLUUxCaE5KM0dqNnZXY3Z4bG01SWZ3U2VwYWpGcFBOeEh4RFRYSWR3ZVphemhOZ1p1clNyaWJGblZNdFYySWNNd2JMR2E5T2FxRjdqNHk0U19XMEdvQzBPTldxeU5JNnhUMDhR?oc=5",
      "when": "22 Dec"
     }
    ],
-   "subscription": 1.0,
+   "subscription": 1.74,
    "score": 35,
    "verdict": "SKIP",
    "reasons": [
-    "subscribed 1.0× so far"
+    "subscribed 1.7× so far"
    ],
    "guess": "−15% to +5% (guess)"
   },
@@ -168,25 +168,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Anupam Rasayan India",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anupam Rasayan India IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVGd4azJZcnFfLUNBZ2luNXBJb3JJLWxuc0twLTFsTkRrbml3UGZsbUR2Q25RYUVubU5wb2otUUhjNXlUSG1wUkRRZ2hQU1llR3VTSGhIZTBSOHBuajJsMXVtWQ?oc=5",
-     "when": "19 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
@@ -215,6 +196,25 @@
      "title": "Ecofuel Systems IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YTmNPZy1kVkYwSTBWX1AyYUZsYUtVbDBxa0RNT2x2YWRlOGZTQVJIZ2tKczV3Z2FCemQ3d0VxMzZyNEF6RENaajVwRmVPVGNELW9xdGlqNTk5TWRM?oc=5",
      "when": "21 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Apar Advertisers",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
+     "when": "22 Dec"
     }
    ],
    "score": 50,
