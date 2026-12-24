@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T16:48:50+00:00",
- "updatedIST": "24 Dec 2026, 10:18 PM IST",
+ "updatedAt": "2026-12-24T23:08:01+00:00",
+ "updatedIST": "25 Dec 2026, 04:38 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -63,25 +63,6 @@
    "guess": "−15% to +5% (guess)"
   },
   {
-   "name": "Carlsberg",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Carlsberg IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42WFdDeHFOM284UTZGR2VzMnZ0cU1oSFRSbm12TUNTSnBJQ3JwN0tEc3BhOE5ib1phalJLRWQwMnFjRmdSLWtiMTFmT2NKTE1iUUZ1VEQ4YmpMLWNqMkE?oc=5",
-     "when": "21 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "India",
    "status": "upcoming",
    "sme": false,
@@ -139,6 +120,25 @@
      "title": "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi - The Economic Times",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWVMNi1sbkZsR3RNc3Z1a3d3Zi1IUXRwU1dxamNxanRBUkg3UnZZUENlYlRDc3VVY0hCbExNaklqZEVXVzJjMWYzYUR2VjdsUE1fMm8tNFgtbC12cnJNU0VncWRidkxIVVZ5UDBsQjBRYVJfYkI1OTA4Q0pqQVJXWmNGMzJwRmJLRXhJcGFuRHRqZlBRYWNuQkY0YUFUY2RiNThibGFKc3VZakpCSTg3dkxxVU5PMU5WeWNoa0U4OWhJNk40SFhOOThzYms3OHdlMDRiT3VHZlBUSENSTkdPS0VkamNTLTF20gHuAUFVX3lxTE0yZGNMX2owU2F3ZmhoaWNNVl9MdG5sb2NfSDFveml2UllQaWlZY3ozSndjVnNSNGFadmFldk9HR25YeHpQdDJWZDJIeTF5WFh6dWNWSTBPMlFZOFg5a3Z5UmFUZ0JrcWhtRF9uMXo3LXVjMnk3T0xEMFo2U29DVjlFdS1INHNCNklXY2tEYlc0d3RlcnpjOGtST2FEOFc1TFpKeWd0QXcxWVVzbGxqQmhzVGs2RlAtZGtQcF9NR3pFWUZwVUVMcVVhakNPS2dBcE1SSUw5WEdlRmRxR1dQbXptSUVsbzdTcDU5cy1HbHc?oc=5",
      "when": "21 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Supreet Chemicals",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Supreet Chemicals IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rZ21NUFpKM3ZieU1pMk5QZ1JTRzJTNkxUczVaM2IxVFFpVy1mak8yMlZsR3JVa0Q2Q0pyaExLd1ljdlRxbDNNR3VtdUNkeEc1MUZoQV9wbXNFNjhYNzVad29HRmZ1UQ?oc=5",
+     "when": "22 Dec"
     }
    ],
    "score": 50,
@@ -244,15 +244,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Battery Smart",
+   "name": "Sillverton Industries",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Battery Smart IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNGNYQ0puVHFyTjdtYW9hd3AtMWJZMmdsNlc3bUR0UTdZYmRkRzVDdU5TSzJNelpCcjdDUGJMeHpmdW91ZnpiVWZMeFh6MENkQTNRanJiNTVjdw?oc=5",
-     "when": "22 Dec"
+     "title": "Sillverton Industries IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMGRfTWhhdF82VzlqNWhtekF6LTc3d1dWMktJU25XazY0VlNOWWZUbUZEXzdONjFLYTVTa19ZR2lGTXhINDk5ZnJRa0ZUOUVxdFV3T0NsNENiVTJQZTNxbE1IcVY?oc=5",
+     "when": "21 Dec"
     }
    ],
    "score": 50,
