@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T21:25:12+00:00",
- "updatedIST": "24 Dec 2026, 02:55 AM IST",
+ "updatedAt": "2026-12-24T02:49:49+00:00",
+ "updatedIST": "24 Dec 2026, 08:19 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -66,6 +66,25 @@
     {
      "title": "Carlsberg IPO: Check Issue Date, Price Band, Review, Details - Kotak Neo",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42WFdDeHFOM284UTZGR2VzMnZ0cU1oSFRSbm12TUNTSnBJQ3JwN0tEc3BhOE5ib1phalJLRWQwMnFjRmdSLWtiMTFmT2NKTE1iUUZ1VEQ4YmpMLWNqMkE?oc=5",
+     "when": "21 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sagar Defence Engineering Ltd",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sagar Defence Engineering Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRmtqM2lQam9lV0ppYWZXMVRfN3lrZVo2RUVYS2pSd0trSWRKN09uM2QzcHVPSElqc0x6TUpBYk55MlRYMkh3eXljWE1UcHNrZFZTUWpNSUdNRnRLYzlDamVOVE5sOUdFcUt4Sjdn?oc=5",
      "when": "21 Dec"
     }
    ],
@@ -163,15 +182,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Bagmane Prime Office REIT",
+   "name": "Anupam Rasayan India",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Bagmane Prime Office REIT IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rRHY1VFNUR2tZbXltdXdDVkd0a2oxYXg1bTBJWlY4TElhbWhhX3QtbFU4eWdhZ3lOZVJhZnNULU84cG5KaTNZeG9ocnhsQi1QeWl6RnBIMlNqN3Y4S3hVVnZYTmlTYml2azVuc0V4OE5XNlJ1cG5jeE9LZDg?oc=5",
-     "when": "20 Dec"
+     "title": "Anupam Rasayan India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVGd4azJZcnFfLUNBZ2luNXBJb3JJLWxuc0twLTFsTkRrbml3UGZsbUR2Q25RYUVubU5wb2otUUhjNXlUSG1wUkRRZ2hQU1llR3VTSGhIZTBSOHBuajJsMXVtWQ?oc=5",
+     "when": "19 Dec"
     }
    ],
    "score": 50,
@@ -182,15 +201,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Hotel Polo Towers",
+   "name": "Bagmane Prime Office REIT",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Hotel Polo Towers IPO, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JRTJuc3dSVm5WS2JVZEdLaTNRQWgyVjBfcGRUZXVJb0dTUjBRR0hHNnpEbTVXQmQ5TmpPU1pUZnlkb1pSbC1Sd0Q2SzNNblN3cTdFc2I0d0lVZk9mc3dILS1lbzJTUQ?oc=5",
-     "when": "17 Dec"
+     "title": "Bagmane Prime Office REIT IPO GMP Today, Expected Listing Gain & Price Band - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rRHY1VFNUR2tZbXltdXdDVkd0a2oxYXg1bTBJWlY4TElhbWhhX3QtbFU4eWdhZ3lOZVJhZnNULU84cG5KaTNZeG9ocnhsQi1QeWl6RnBIMlNqN3Y4S3hVVnZYTmlTYml2azVuc0V4OE5XNlJ1cG5jeE9LZDg?oc=5",
+     "when": "20 Dec"
     }
    ],
    "score": 50,
@@ -220,34 +239,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Ecofuel Systems",
+   "name": "Lalbaba Engineering",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Ecofuel Systems IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YTmNPZy1kVkYwSTBWX1AyYUZsYUtVbDBxa0RNT2x2YWRlOGZTQVJIZ2tKczV3Z2FCemQ3d0VxMzZyNEF6RENaajVwRmVPVGNELW9xdGlqNTk5TWRM?oc=5",
-     "when": "21 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Battery Smart",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Battery Smart IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNGNYQ0puVHFyTjdtYW9hd3AtMWJZMmdsNlc3bUR0UTdZYmRkRzVDdU5TSzJNelpCcjdDUGJMeHpmdW91ZnpiVWZMeFh6MENkQTNRanJiNTVjdw?oc=5",
-     "when": "22 Dec"
+     "title": "Lalbaba Engineering IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jWFRjd1NQV2lNRWxwdUt5aHhEWDBULW9LVWZNVzNNTXpLWW5vbjNCOENpR3FIMkprUU5kOXd0Y2M2N1Robk1ydGwwR0FBRlc2MUNxZ0x2SUVQb1M0cGRJaGZwQmFueWZ4?oc=5",
+     "when": "17 Dec"
     }
    ],
    "score": 50,
