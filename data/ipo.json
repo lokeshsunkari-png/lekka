@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T23:08:01+00:00",
- "updatedIST": "25 Dec 2026, 04:38 AM IST",
+ "updatedAt": "2026-12-25T03:15:12+00:00",
+ "updatedIST": "25 Dec 2026, 08:45 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -19,18 +19,17 @@
      "when": "21 Dec"
     },
     {
-     "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
-     "when": "21 Dec"
+     "title": "Carlsberg India IPO Analysis: Apply or Avoid? - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
+     "when": "24 Dec"
     }
    ],
-   "subscription": 64.75,
-   "score": 75,
-   "verdict": "CONSIDER (5% bucket only)",
+   "score": 50,
+   "verdict": "OPTIONAL",
    "reasons": [
-    "subscribed 64.8× so far"
+    "bidding not started / no subscription data yet — the strongest signal is missing"
    ],
-   "guess": "+15% to +40% (guess)"
+   "guess": "unknown until bids come in"
   },
   {
    "name": "Sagar Defence Engineering",
@@ -38,11 +37,6 @@
    "sme": false,
    "source": "news",
    "headlines": [
-    {
-     "title": "Sagar Defence Engineering IPO – Date, Price, Review, Details and RHP - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1dWVqS08zLThDeWEtZ0pSZHF3UlctZV9IcmsyM08wTHUxWmRBZEQyNnRRUmZKZTN4QzlVUE9tT2s1MmVONTRLVGhWQnNNMXExODhZUXF0TFk3aHhnWlhQUzBUMS1kQXBsNDFtTmhIYWdTUQ?oc=5",
-     "when": "24 Dec"
-    },
     {
      "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
@@ -168,6 +162,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Anjali LabTech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali LabTech IPO Review: Financial Performance, Business Model & Investment Outlook - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ1BTZkJoVWZPT25hX214YUlmdHA2UktsdzdOVDN3TTFlZklNMVJZZlBDRVBYcncyUExiMkdWeTZMZzJwZi1PdnUyM0dOT09LYWptNEJIYzJNZUROOW9qN0Q5NmZteUZlTjNHUDlCbklscVowV1cyZm01bUZkYU9qRzcwUm5Zak1jSFEtcGRaXzhUODZQdldQaWFjdGdzb1NJdlBSZEpxM3lhbTEzdmdkTlROMnBKaWhucnZaRE9jUTg0bldQZ1RUbmNsUUlxbnl4MjVuRHM1NNIB3AFBVV95cUxOU0w1b0luc082MTVqcGhkZERwTXNnbTdad0RjeHJ2RHZrVW5ZVkcwbWhzWnhQSEEtUEdUb0t3VmFwV0xiaWhPZ1ZTQmpuYVNKdnRNck9ZeDhaNXRsZjR3S3NSWDZqVzN5RmZOS0c1cDVFQVY4dDJvbXlTcXp4MGd3eTlobkJzTkpzblRFckQyZzl0MkN4SkROV296NldKems5MG9ERGptNlc5cDgxWnBJRE5LaTlDMnpzRjJmNHhPMUhHclFNTlhGNDZObmZvd2ttckRpWENCbUlaM1Z5?oc=5",
+     "when": "18 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
@@ -206,6 +219,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Conceptia Technologies",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5",
+     "when": "24 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Apar Advertisers",
    "status": "upcoming",
    "sme": false,
@@ -215,44 +247,6 @@
      "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0NHdLSGxScl9nU0lVdlA1NThrdW1Hd3FZTGN2WWI4YXJ3d0ZOdFJPWkRiZWJvdzE2N0RaYWZ5Y3BJZ3VmaU4tUHVxWUx5ZXV0d1BFUXM0MHdtRUdUOWc?oc=5",
      "when": "22 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Appl Containers",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
-     "when": "22 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sillverton Industries",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sillverton Industries IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMGRfTWhhdF82VzlqNWhtekF6LTc3d1dWMktJU25XazY0VlNOWWZUbUZEXzdONjFLYTVTa19ZR2lGTXhINDk5ZnJRa0ZUOUVxdFV3T0NsNENiVTJQZTNxbE1IcVY?oc=5",
-     "when": "21 Dec"
     }
    ],
    "score": 50,
