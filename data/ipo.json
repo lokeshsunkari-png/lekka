@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T23:05:43+00:00",
- "updatedIST": "26 Dec 2026, 04:35 AM IST",
+ "updatedAt": "2026-12-26T03:11:48+00:00",
+ "updatedIST": "26 Dec 2026, 08:41 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -106,15 +106,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Supreet Chemicals",
+   "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Supreet Chemicals IPO, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rZ21NUFpKM3ZieU1pMk5QZ1JTRzJTNkxUczVaM2IxVFFpVy1mak8yMlZsR3JVa0Q2Q0pyaExLd1ljdlRxbDNNR3VtdUNkeEc1MUZoQV9wbXNFNjhYNzVad29HRmZ1UQ?oc=5",
-     "when": "22 Dec"
+     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
+     "when": "23 Dec"
     }
    ],
    "score": 50,
@@ -125,15 +125,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Anjali Labtech",
+   "name": "Supreet Chemicals",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xdG9ocHFmajhiekpMWUthT1IzRUZIZWJMekdNWS1wWk8yZ1RDTTBtMWg4WXFHREVQTW9tUDNpUUg0YnpqMUpoVGJSNk1vTGc0ZjlmQWxIUnlzWGc?oc=5",
-     "when": "23 Dec"
+     "title": "Supreet Chemicals IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rZ21NUFpKM3ZieU1pMk5QZ1JTRzJTNkxUczVaM2IxVFFpVy1mak8yMlZsR3JVa0Q2Q0pyaExLd1ljdlRxbDNNR3VtdUNkeEc1MUZoQV9wbXNFNjhYNzVad29HRmZ1UQ?oc=5",
+     "when": "22 Dec"
     }
    ],
    "score": 50,
@@ -201,6 +201,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "G R Infraprojects",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "G R Infraprojects IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RTDlfZmZZR3RKU3ExUlYzZTFkZFhwM2E3OUxOdGd1Smdvd05TT0U4UzJvbWRoVVhKdWJaalBzWHpnNF8xOHdTanNvVm81LWdLOFh6MTRfaE1YNWtHcmFn?oc=5",
+     "when": "23 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Apar Advertisers",
    "status": "upcoming",
    "sme": false,
@@ -229,25 +248,6 @@
      "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
      "when": "22 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sillverton Industries",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sillverton Industries IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMGRfTWhhdF82VzlqNWhtekF6LTc3d1dWMktJU25XazY0VlNOWWZUbUZEXzdONjFLYTVTa19ZR2lGTXhINDk5ZnJRa0ZUOUVxdFV3T0NsNENiVTJQZTNxbE1IcVY?oc=5",
-     "when": "23 Dec"
     }
    ],
    "score": 50,
