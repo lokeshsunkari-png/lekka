@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T10:24:45+00:00",
- "updatedIST": "26 Dec 2026, 03:54 PM IST",
+ "updatedAt": "2026-12-26T16:55:00+00:00",
+ "updatedIST": "26 Dec 2026, 10:25 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -14,14 +14,14 @@
      "when": "24 Dec"
     },
     {
-     "title": "Carlsberg India IPO Day 3 Subscription 21 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkhNQ3oxOUdJcnBwbWZYVFlRRFhKVTdScnFVTTFxOUFQZTlobnl6X0N5YzM2eXRlUE9mNU80Q0ZNSjBON05udG5aVEh5eWZTdGJIQ0tlT3N6dDlaeEtld0hKWXZ4cUZRWDZ4Tk1KbVJyR1J3aW43RlFoMl8tYnVKV1FYMmVKdE45WHlyWHZ2bGUxcDF2Q0hna3dmcGdHa2F2MkE?oc=5",
-     "when": "21 Dec"
-    },
-    {
      "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
-     "when": "21 Dec"
+     "when": "24 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO Analysis: Apply or Avoid? - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
+     "when": "24 Dec"
     }
    ],
    "subscription": 64.75,
@@ -38,6 +38,11 @@
    "sme": false,
    "source": "news",
    "headlines": [
+    {
+     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
+     "when": "22 Dec"
+    },
     {
      "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
@@ -134,30 +139,6 @@
      "title": "Supreet Chemicals IPO, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rZ21NUFpKM3ZieU1pMk5QZ1JTRzJTNkxUczVaM2IxVFFpVy1mak8yMlZsR3JVa0Q2Q0pyaExLd1ljdlRxbDNNR3VtdUNkeEc1MUZoQV9wbXNFNjhYNzVad29HRmZ1UQ?oc=5",
      "when": "22 Dec"
-    },
-    {
-     "title": "Supreet Chemicals IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvYzBTdFVCSVdiOVpNaFp2YVd1Y0ItNWJ4WExkdHFkSHNpUEZkQk1QS29vcjZPN2g4ZTBlWU9ZODl2UXJSWm42VGlWTjVBWTdRVmNoUFhMTnZwTlhhUl9j?oc=5",
-     "when": "24 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Shriram Food Industry",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Shriram Food Industry IPO: ₹150.43 Crore Issue Opens on December 28, 2026 - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGhEVXFZWURmekZ4M3NlRU1iZ2dEdFM2SUxWTGpkUE5jM2xzLVVIY09jTnYzaDVYWVpOT29qQ1ZHT2o3ek55akNWc01sanNwQ04xYUVaLVRpNDVkMnd4Y2JnNWFGeGlCV3pNaUxRTHRrdlcyN0NweVFXTW5uNm9TM0VB?oc=5",
-     "when": "22 Dec"
     }
    ],
    "score": 50,
@@ -195,7 +176,26 @@
     {
      "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5",
-     "when": "21 Dec"
+     "when": "26 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "G R Infraprojects",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "G R Infraprojects IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RTDlfZmZZR3RKU3ExUlYzZTFkZFhwM2E3OUxOdGd1Smdvd05TT0U4UzJvbWRoVVhKdWJaalBzWHpnNF8xOHdTanNvVm81LWdLOFh6MTRfaE1YNWtHcmFn?oc=5",
+     "when": "23 Dec"
     }
    ],
    "score": 50,
@@ -214,7 +214,7 @@
     {
      "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
-     "when": "22 Dec"
+     "when": "24 Dec"
     }
    ],
    "score": 50,
