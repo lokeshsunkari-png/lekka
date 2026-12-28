@@ -1,36 +1,61 @@
 {
- "updatedAt": "2026-12-28T10:30:00+00:00",
- "updatedIST": "28 Dec 2026, 04:00 PM IST",
+ "updatedAt": "2026-12-28T20:56:44+00:00",
+ "updatedIST": "29 Dec 2026, 02:26 AM IST",
  "ipos": [
   {
-   "name": "Sagar Defence Engineering",
+   "name": "Carlsberg India",
    "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
-     "when": "22 Dec"
+     "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
+     "when": "24 Dec"
     },
     {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
-     "when": "22 Dec"
+     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
+     "when": "24 Dec"
     },
     {
-     "title": "Sagar Defence Engineering IPO Subscription Status: Subscribed 1.74x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iZXZ0cWEwX1Z5V1c1TklLUUxCaE5KM0dqNnZXY3Z4bG01SWZ3U2VwYWpGcFBOeEh4RFRYSWR3ZVphemhOZ1p1clNyaWJGblZNdFYySWNNd2JMR2E5T2FxRjdqNHk0U19XMEdvQzBPTldxeU5JNnhUMDhR?oc=5",
-     "when": "22 Dec"
+     "title": "Carlsberg India IPO Analysis: Apply or Avoid? - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
+     "when": "24 Dec"
     }
    ],
-   "subscription": 1.74,
-   "score": 35,
-   "verdict": "SKIP",
+   "subscription": 64.75,
+   "score": 75,
+   "verdict": "CONSIDER (5% bucket only)",
    "reasons": [
-    "subscribed 1.7× so far"
+    "subscribed 64.8× so far"
    ],
-   "guess": "−15% to +5% (guess)"
+   "guess": "+15% to +40% (guess)"
+  },
+  {
+   "name": "Anjali Labtech",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali Labtech IPO Subscription Status: Subscribed 103.27x - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUG9RaFA0QU95Tm5jMjNuMTd5dlprNFN2d3o1WDNEWkZ6eUd0clR4UVJpZmJBYU9kZVdRLTJyeWY2eUM1RDdGVUdBZEVlLWJIaHh0RTg5b2xVOEJoWFplMnFaS3cxZm80aURMV3cxbW0?oc=5",
+     "when": "28 Dec"
+    },
+    {
+     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NE0xNS05RnA1ekdCamRWSWM2dllLeXNKdHUtdV9wOWNRRVloMG1PQ04wNll6Q2VFRy1NZzRGNzhUXzQ5UnhkNmxQa0tSQ2lTMjNmZTQ0VXpqM2VWalRLeXFQelNsbERpM0lR?oc=5",
+     "when": "28 Dec"
+    }
+   ],
+   "subscription": 103.27,
+   "score": 75,
+   "verdict": "CONSIDER (5% bucket only)",
+   "reasons": [
+    "subscribed 103.3× so far"
+   ],
+   "guess": "+15% to +40% (guess)"
   },
   {
    "name": "Transline Technologies",
@@ -42,11 +67,6 @@
      "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive - Livemint",
      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN1ZHUXlZZUNLV29Nd093NlNJRjgzZWF5N19fWWFvTElyZ1A2cTdxbUpjTFJjdkNkNEN3LXpuRVpYVWV2c2NPTUNFVGtPV01WelRaQ2EzdVFJdXVVVnRDYUljVHlnZjNjbHZEZWJ2d2E2SmNxTjFwWkp2cTFNMTRDbjN5RnFNV3N5QU5lNjM1RmVTY3NXdDZPdlA4b0pfTi1PRDdOTk5tQzlXVUdSUDNKS0NzOGFfVU0yUmtodk54WnNUaTd5REFuY3BnSVBlMlpGQTJ2eURzcnRHbUZfRW1WS3VoNU9pWU5PWVhmRXprRHE1b0pVX2Nfd0c3V0YwRjdJ0gGGAkFVX3lxTFA2WFhXTzNIeEJsUi0tSDIzdzJoWUY3dGp6bVFOanhLMnpCc2h2LWl5aE9CRzJrOVZjeHFUaE8tNGlIOGNQZmQ5dVZXTW9LeVZHZ2xjc2FOQmc5Yi1DVWFDS3Jmc09fQWgwVEN0SHY4YUlSOHBJRHFzU3I2TjdRWTZMX0hNYzg2MXJpMkM5cTQwUGRadm54c2NIRl82ZVd0QUsybmItM0J2ak5YOURXTE5JZHh1Z2NnRUQydGV2MGdYREZSY3dwazlIZ3hFMXRhbVQyUnVoME1MOXk2Q204VHJ2M0Fxc1ZUeTBpOTdwWHlvR1d2Wm1wV0hFaFAxdkRKT2pURWROcWc?oc=5",
      "when": "26 Dec"
-    },
-    {
-     "title": "Transline Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdjNTYktBV090ckZiOGpNMi10dlU4TGZ0MUxSakUyZ25yMnhqMHZVM0gyX2FFUWRPRG1CQnpmS1doakRFcVM1TlcxMFdqZDh4Q0hvWlJXal9xZmNWYzB2RFJqeTRCZw?oc=5",
-     "when": "28 Dec"
     }
    ],
    "score": 50,
@@ -68,14 +88,14 @@
      "when": "22 Dec"
     },
     {
+     "title": "India IPO Daily Market & IPO Updates | 28th December 2026 - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWlNmTHBxazFnWUxCc19TZzZGUzZDcWFQbU51YlJCb043MTVzdnoyQmhrT0RZaWVnOEE3X0xrR1g4RU0zRWxUdVFsSGJsbV9GVC1hTTNSMUZoUmlMV1RJTUFWYUQ5dWxyWUVSZ3hyOEJvalpNbmpsdFQyVmY0WGpZR3hTbnh3UktpUHVrRVNrZ2hsSDZ3Wm1F?oc=5",
+     "when": "28 Dec"
+    },
+    {
      "title": "India IPO Daily Market & IPO Updates | 22th December 2026 - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZGdVZ2FhWC1RU25YeXlXZGttWW5pdk9tQlJNVTFYbjZzMVJGdk1Yai1OclY1WW9aRmVYUktiY2g0dS00SUhVTVdDRW5nTXRFazdwNzh0Q0JuUGJ6SjhaR09OWmxQYmRUQ3BWcmtaWTFucG03eEJmbmp4aFRzNkFUbm5vNXNRZDQ5SXl1MXJxOFVuUEczYU1v?oc=5",
      "when": "22 Dec"
-    },
-    {
-     "title": "India IPO Daily Market & IPO Updates | 24th December 2026 - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQThjcDlsTnFvcVhiVWwxQUZuck14RFFiYWlDd29NbkxXSm5BY2VIMWw3Zy1HckloRmJCUGp6a0ppX1BueUpNSnZfaExJVkRGaE5xY2lnTDZLRWNXU0RfeGNMbjdQTHR2QVczYXRHeUFCaHozSzVSa3NKVmhRQXJqeHFNQlBCTEdWeFVBUXpGT0V4ZGVSejR3?oc=5",
-     "when": "24 Dec"
     }
    ],
    "score": 50,
@@ -86,20 +106,20 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Carlsberg India",
+   "name": "Sagar Defence Engineering",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "24 Dec"
+     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
+     "when": "22 Dec"
     },
     {
-     "title": "Carlsberg India IPO Analysis: Apply or Avoid? - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
-     "when": "24 Dec"
+     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
+     "when": "22 Dec"
     }
    ],
    "score": 50,
@@ -157,30 +177,6 @@
      "title": "Sillverton Industries IPO, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTEtWQ3c5V0dhVERibDRHYkVYSThfcTZ5LVJUM0REbHZMYzNkMkc3Y1p6LUJwUXA4dTEyQXpjN2F2WE9aR1p1QjBJejZCWlFxUUx2V2xiWFRqajR3Y293RzBCQ01DN081NG5N?oc=5",
      "when": "23 Dec"
-    },
-    {
-     "title": "Sillverton Industries IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMGRfTWhhdF82VzlqNWhtekF6LTc3d1dWMktJU25XazY0VlNOWWZUbUZEXzdONjFLYTVTa19ZR2lGTXhINDk5ZnJRa0ZUOUVxdFV3T0NsNENiVTJQZTNxbE1IcVY?oc=5",
-     "when": "23 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Anjali Labtech",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NE0xNS05RnA1ekdCamRWSWM2dllLeXNKdHUtdV9wOWNRRVloMG1PQ04wNll6Q2VFRy1NZzRGNzhUXzQ5UnhkNmxQa0tSQ2lTMjNmZTQ0VXpqM2VWalRLeXFQelNsbERpM0lR?oc=5",
-     "when": "28 Dec"
     }
    ],
    "score": 50,
@@ -210,33 +206,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Zomato",
+   "name": "Aragen Life Sciences",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Zomato IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VR0ZMNDFJeVBUbzdmYVcwYmk4aWZ4dGVhdDBzREFHbVRDQ0dJZUpwTnN5ejl2YnBZSnRpZ29KWUE4NDJvaGNnUUMwTW52c2xt?oc=5",
-     "when": "23 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Conceptia Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5",
+     "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5",
      "when": "28 Dec"
     }
    ],
@@ -257,6 +234,25 @@
      "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
      "when": "24 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Oswal Cables",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Oswal Cables IPO opens on December 28: Should you subscribe? Check 5 key details - ET Now",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUxiVDhvOTV6N0F5aTVLcElSZ2pPWGotOVVSSHcwZGhxbWN2dVZoZlVxQWgzY096bno3TENFQlZaN0xPdFUzNUp4Q2luOHdicWs2NUdkemI3NUh2SmRzNEdjZUthNVpxVnFqNjNIbFkxMHdDUXBnVW53RFl1NTlKM2dpR1RWLVNueXBHNDN0dm5oV1EwbVJ1OVR6ckswZ05mT3FYUnpJRjlqd3RmcXM3NF9Rdkhqc3ZzZnVyUDZXeEttZnRHSXRkdHdaZk9oc0HSAdQBQVVfeXFMUG5VVml3VzEySk50NUI3NTJjTENHZkNqMUZET2szNGNRbWk4WGxtLTBVSkpCdDdnYzlsbEctbE1aM0dPUnd4Uk5XRTBVb2xnTWlKcmJHUlFKUjRCTnV5Z2o5ZlZ1LW5zcFhjdGJGZ2xQUTRqSjh6NWViRU1PaC04bm0wZHJXeUJNMWNLM3hNQ1dBYWhwSTMwbGdjYVlqU1FvMXM0eGxHbHhXTVA4c0J3WG9QS1BtYkE0T2JGTWFTcm9oQXhnSnhNaU9WWGMwZE91ZXdyQlk?oc=5",
+     "when": "25 Dec"
     }
    ],
    "score": 50,
