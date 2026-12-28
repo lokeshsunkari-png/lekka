@@ -1,36 +1,7 @@
 {
- "updatedAt": "2026-12-28T01:25:27+00:00",
- "updatedIST": "28 Dec 2026, 06:55 AM IST",
+ "updatedAt": "2026-12-28T10:00:44+00:00",
+ "updatedIST": "28 Dec 2026, 03:30 PM IST",
  "ipos": [
-  {
-   "name": "Carlsberg India",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Carlsberg India IPO Day 3 Subscription 21 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkhNQ3oxOUdJcnBwbWZYVFlRRFhKVTdScnFVTTFxOUFQZTlobnl6X0N5YzM2eXRlUE9mNU80Q0ZNSjBON05udG5aVEh5eWZTdGJIQ0tlT3N6dDlaeEtld0hKWXZ4cUZRWDZ4Tk1KbVJyR1J3aW43RlFoMl8tYnVKV1FYMmVKdE45WHlyWHZ2bGUxcDF2Q0hna3dmcGdHa2F2MkE?oc=5",
-     "when": "21 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "24 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Analysis: Apply or Avoid? - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
-     "when": "24 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
   {
    "name": "Sagar Defence Engineering",
    "status": "open",
@@ -102,9 +73,9 @@
      "when": "22 Dec"
     },
     {
-     "title": "India IPO Daily Market & IPO Updates | 21th December 2026 - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFhyY3Z4RHQtSnNwV2M5dFFGUzBBWjEyNFgwZHh0ZlFQMDZqcjVuWlJ2Vml4T2ZJLTBKdHFoVlNFb05ydm5fRFVPb2RBdmhqdVFYTGxLQU5TU0pQdnptWHJLajBMZHpVTklvSGpwS2lLeTZsVTEyQm1UQUdoQjdUVnRLdG9nWWlNZldkLWQ2eHRPVHJKdXI4?oc=5",
-     "when": "21 Dec"
+     "title": "India IPO Daily Market & IPO Updates | 24th December 2026 - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQThjcDlsTnFvcVhiVWwxQUZuck14RFFiYWlDd29NbkxXSm5BY2VIMWw3Zy1HckloRmJCUGp6a0ppX1BueUpNSnZfaExJVkRGaE5xY2lnTDZLRWNXU0RfeGNMbjdQTHR2QVczYXRHeUFCaHozSzVSa3NKVmhRQXJqeHFNQlBCTEdWeFVBUXpGT0V4ZGVSejR3?oc=5",
+     "when": "24 Dec"
     }
    ],
    "score": 50,
@@ -115,15 +86,39 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Absolut Vodka-maker Pernod Ricard India confidentially files",
+   "name": "Carlsberg India",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWVMNi1sbkZsR3RNc3Z1a3d3Zi1IUXRwU1dxamNxanRBUkg3UnZZUENlYlRDc3VVY0hCbExNaklqZEVXVzJjMWYzYUR2VjdsUE1fMm8tNFgtbC12cnJNU0VncWRidkxIVVZ5UDBsQjBRYVJfYkI1OTA4Q0pqQVJXWmNGMzJwRmJLRXhJcGFuRHRqZlBRYWNuQkY0YUFUY2RiNThibGFKc3VZakpCSTg3dkxxVU5PMU5WeWNoa0U4OWhJNk40SFhOOThzYms3OHdlMDRiT3VHZlBUSENSTkdPS0VkamNTLTF20gHuAUFVX3lxTE0yZGNMX2owU2F3ZmhoaWNNVl9MdG5sb2NfSDFveml2UllQaWlZY3ozSndjVnNSNGFadmFldk9HR25YeHpQdDJWZDJIeTF5WFh6dWNWSTBPMlFZOFg5a3Z5UmFUZ0JrcWhtRF9uMXo3LXVjMnk3T0xEMFo2U29DVjlFdS1INHNCNklXY2tEYlc0d3RlcnpjOGtST2FEOFc1TFpKeWd0QXcxWVVzbGxqQmhzVGs2RlAtZGtQcF9NR3pFWUZwVUVMcVVhakNPS2dBcE1SSUw5WEdlRmRxR1dQbXptSUVsbzdTcDU5cy1HbHc?oc=5",
-     "when": "21 Dec"
+     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
+     "when": "24 Dec"
+    },
+    {
+     "title": "Carlsberg India IPO Analysis: Apply or Avoid? - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
+     "when": "24 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Shriram Food Industry",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Shriram Food Industry IPO: ₹150.43 Crore Issue Opens on December 28, 2026 - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGhEVXFZWURmekZ4M3NlRU1iZ2dEdFM2SUxWTGpkUE5jM2xzLVVIY09jTnYzaDVYWVpOT29qQ1ZHT2o3ek55akNWc01sanNwQ04xYUVaLVRpNDVkMnd4Y2JnNWFGeGlCV3pNaUxRTHRrdlcyN0NweVFXTW5uNm9TM0VB?oc=5",
+     "when": "22 Dec"
     }
    ],
    "score": 50,
@@ -177,15 +172,53 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Ecofuel Systems",
+   "name": "Anjali Labtech",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Ecofuel Systems IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YTmNPZy1kVkYwSTBWX1AyYUZsYUtVbDBxa0RNT2x2YWRlOGZTQVJIZ2tKczV3Z2FCemQ3d0VxMzZyNEF6RENaajVwRmVPVGNELW9xdGlqNTk5TWRM?oc=5",
-     "when": "21 Dec"
+     "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NE0xNS05RnA1ekdCamRWSWM2dllLeXNKdHUtdV9wOWNRRVloMG1PQ04wNll6Q2VFRy1NZzRGNzhUXzQ5UnhkNmxQa0tSQ2lTMjNmZTQ0VXpqM2VWalRLeXFQelNsbERpM0lR?oc=5",
+     "when": "28 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Apar Advertisers",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wSFZheC1ZajRfbjVERnAwanlaNl9UVlpmSlZNUFFzQUV5TEtjVTMxbFlBWFNkTEQ5QkpBYXVsRTN5ZGpRaFptUFJrOEZUVmJYSEZDU3FLNEtxbGk5M0NfZk9mb2pHLXlNQlEyR0J3?oc=5",
+     "when": "28 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Zomato",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Zomato IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VR0ZMNDFJeVBUbzdmYVcwYmk4aWZ4dGVhdDBzREFHbVRDQ0dJZUpwTnN5ejl2YnBZSnRpZ29KWUE4NDJvaGNnUUMwTW52c2xt?oc=5",
+     "when": "23 Dec"
     }
    ],
    "score": 50,
@@ -224,25 +257,6 @@
      "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
      "when": "24 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Oswal Cables",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Oswal Cables IPO opens on December 28: Should you subscribe? Check 5 key details - ET Now",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUxiVDhvOTV6N0F5aTVLcElSZ2pPWGotOVVSSHcwZGhxbWN2dVZoZlVxQWgzY096bno3TENFQlZaN0xPdFUzNUp4Q2luOHdicWs2NUdkemI3NUh2SmRzNEdjZUthNVpxVnFqNjNIbFkxMHdDUXBnVW53RFl1NTlKM2dpR1RWLVNueXBHNDN0dm5oV1EwbVJ1OVR6ckswZ05mT3FYUnpJRjlqd3RmcXM3NF9Rdkhqc3ZzZnVyUDZXeEttZnRHSXRkdHdaZk9oc0HSAdQBQVVfeXFMUG5VVml3VzEySk50NUI3NTJjTENHZkNqMUZET2szNGNRbWk4WGxtLTBVSkpCdDdnYzlsbEctbE1aM0dPUnd4Uk5XRTBVb2xnTWlKcmJHUlFKUjRCTnV5Z2o5ZlZ1LW5zcFhjdGJGZ2xQUTRqSjh6NWViRU1PaC04bm0wZHJXeUJNMWNLM3hNQ1dBYWhwSTMwbGdjYVlqU1FvMXM0eGxHbHhXTVA4c0J3WG9QS1BtYkE0T2JGTWFTcm9oQXhnSnhNaU9WWGMwZE91ZXdyQlk?oc=5",
-     "when": "25 Dec"
     }
    ],
    "score": 50,
