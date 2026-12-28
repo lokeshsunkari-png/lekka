@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T20:56:43+00:00",
- "updatedIST": "29 Dec 2026, 02:26 AM IST",
+ "updatedAt": "2026-12-28T20:59:31+00:00",
+ "updatedIST": "29 Dec 2026, 02:29 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -31,13 +31,13 @@
    "chg30Pct": -26.74
   },
   "brent": {
-   "last": 88.17,
+   "last": 88.16,
    "prev": 90.8,
-   "chgPct": -2.9,
+   "chgPct": -2.91,
    "high52": 118.35,
    "low52": 59.96,
-   "offHighPct": -25.5,
-   "chg30Pct": -6.81
+   "offHighPct": -25.51,
+   "chg30Pct": -6.82
   },
   "usdinr": {
    "last": 93.48,
@@ -49,14 +49,14 @@
    "chg30Pct": 1.35
   },
   "gold": {
-   "last": 118120.57,
+   "last": 118123.84,
    "prev": 119463.7,
    "chgPct": -1.12,
    "high52": 174227.59,
    "low52": 115162.39,
    "offHighPct": -32.2,
    "chg30Pct": 1.98,
-   "usdOz": 3605.7
+   "usdOz": 3605.8
   },
   "silver": {
    "last": 137622.24,
