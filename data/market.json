@@ -1,34 +1,34 @@
 {
- "updatedAt": "2026-12-29T03:48:40+00:00",
- "updatedIST": "29 Dec 2026, 09:18 AM IST",
+ "updatedAt": "2026-12-29T10:09:12+00:00",
+ "updatedIST": "29 Dec 2026, 03:39 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
-   "last": 25348.2,
+   "last": 25274.85,
    "prev": 25390.65,
-   "chgPct": -0.17,
+   "chgPct": -0.46,
    "high52": 26328.55,
    "low52": 22231.8,
-   "offHighPct": -3.72,
-   "chg30Pct": -1.01
+   "offHighPct": -4.0,
+   "chg30Pct": -1.3
   },
   "sensex": {
    "last": 82519.08,
-   "prev": 82179.2,
-   "chgPct": 0.41,
+   "prev": 82519.08,
+   "chgPct": 0.0,
    "high52": 85762.01,
    "low52": 71593.24,
    "offHighPct": -3.78,
-   "chg30Pct": -2.15
+   "chg30Pct": -0.98
   },
   "vix": {
-   "last": 12.93,
+   "last": 13.01,
    "prev": 12.95,
-   "chgPct": -0.15,
+   "chgPct": 0.42,
    "high52": 27.89,
    "low52": 9.45,
-   "offHighPct": -53.64,
-   "chg30Pct": -21.87
+   "offHighPct": -53.37,
+   "chg30Pct": -21.42
   },
   "brent": {
    "last": 88.9,
@@ -40,42 +40,35 @@
    "chg30Pct": -6.85
   },
   "usdinr": {
-   "last": 93.67,
+   "last": 93.57,
    "prev": 92.84,
-   "chgPct": 0.89,
+   "chgPct": 0.79,
    "high52": 96.88,
    "low52": 89.77,
-   "offHighPct": -3.31,
-   "chg30Pct": 1.32
+   "offHighPct": -3.41,
+   "chg30Pct": 1.21
   },
   "gold": {
-   "last": 118692.19,
-   "prev": 118275.31,
-   "chgPct": 0.35,
-   "high52": 174581.71,
-   "low52": 115396.46,
-   "offHighPct": -32.01,
-   "chg30Pct": -0.65,
-   "usdOz": 3615.8
+   "last": 118821.15,
+   "prev": 118152.2,
+   "chgPct": 0.57,
+   "high52": 174399.99,
+   "low52": 115276.35,
+   "offHighPct": -31.87,
+   "chg30Pct": -0.44,
+   "usdOz": 3623.5
   },
   "silver": {
-   "last": 139247.83,
-   "prev": 136401.82,
-   "chgPct": 2.09,
-   "high52": 377761.43,
-   "low52": 131474.63,
-   "offHighPct": -63.14,
-   "chg30Pct": -1.73,
-   "usdOz": 42.42
+   "last": 140611.31,
+   "prev": 136259.84,
+   "chgPct": 3.19,
+   "high52": 377368.22,
+   "low52": 131337.78,
+   "offHighPct": -62.74,
+   "chg30Pct": -0.66,
+   "usdOz": 42.88
   }
  },
- "alerts": [
-  {
-   "id": "inr-move-20261229",
-   "level": "warn",
-   "title": "Rupee moved +0.9% vs USD (₹93.67)",
-   "body": "Imported items (phones, electronics) price changes follow. Your gold/silver SIP is the rupee hedge."
-  }
- ],
+ "alerts": [],
  "note": "Gold/silver = international price × USD/INR × India duty+GST factor (estimate). Jeweller rates differ by city and making charges."
 }
