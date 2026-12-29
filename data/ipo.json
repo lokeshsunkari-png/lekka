@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T17:54:58+00:00",
- "updatedIST": "29 Dec 2026, 11:24 PM IST",
+ "updatedAt": "2026-12-29T20:53:19+00:00",
+ "updatedIST": "30 Dec 2026, 02:23 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -113,6 +113,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
+     "when": "30 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "India",
    "status": "upcoming",
    "sme": false,
@@ -142,15 +161,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Appl Containers Ltd",
+   "name": "Svatantra Microfin",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Appl Containers Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWc0xXTFJrd29yeGdzcWg5bG1hZEM3d0dqdE1PdThfX1RUdTB5ejVyQjljS3ZkQlh1S08xTmJZY1pldTZrNUdkNFdwWi1FcGVNbjl3c2M1NmY0emhodVR1Yw?oc=5",
-     "when": "24 Dec"
+     "title": "Svatantra Microfin IPO: Dates, Price Band, Details & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BdHVUbE1BcnpmNzdTVUpway1aUHNMeGlDSkRkSHlId1FmTWQ0WTg5TElSZENMMWlmT25KRVFCS010VGw1WWpkQU1BaHBsakxGNXgzU204RjM1SGNyRWV2ZENRZ2xNRHM?oc=5",
+     "when": "23 Dec"
     }
    ],
    "score": 50,
