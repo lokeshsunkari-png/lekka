@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T20:59:32+00:00",
- "updatedIST": "29 Dec 2026, 02:29 AM IST",
+ "updatedAt": "2026-12-29T03:48:41+00:00",
+ "updatedIST": "29 Dec 2026, 09:18 AM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -58,17 +58,24 @@
    "guess": "+15% to +40% (guess)"
   },
   {
-   "name": "Transline Technologies",
-   "status": "upcoming",
+   "name": "Oswal Cables",
+   "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive - Livemint",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN1ZHUXlZZUNLV29Nd093NlNJRjgzZWF5N19fWWFvTElyZ1A2cTdxbUpjTFJjdkNkNEN3LXpuRVpYVWV2c2NPTUNFVGtPV01WelRaQ2EzdVFJdXVVVnRDYUljVHlnZjNjbHZEZWJ2d2E2SmNxTjFwWkp2cTFNMTRDbjN5RnFNV3N5QU5lNjM1RmVTY3NXdDZPdlA4b0pfTi1PRDdOTk5tQzlXVUdSUDNKS0NzOGFfVU0yUmtodk54WnNUaTd5REFuY3BnSVBlMlpGQTJ2eURzcnRHbUZfRW1WS3VoNU9pWU5PWVhmRXprRHE1b0pVX2Nfd0c3V0YwRjdJ0gGGAkFVX3lxTFA2WFhXTzNIeEJsUi0tSDIzdzJoWUY3dGp6bVFOanhLMnpCc2h2LWl5aE9CRzJrOVZjeHFUaE8tNGlIOGNQZmQ5dVZXTW9LeVZHZ2xjc2FOQmc5Yi1DVWFDS3Jmc09fQWgwVEN0SHY4YUlSOHBJRHFzU3I2TjdRWTZMX0hNYzg2MXJpMkM5cTQwUGRadm54c2NIRl82ZVd0QUsybmItM0J2ak5YOURXTE5JZHh1Z2NnRUQydGV2MGdYREZSY3dwazlIZ3hFMXRhbVQyUnVoME1MOXk2Q204VHJ2M0Fxc1ZUeTBpOTdwWHlvR1d2Wm1wV0hFaFAxdkRKT2pURWROcWc?oc=5",
-     "when": "26 Dec"
+     "title": "Oswal Cables IPO opens on December 28: Should you subscribe? Check 5 key details - ET Now",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUxiVDhvOTV6N0F5aTVLcElSZ2pPWGotOVVSSHcwZGhxbWN2dVZoZlVxQWgzY096bno3TENFQlZaN0xPdFUzNUp4Q2luOHdicWs2NUdkemI3NUh2SmRzNEdjZUthNVpxVnFqNjNIbFkxMHdDUXBnVW53RFl1NTlKM2dpR1RWLVNueXBHNDN0dm5oV1EwbVJ1OVR6ckswZ05mT3FYUnpJRjlqd3RmcXM3NF9Rdkhqc3ZzZnVyUDZXeEttZnRHSXRkdHdaZk9oc0HSAdQBQVVfeXFMUG5VVml3VzEySk50NUI3NTJjTENHZkNqMUZET2szNGNRbWk4WGxtLTBVSkpCdDdnYzlsbEctbE1aM0dPUnd4Uk5XRTBVb2xnTWlKcmJHUlFKUjRCTnV5Z2o5ZlZ1LW5zcFhjdGJGZ2xQUTRqSjh6NWViRU1PaC04bm0wZHJXeUJNMWNLM3hNQ1dBYWhwSTMwbGdjYVlqU1FvMXM0eGxHbHhXTVA4c0J3WG9QS1BtYkE0T2JGTWFTcm9oQXhnSnhNaU9WWGMwZE91ZXdyQlk?oc=5",
+     "when": "25 Dec"
+    },
+    {
+     "title": "Oswal Cables IPO opens today: price band ₹100 to ₹106, ₹435 crore issue, anchor investors put in ₹130.5 crore - Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcDJvdlVFRjFBalhIaXBwZ21SSmtxcDRVMmQ0UzIxWEtoa19ZT2xZUXZzdzZMZmJuRHZ5Qnh5YjZlZmE1Z1d0bW9hcG1jSkhXVkRzM0g5dFZUOElXZHVnTF9aaUV4VDFtYUY5YmlYUUxPRnVFSTNZck5zUElZc1J1MmFhZEczaWRQUjdwdnNGUDJ2akxnUVY0RjZDWGxCdGpGelNSOWhodF9ISndfVDMyblI4LWNiZkN1elM0LUdubFN1enF2RFJrVGhabFdpRXpJc3pra21oWUQxdnY2dGgxOElHVmc?oc=5",
+     "when": "28 Dec"
     }
    ],
+   "price_low": 100.0,
+   "price_high": 106.0,
    "score": 50,
    "verdict": "OPTIONAL",
    "reasons": [
@@ -106,20 +113,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sagar Defence Engineering",
+   "name": "Transline Technologies",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
-     "when": "22 Dec"
-    },
-    {
-     "title": "Sagar Defence Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYTcxY0FqZHY3dS1YWHRtMEtobXI1eUFlWlBZVU5MT0ZSbXgzMEZmSWhkaS1KTld3dEtnNGItZG80THB4U1UyLVYzS2FTdGVSRUJYVGtjLWMtZ3FTRE5oaTI0elpzd1hzM3c?oc=5",
-     "when": "22 Dec"
+     "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN1ZHUXlZZUNLV29Nd093NlNJRjgzZWF5N19fWWFvTElyZ1A2cTdxbUpjTFJjdkNkNEN3LXpuRVpYVWV2c2NPTUNFVGtPV01WelRaQ2EzdVFJdXVVVnRDYUljVHlnZjNjbHZEZWJ2d2E2SmNxTjFwWkp2cTFNMTRDbjN5RnFNV3N5QU5lNjM1RmVTY3NXdDZPdlA4b0pfTi1PRDdOTk5tQzlXVUdSUDNKS0NzOGFfVU0yUmtodk54WnNUaTd5REFuY3BnSVBlMlpGQTJ2eURzcnRHbUZfRW1WS3VoNU9pWU5PWVhmRXprRHE1b0pVX2Nfd0c3V0YwRjdJ0gGGAkFVX3lxTFA2WFhXTzNIeEJsUi0tSDIzdzJoWUY3dGp6bVFOanhLMnpCc2h2LWl5aE9CRzJrOVZjeHFUaE8tNGlIOGNQZmQ5dVZXTW9LeVZHZ2xjc2FOQmc5Yi1DVWFDS3Jmc09fQWgwVEN0SHY4YUlSOHBJRHFzU3I2TjdRWTZMX0hNYzg2MXJpMkM5cTQwUGRadm54c2NIRl82ZVd0QUsybmItM0J2ak5YOURXTE5JZHh1Z2NnRUQydGV2MGdYREZSY3dwazlIZ3hFMXRhbVQyUnVoME1MOXk2Q204VHJ2M0Fxc1ZUeTBpOTdwWHlvR1d2Wm1wV0hFaFAxdkRKT2pURWROcWc?oc=5",
+     "when": "26 Dec"
     }
    ],
    "score": 50,
@@ -130,14 +132,14 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Shriram Food Industry",
+   "name": "Sagar Defence Engineering",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Shriram Food Industry IPO: ₹150.43 Crore Issue Opens on December 28, 2026 - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGhEVXFZWURmekZ4M3NlRU1iZ2dEdFM2SUxWTGpkUE5jM2xzLVVIY09jTnYzaDVYWVpOT29qQ1ZHT2o3ek55akNWc01sanNwQ04xYUVaLVRpNDVkMnd4Y2JnNWFGeGlCV3pNaUxRTHRrdlcyN0NweVFXTW5uNm9TM0VB?oc=5",
+     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
      "when": "22 Dec"
     }
    ],
@@ -157,6 +159,44 @@
     {
      "title": "Supreet Chemicals IPO, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rZ21NUFpKM3ZieU1pMk5QZ1JTRzJTNkxUczVaM2IxVFFpVy1mak8yMlZsR3JVa0Q2Q0pyaExLd1ljdlRxbDNNR3VtdUNkeEc1MUZoQV9wbXNFNjhYNzVad29HRmZ1UQ?oc=5",
+     "when": "22 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Svatantra Microfin Limited",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Svatantra Microfin Limited IPO: ₹1 GMP before Dec 23 listing - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPek9BUDhXeGRhZHh2bFBtWHJBV1ItUEtQXzJxT2Fub1I5MWl5R3pqRkM2ZERyOVh2dXpidk9qeTBlZnV6TlhJbmlQMWVOaHB2LW9BR19iVm95djVUUnFkVDB1cnhRZ29hZ3YtbWlad3M5OUo0MGg3NHlnWHhqNktTMTBaTQ?oc=5",
+     "when": "22 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Shriram Food Industry",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Shriram Food Industry IPO: ₹150.43 Crore Issue Opens on December 28, 2026 - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGhEVXFZWURmekZ4M3NlRU1iZ2dEdFM2SUxWTGpkUE5jM2xzLVVIY09jTnYzaDVYWVpOT29qQ1ZHT2o3ek55akNWc01sanNwQ04xYUVaLVRpNDVkMnd4Y2JnNWFGeGlCV3pNaUxRTHRrdlcyN0NweVFXTW5uNm9TM0VB?oc=5",
      "when": "22 Dec"
     }
    ],
@@ -215,44 +255,6 @@
      "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5",
      "when": "28 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Appl Containers",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Appl Containers IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MX0lwNVFwSE5FQ0VzY2M5akZOLU1MdDB0WFBFaHU2X0s4Q3pITDVsN2p2LVNtLWdGMzdMNlpOUlE5Yi1Qb3VmQVM3b3UtS241NXJSMkxadTh0Z3g5?oc=5",
-     "when": "24 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Oswal Cables",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Oswal Cables IPO opens on December 28: Should you subscribe? Check 5 key details - ET Now",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUxiVDhvOTV6N0F5aTVLcElSZ2pPWGotOVVSSHcwZGhxbWN2dVZoZlVxQWgzY096bno3TENFQlZaN0xPdFUzNUp4Q2luOHdicWs2NUdkemI3NUh2SmRzNEdjZUthNVpxVnFqNjNIbFkxMHdDUXBnVW53RFl1NTlKM2dpR1RWLVNueXBHNDN0dm5oV1EwbVJ1OVR6ckswZ05mT3FYUnpJRjlqd3RmcXM3NF9Rdkhqc3ZzZnVyUDZXeEttZnRHSXRkdHdaZk9oc0HSAdQBQVVfeXFMUG5VVml3VzEySk50NUI3NTJjTENHZkNqMUZET2szNGNRbWk4WGxtLTBVSkpCdDdnYzlsbEctbE1aM0dPUnd4Uk5XRTBVb2xnTWlKcmJHUlFKUjRCTnV5Z2o5ZlZ1LW5zcFhjdGJGZ2xQUTRqSjh6NWViRU1PaC04bm0wZHJXeUJNMWNLM3hNQ1dBYWhwSTMwbGdjYVlqU1FvMXM0eGxHbHhXTVA4c0J3WG9QS1BtYkE0T2JGTWFTcm9oQXhnSnhNaU9WWGMwZE91ZXdyQlk?oc=5",
-     "when": "25 Dec"
     }
    ],
    "score": 50,
