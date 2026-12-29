@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T03:48:44+00:00",
- "updatedIST": "29 Dec 2026, 09:18 AM IST",
+ "updatedAt": "2026-12-29T17:55:01+00:00",
+ "updatedIST": "29 Dec 2026, 11:25 PM IST",
  "topics": [
   {
    "key": "rbi",
@@ -10,6 +10,20 @@
    "mood": "mixed",
    "items": [
     {
+     "title": "RBI set to announce repo rate decision amid geopolitical tensions",
+     "source": "DD News",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRHOVQyMkdXS1E4eG9mVEozXzZCdUZQWlJPSUpwMDJQT3RzbjdMVjJXUV9QZE9NMFRfdllGWlQ1NVZMZUlGTk9lX1dGeWtSYmd1NVFYUm5scjk4NFJRVGtxYlJZR3VPcXV3Y2xLODljeWdYajNJMko4SUh3dHRZOEs0NjFRcFo3RElBTDd5enBUZ21jblE?oc=5",
+     "time": "2026-12-29T11:03:38+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "RBI's rate reversal puts borrowers under pressure, offers better returns for depositors as 2027 approaches",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcW9nUW5CTTJrX2NodlNRMjdHQTF5bTRkWmU3NVVjWXFjbHhieUt5NEcyZ1AtTFVUdkQydzN4ZUE3bU1GQllrLWFxRDJ1SFFPT1BZbmY5aE96N2lpX3J3aDR6TDRTWkFnOTJXRXdZaE9Ba0Myd2oxRFd1UXFJRHRDVEttN01YNHVjTDJ0V1p6SF9fUFlIWXdGbW1SNXZqWml2SE9qandDVkQ5Vm91TnNER0pnZVhNWGJvNUNyX2VHRXFKQi03d0ZGcW9adDhmdDFxRXlMRzJFMzBrNGlzQTJBZ2RMZVVvd2xzVElTV0VHRGx5eVVIWlloddIB_gFBVV95cUxPOFZmLWp3VjdiWjVsWEU5ZkRQX1NfNEYxVUlmdGZ3WTBKNkxyYk1JTFF4Y0xlZmVhdnNMTlFST2EyemtCMnVtczgzUFdYcm5DU3gweldVTHJrbkxEYWpFTlRieUtFb1IxSmpoZGtsWGVvYUY0ZjFhTVZVOUZrQjBMR3RMcHA2YTdlSExFTzlKZzlYcExqcmlXSUZVWGR0Q3BGQUpCSnhRN1NCM2J6LUIwQjFWUnY1dWJIN2pBTXg3eTZJeTEwdzVvUlVaLTlSUkFHMGNudDRVTHFOTllXTk1GQzI0MXh1NWhkWUxJVG9RYllkQVBtYURIbDlBM3Nldw?oc=5",
+     "time": "2026-12-29T15:13:37+05:30",
+     "tone": "neutral"
+    },
+    {
      "title": "RBI raises repo rate by 50 basis points to 6% amid rising inflation",
      "source": "DD News",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzlaVVR4UTc1dE5qYmVVekZkZ1JPcGZDSkt1RzNKMzZzazMwOC1YQ0t0VU5MZ2Jvbl9BQ29YXzJ1b01fMEVPd3p5aHR4QU9ocHFzeWZaclZWN0FxSXdDVC1NcmQ0MkhVVkNfTzY4enVscFVEOTViMlBNUjI3U0IzNDVFcFFENFh0SXhhdWRGRXdmbGRmYV9r?oc=5",
@@ -17,31 +31,17 @@
      "tone": "neutral"
     },
     {
-     "title": "RBI set to announce repo rate decision amid geopolitical tensions",
-     "source": "DD News",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRHOVQyMkdXS1E4eG9mVEozXzZCdUZQWlJPSUpwMDJQT3RzbjdMVjJXUV9QZE9NMFRfdllGWlQ1NVZMZUlGTk9lX1dGeWtSYmd1NVFYUm5scjk4NFJRVGtxYlJZR3VPcXV3Y2xLODljeWdYajNJMko4SUh3dHRZOEs0NjFRcFo3RElBTDd5enBUZ21jblE?oc=5",
-     "time": "2026-12-28T19:18:53+05:30",
+     "title": "India inflation outlook: Food prices and West Asia risks to cloud 2027 trajectory",
+     "source": "Rediff.com",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVdldnYxRW10R3libGtEWnNZOW9ZZlVtMUUyUGIwQlNvaVE4R20tdm1KenowNWlySkthYmdna0ZYa2F4WjNsZTBxb21RWWVlRkp0MlZOZ2tERFVvcm00REtfZkRzZEtQV2I3Y05CZF9ST2UwMzAxRlpKZGRvenZQeUZ0VkNEWGlSV1loYldSZGNvLXRKRVVqWTFfQ0R5S0M0RzhScmN2YXlQdUE5c21hNDl0Zmw1VUJydGc3V2ctbVrSAcMBQVVfeXFMTUZPRDVadF9UVW9zWWtrNU9HWjVxckw5bEN3bXM5SmZCWFRUX2gzTURBeXRXazlPX0tCeXYzSWl5MDdEeVVPSVhIMGVKZ0hHZndWbng2c1pVeDI4OWR1WlVwVzZnaHhyOHJWVnNfUF8xVFBnOG5LdThFeUVhY1pYVkYxbV9TelVoUEZweEE3RFdwSE52YzV1T0lta1NaYTY4WHJYUXNnOHJLOFJURldjNnpLRlFlcUU5Rm9TNldwZVFOVFpF?oc=5",
+     "time": "2026-12-29T22:53:28+05:30",
      "tone": "neutral"
     },
     {
-     "title": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25% Amid Inflation",
-     "source": "Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZkVTeF9ZMWdBa29vejdUR2NkbG1DVnA4bVdtZWJqNmNVa1dNV1lySzZDd2lrWmtuLVdv?oc=5",
-     "time": "2026-12-28T16:23:00+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "US trade deal to cut effective tariff on Indian exports to 11.5%: RBI",
-     "source": "Fibre2Fashion",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEFnT3JtYl9YRFZ0bTVlVTBkTHpmN0JSRWtrZERYOGhDdHFoLVlpeEVLcF80RkFTNzNUUW9CR2tnNDBmd3JQR3hZaWU5WVZqcWthWXFDS3QwNVJtUzBzNzNOQVNLd0RBelZLalAzRHhudHB3cVJTY2xDeGxZR3cwQUJsN040MUhGaV9OWElYQjhYdWRvUGxzNVVFNDFlX0Flak5mUFVYNWhxQmM2cF9URFJnQlpwUTZyd3ZHc3RlQ2p3aWstaGZDSGltWS01RXhodlNzYw?oc=5",
-     "time": "2026-12-29T08:57:46+05:30",
-     "tone": "bad"
-    },
-    {
-     "title": "Bank's gross NPAs declines to multi-decadal low of 1.5 pc at end-Sep 2026: RBI",
-     "source": "bfsi.economictimes.indiatimes.com",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZlBzN2pLRHFUNW9iVk1SZ2JIUllscnZUTjRkU2c5QlFIb1VwWlJRaXVtUnNzVFdCSU5JcjY4Z1I5WVdlbkE5LTNQZmZOOHdFbWw2SC1BcUF0X0JRSzRmSFptVFpJVFJiMkh0eWs4LUp2SUhqZXM2OTAtNUJqZFJzU3VrQVVLTTR5S0ZzWmhpdUg4a3FtS19XQzQ3V0pwOThqT0tIMFZBUVVSZ0poNEJvb1BDZzJON1RVMXpPS1NsaGhreXRvWDVXcWp1VXdUeHdpSkcw0gHYAUFVX3lxTFBqaTdoNHFiWlhlQWUyZjMzWGpxQkozXzZfdEpubVZVdFhhQkpHQUV1U2JCeEExX3BRTHFWeGVwUHZfQ08zSEJQV2dJamxHbDlEOEFWSXRNX2JSM0w4aTRfblJibFZpRFg5bmFvcEpuNkdMeHNVMFpqblBLRlNnRElhakJfNE5SdE9qSEVoVGw0UHJuZDJVLWVQRXg4S1B2TGxvR0ZtUXp4NG1MUHREWUk1OEcxZmV5TFB5QzNkTWtyeV95RmoxeC1ldHpnZXlaV2o0QWFLTnAwbQ?oc=5",
-     "time": "2026-12-28T21:37:30+05:30",
+     "title": "RBI rate decision: Lenders flag weak consumption and gold loan stress",
+     "source": "Industry Odisha",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGRGczJmWUx0OXBCbTE0QjV3YUowRXI3aTBpa0FydXN5M1gzaGpOV2p0Q3FPUE1KSmNPZkFQVmZXN3UyLXcyLUJFY0oyTVRselRaRUxhdnFhc3lUQ3Ryb2JSVmlKSWxPNmQtblpLWjdjcDJoN2dIQ2NrOXZjTFVuRm5mM0Q4MVh4bXF5VEFtcWU1bGp6LTJWX1ZCZlJfSk54b2xaVXl3YkJpQTdi?oc=5",
+     "time": "2026-12-29T05:30:05+05:30",
      "tone": "neutral"
     }
    ]
@@ -54,38 +54,38 @@
    "mood": "bad",
    "items": [
     {
-     "title": "Oil Prices Today: Brent Holds Near $90 As Middle East Supply Risks Keep Traders On Edge",
-     "source": "NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbnpIWG1BTURieHhNQjI0NndwLTB4N1F5X25IYy10UEVIVHBPTHgybXVNVlZmaE1obEQ4YURsdjQ3eHlwdHRXaXlLeEFQRi1DSGd0YkczOF9oLVBpRnkzaEFZRkprcmRZcHJraXYySWR0RkhwY2g4dGRfMFZUOW1lRlNtX2ljQmc5TVZkM09FWllGQ0xlY280YlJGNDJ0dnlMYktsTEh0VEEzWEZUdlAwWDI2MThscGRrdnU2MnEybUpSOTd6Vm4wWmdZNVQ4dDVZejA2Ukh0bWFIUUMwWnZOSUVWcG1HNU5RRXdmZjM2UkVtbkZjenVKY3dHMW9PWUdfSWUwS3U1Z0VkQdIBkgJBVV95cUxNano2U2paOHE4T3VfZHhvZ0lSUnlKV1ZyTmRSQ01CNERDWGhFODFVNGVrVDB5ZzNqNGluVlR4S1lCcWRpQmoya0l3V0VBNFhTXzRjTk5LajNnenF3ZHl3QWVlMU9BOWZlYnM4UHA2dWp2SjVJQldjakg1Nk90TEVRdGdROHM1bkMxOXJTUWswM2RiUy14RHZCLU1UTEltSmZadnltaXBOZjhhZmxyUXRnNW5BNVhJdEZEb2hIMW9oTkhzOGJnNHJRbFo2bTM0RWxXTXhsa2ttTE9CQm0wT1prVnRHZ3Exa2lLRGRrNDNReWc5ZlByME1xT0tteWtXVS1vUl9sUnpJeWJXaWh2VHMyRkFB?oc=5",
-     "time": "2026-12-29T05:47:21+05:30",
+     "title": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video]",
+     "source": "FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3E1T3JuTEFfa2Q1ZUVMVXV1ajFGb0FZZEN6TG9YTjdPSThGZXlZcDNQOVpPOUNaX3d3TGFuM2EweHFvZG04V0IzSHdOVjRCbTJuVXEtOVN1MTJqMmhLYm1xX29xNG9UUDJvcHQ5dGZNVzJuaGlhR0wzelJwNEJhbkF0Z21YZ2g0elQxcEYzd2JRZXZWTjdEZkxkZVVGYUZWQ3NlZXdBQVVPN0pjOEZRTTlyVTRjMlMtUk9SQm5NVk5ZS1JlMWZHSURrWE9QWmcx?oc=5",
+     "time": "2026-12-29T15:32:46+05:30",
      "tone": "neutral"
     },
     {
-     "title": "Oil Price Today (December 29): Brent above $91 as attacks rise amid no breakthrough on talks. What are exp",
-     "source": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOS1Brdk4zcmFTSmhZanUzYjBaT25LQng1NjBRb05pemFFVkplSE1OR0V5aGtocDF0OEs3NmZpemNmNjcxOUdqTzk5YVdYSDZZS3hrZF9yR1lUQXJBejV1U1JoLURuSlo1WlB1WV9oc3hGZ2dmVUQ4bWh4SHAzRTZ4dy1ESkRKQ2VJWk5vRjFaZ3pYX1BoR2dMUURIUU9uLTNCNmxYOWNUdXp5YUNHWHEwRGkwNF9tc015X3QzR290emJldnBQdlEwMGhEdktDTkZRcDgxMllKcmdIWkQ3SG52TzlfRjZRQ0cxRUl4NkZhdVlzRk40elFxejU2dWI3Vm5YbU9pWFI3UXF4WmhFdDNmRHhBM2M1VnlyVlFj0gGgAkFVX3lxTE9yeHRDZzdrcnMyUnZUZUhQb2pHU2d2NDQwamY5eFlWeWVQYmJudHoyQUlMc19xYnZqdXBJaU1rbk5qZ0UwUTUtekY1emw1bkZTc1NPX0tEeTExQUwwd3NyLXc5ejNKd09FUUlxUjVPU2kyYllfR0xrcXp0RmpLdXI3VTlFTGNiV2dBUmpLZzd4dDI5dnAyVjFieEFrQzNmNTZRU0ZOMGR0VHZJc09TOFdXZ0ZYbHhTNm8yOTAya1hnLThUZEhZQ0hFbG1VS3RWZkxCb1FaX1lvZmpNWGRJcW5abV9yWUVqMnR1SDFYSmhZTjhFdTczcEFTWmNucDRqOXdMVEllX3VIQ2NfbW5IYTV4SUoxdlFYZ3ZHNlh6NWdhNg?oc=5",
-     "time": "2026-12-29T07:49:01+05:30",
-     "tone": "bad"
-    },
-    {
-     "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
-     "source": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
-     "time": "2026-12-29T03:46:04+05:30",
-     "tone": "bad"
-    },
-    {
-     "title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
-     "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXVCOTJVS0xFRXhRZzNiV3JhckFreWN6alV5LXI5YXRybVZQYno1MTlNaW4xZ1o5ZjdKY0NhWS1sUUhPdUFpbDduWV84dkYtSHJDdElPa1dXUjE5RjhkVktGZFlKdkMyWlVyNGx3Y2poMFJsVUJOMWxTMmlvTTZEQ2xmRWFSa1RCanpSbXFYTUhrNERDNEIwemV6U0VsRlFONVhfMUNQczRKRDdVOFpxUVk5RU5XUENuYmFWNmlSMDFGR1HSAcgBQVVfeXFMUDFiNnBiaC1GcWRjcnZJOG9ORk5rR1ZqS3VTYk9ONnZnUlp1T2plTTNkY0JBNWJROWlLcnp6Y05UWkxsVmJCWkhDU05TZldyWHA0emtjbXZpeUkzeVlQa2E0RUhfdlRQazRvUUt1NHc4eWNVVHhLYnJoeTdER1l6NWF5Yjh0WmxMdEtoY0hCR1NEU1E5WWx6ODEwTzJGNHgtaGFxWmhOa1BkNG5lYVJLc0lSX3BUcnFqaG9sU2t1aHYxdnprZ0s5M3E?oc=5",
-     "time": "2026-12-29T07:57:38+05:30",
-     "tone": "bad"
-    },
-    {
-     "title": "Oil edges up as Hormuz attacks stoke supply concern",
+     "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
      "source": "Reuters",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-     "time": "2026-12-29T07:14:51+05:30",
+     "time": "2026-12-29T19:24:37+05:30",
+     "tone": "bad"
+    },
+    {
+     "title": "‘Sell every fear-driven rally': PL Capital sees crude oil prices falling up to 30% in 2027",
+     "source": "ET EnergyWorld",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMW1VQnB2NDBqT24zc1Q5SjRGc25xWFRqMVp4cVJnNXlXZnhtVkliX0Vfd1dtU01zcXVsUmFBbDRKR1U3RG9FdHRBOXJRaHZuVXlkOU9vM1dKX2o1QnZLemNWRFNjdXc0bjJsS3ZUUHZkYTVOcTI2QW5PRzZSODZZcmpwRl8wQWc4RTZSbElzS2lYZnc2Z0pzRi1QcDFpSkh0LVBGUTYzSjlucXI4QWRSOTVaekROWUtjbjJSbGJPd056dEgzSDRPZUJ6cG95QnRRUXhVMmhBT3ZvNFkxanJ6RVhBX2VaSzc5ZC11bGJR0gHzAUFVX3lxTFBzLTFPSUtBcWtnRVhSdkFMazBzUlpxbHhhMDdFeWxGSEJ1ZS03ajRwcU5Jd2RsQUszTDZOZ1pQcTBzN3NkSHdscHdDUUppOU1GNWN2MlRZNGZ5SWRPS0dnbDlKc2pWazEwT1ZjeGFEUVduYTMzckJxMEVrajVNdU9YSTR2TjVlZmJldFZFSFU5aTVIcHIyaFM0VlhBNjgyZHItZVlOTVA5aTZZcGNuZm12QUJWaFUtNWdrSVlhN2RSTlVtVTJ2YjRZRUFWOElmbEVrZk1PRGZEUW9xZnNFN2RIWldILTBhZlhGNGQ4V01wMDNyVQ?oc=5",
+     "time": "2026-12-29T18:36:12+05:30",
+     "tone": "bad"
+    },
+    {
+     "title": "Oil Price Forecast: Crude Rebounds as Hormuz Attacks Fuel Supply Fears",
+     "source": "FXEmpire",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzRrY3RtVEtxYU41UGp0b2tQT2U2WjRpUHJOVGNobFBXVzZhZnE0REVoUXByTVBCQ1NNMTZCeW85aVR5c1Bhb25NZy1EZ2FPMlQyS0RyRjZNNk9jeVRnVnFtM2Z0bkhWTUVqajBlVzZUM2V4U183Sm8zYmdLblRXaWpqNW5KQi1XTWZpMVAtaG1TZHpVVEtNU1ZGQXVLWTV4UmJfRlhaTUpwV013SUZTZHFBUFY4WEYzYy1zeg?oc=5",
+     "time": "2026-12-29T12:46:19+05:30",
+     "tone": "bad"
+    },
+    {
+     "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM19iT2Q5akVsd0JTaHZYYVB4dEFSejJiQnNUcEdPZE9mMlBra1lIWlVsOTR6T3NCNHhsUzJESklFVEkyX2hJaU9MajFRM3BiVDVQYWJLMV9LeEtHSW1XQUk0X0M2RWM1NFNoeFRiaEp0cWxyUzI5RGZ1LWNYY2phSUxhSWt6SnpKT00tNE9YUFBlN0Q2QWFWbGxobXNrVjR6T2FpSHZYcHNjS2x6V05DQnMzVVA2QTA1T1ROc1l30gHDAUFVX3lxTFA1WUhkZ1k5b0g4WjlhVGgxX2hqYi1iMEJKc0RvcWxqRDEybmtxb3RjaGVHN3ByaGIxSU9sQTBXWDI2UXFITXBFZy1FSDVkR2FMbUpULURaanFzZGc4Y2tqRUFrcHVTc1RHOExJOGNWR0FTVFBNSzhJREhDeVFjNV9NcjJqNENfNHBjR1pLYmd0Nk1KbERqLTFYSmZ1b1RmWVJNaTBsNDFyc1BHY09aa1dYaHNha2lyVjNob2lyUzJYN2RDZw?oc=5",
+     "time": "2026-12-29T12:00:00+05:30",
      "tone": "bad"
     }
    ]
@@ -98,38 +98,38 @@
    "mood": "mixed",
    "items": [
     {
-     "title": "Gold Rate Today, December 29: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
-     "source": "NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbDlxVGFLT0N5ME1ISDNEVXIzWmFSUkVtcjRpVkE3N3o0S2dteHJWVUN1RDhMd2dQTGgzc1gyTDUzUUJrdE53X2wzTDZRejhsVnV5SnU4cGdfdVd6R2JTSzhLcGpQRWlLZldzT1JRbWRrS3ZFMGhXdDdmY3pOMWNydGlYTHkxZmxVQmh0aVBaZlZxdUpaV1dfMjB2dEpYeXh0SXFxSzUybVNVQkd2c0N3QWE5UTBfd0p4Wm5OSTIzTEdPc24tNE5pOUpsTjk2OEk1VzBXTm5Pd3gtbnNKbFdUTldSM3kxQml6ZDdmbF96bHJUNVBpOG5kTHJJLUZrd9IBhgJBVV95cUxORWRSdjVoOEVPRzNUdXZaYU1OeWw1UkJ3OS1KTWp6YXRjdzJ3c0kyYVdvcTBheEMxRm1VNTd3N1hmUi1LTnpDenNzc0c3OTVsc3pVTmtlalljRHQxUmVHTDZfZk84MXd4ZmRubUtyQ1hRcjZTV2t1MUpLdXRDcVB5Ni03bVBMWkJDNll6X2JzMENZQ1A4bi15RFBjVm5LNTZtR0JXUXlGdk5LNkY4T1JZdk1GVGZDaU4xT1JGLW45SGFsYld1aUJqSHc3T2NqQUtPRWNJdm9zRGRVeVVtQ2NGMUlDVTRYbFRtWGh2amh4RlFteFVZUWpfRzJKMEdFb0RCbVpDcHZR?oc=5",
-     "time": "2026-12-29T07:01:48+05:30",
+     "title": "Gold Rate Today December 29: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+     "source": "BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWUF6Q0ZKbWw5WUIzbzdEcktyektEM1RPUnlLTW5vQmRydXJzYU80V0ZMYjQwQ2dMSFp0NndPSjVaRGZYdEMxcUMyektLTWo4SkpqSWlaUVFYWkRxQktNeC1uOXc0dWZfLTktNk5kQ2pUYmdWdG54WXJXYTJHbXkzUS0zOE1fbkdlNy1DN0lwZ3VfWFNoVHZtYU03ejBsR3c3LWtGWDcyc0JOWjdPU2RQclFHTkR5bEtSS0V3Y1lqNER6OXB6VUJiV2taS3gxeG90SzMwaTVyeW9BSW9aXzN6blZBcjV2ZFp4WU4tN2NIQnh5S0lBUVIzdEVObW5jMUtDZjRvSDJQYzVRcHVJVDNWU2xGc0htZ9IBnAJBVV95cUxOT2hIZkJRZjJiRXVRRE5xMjhCWktLR2tyTW5kUE9YQkRmSk9vY3FBVVRoU0wyZFhLU3UzRmVpSmZkTFVLaEx6aTROc1pfdXQ0cTVmcUlOTnVLam1YVzA1WllWNTI3S25nQXd6b201dExrSXVHblh5ZzExemFpY1lacVp3a09XWmF5blZCa2FBVE02R09vRUV5SzcxaUpDaFNWd2pzb1dFNFNEQi1ucmEwWnRxNEhLT1BJTjQzSm5DZWZwbWszelR1NnFkNFJZcWE3Q3d4YnVPdTRRcTF1NnAwWUYxMW44QW9ZSnU2bXRMSUVBa1NYT2NpbU9uOGh2ZnJ3MVpkeFdVQWZOWGNRLXBaS18wLS1tRC1HTTFRMw?oc=5",
+     "time": "2026-12-29T13:31:16+05:30",
      "tone": "neutral"
     },
     {
-     "title": "Gold Rate Today in Mon, 29 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+     "title": "Gold Rate Today in Greater Mumbai (29 Dec 2026)",
      "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXUnlaS3NCRFEtbk1NZG1MaEVEcEh4N0dWNGQ0THh6WlZJQ2V1aXJrVGhzX21DbncyWGhwVURENlU0QWFQNGtVT2FkNVVuM1FtNmdhdDFZaVYzSlZXVDJHVkx4U2prTG9xYzNB?oc=5",
-     "time": "2026-12-29T05:45:39+05:30",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WGI4YXppSGhINVBKa0Z5YTQ4TkdJbjZkR0NlVDFmRUp0clJQYU9DNkFDaU5Fclh4SjY2cTNyelpvcW80TExyeVZMM2RuVFprR2tiTVNJZXZ1YURaNTVHWFp1SnNjN00wOGU2bzB2Vi1pYlhVVUdmeDFn?oc=5",
+     "time": "2026-12-29T19:51:53+05:30",
      "tone": "neutral"
     },
     {
-     "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
+     "title": "Gold price prediction 2027 in India: Check rate forecast by UBS, Morgan Stanley, HSBC, Goldman Sachs, Citi, JPMorgan",
      "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZmpwcUZPY2JHQndfS01idDRPRUtQQUdwVG1pcWZDcERkUGk2dVlXdTNYWnpmS1Z5bWNwZUVTWkd4OWNTdTJBRXc3WlN2ZjZRbDExS1VJRmhtM3J3YVBUNWZPbTNGNHl3aEhCWlFqTzJOZEZMX1ZuZ0xGVlV6ZDZQOWtfcFIwVk5XMWdROXBtWU5wLUhZRzV0Zm9zQkg1TExGaTJ0YTRZVC00Y1l6ZW1zOXRnTWxCSzEzT1FVR0RnRURhNDg0U3VZbXh1eW5DN2pmTi1pX1cydnhnOTlsZnlNLUZleGRlc3JJaGQw0gHwAUFVX3lxTE5xNk9PcnRyX1RLVXNKelJ5NDhKa0dnU21NVmJNaXM5NlNDWkl1RHJRNHM5VUhYTFN5a1ZoVURKaGtmaG1Lc1g0SUZCQkp3M0NmWWswcHlwQWJ1T3M3MHczSFFscDF6T0NEZU0yeTJxeXVaTUQzUjdaX0RrTFk1TVZ2M2s3UTdNQWkyb25ZWkI1SGI3WjBNUUExUHNGWkdxZkRhcWEtd3hxT2xvcUNIOTdkUE5CaXNCSC1UaC0wQWthLXEwNU9JaXh0Z2xvUnNmdlJ3empoUWF0TVR4djdPdl9yV1JLbjVnVVpvc090azVGZA?oc=5",
-     "time": "2026-12-28T13:17:55+05:30",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTVVaTGNBTXFWX091WjJtTFYxZ21PNjczY1NfTnVMVFpySWxXYVo2N3N3NmFaTGNnc3l0bEhRR0FXSS1KQVRsbTRLMEZkYlVhQTFLdWdkbUhGQnUzbVlDNHpuZE82R3ZHYVh5MkJBVUYwYXBSV1g2a3Y5eExjb0xfS1FZRC1KbDBpVDBJX1NoeU9sRWl0WU9ZcXdaOXFjSnp0Qld6WlJRZVFqNXNpcVBWaVNReUZqa3dobGRGUkQ5WW5KSVpKekpsM1NpM1BFcG9JOEhFa3V6N3JES3VjNExTRGUxejRnUEFYWXFMOHRJSHFCYW1hbElDYTZiOVVibU1uOXJ3S2Y1ZXhtZ9IBjwJBVV95cUxPVlNLN1ZfYm1POEpFY0cyeHlNNk9DeEdScFVUNWVNcGE3bUkzUnhyc01qdThyeXVYQWRDaVJNQVh1RmM1MFRqWnJiMlNmOFpNaXJkdjJDMTRwd3JqM2lrLVVIVHhRaDAtRkV3ay1xUzFnRHJSWlZfVUs2dU9pVVYzM0lOOGQ2TVhiQWxpeHVuSHBiTjJLZG5MdFRGNDIyRmNFeUx0OFkwZzJqaU9vN1JidkFlV05LRmt5UUJjTFdXaEcwS19keV9DeVBTaUVXcWRsZ3NfTXJ3M3dIQ3NTRmxmd1Znek0yQUVEUWd1VVdXeUxKQ0l4ZGpnd3ZZZE54ZUNuY2szQ3o3VURHMnd0WWRV?oc=5",
+     "time": "2026-12-29T12:25:16+05:30",
      "tone": "neutral"
     },
     {
-     "title": "Gold Rate Today in Begusarai 29th December, 2026 : 22 & 24 Carat, Todays Gold Price in Begusarai",
-     "source": "Business Today",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Pc3RnQTM3S1FYZ3lBdm1DWU13VDI1TElWWGhlQXhMZWJ0S1RXYjlScmFtNzV5em9CQXhIa2pRNjRub2pmdE1wRThzYXR0cnVTcklHOTVsV3ljT2swZ05DVzF0dEFtZFc4YWh2ZW9YbUtFaUJvQlE?oc=5",
-     "time": "2026-12-29T02:26:08+05:30",
+     "title": "Precious metals open higher as gold, silver rebound in Indian markets",
+     "source": "The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWZwdXJpV2NSUUlGWWZ2cWVTRGg0UnR0bWpNa1U4N0wyZW5nVl9NempPc1dlRlRqaEhPUE9iYUtzOUlHU2NvaUpXR0RSTmVVRXA0eHdwWml2akxtMFFZc3JzYmtoYnAxWE1BV25LZjhWQ1FEWW1kUU1pbmg4cFR4b09hM1NQbjg0NjliNE9iSTE3TkVGOTlUYWp6R0FNYVQ4Ukx2Zm5mbElZdTB3Rlg1QnNPckplM2FOMjlvUk1GZVFtbTZNcUttRktXa3hNRmJET0tRTHF30gHcAUFVX3lxTFBNWTNpZDhWQms2ZmZWbUo1YURvSTNUVmpEQWtSakpBNjdQOERQeTJkTk1UU2JvOWp0bXNQbHp5SjdOMEZYY0ZtZkc3ZzVBcEtQbF9TV2tobTJMVkFlTjQtSnh4QVJHT3ZQdDNlanhjd05WZ1l3Z2dLN2JvMlhMaEx3bEdMbmhBZVc1MXA5S1Z4bnBuaDVkSGlTRnBnZnc5d1N2RGdhS2c0OGtNNklSMFJaWXlfOUtSS3dDZzRrblduMnpTZndBWE00YUExQnZNT1l1RGgzZ2tUdFY3c24?oc=5",
+     "time": "2026-12-29T13:42:59+05:30",
      "tone": "neutral"
     },
     {
-     "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
-     "source": "Kitco",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
-     "time": "2026-12-28T20:00:36+05:30",
+     "title": "Gold price in India: Rates on December 29",
+     "source": "FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHpJV29NWjlUMzBsSVZxd0ZfSUZQRjE4Y2h6RlRiLWJfcGg1Ujl2bDdBQkZLQXhFbFJMVlBfbjhCd25HMXhRcWVKcVpSTkRhbHlwNkhSaV9jajZZSS15dnoyYk9ad1hWZ1VNV3NtN1ZZeF9KWVpFelVrMWpBdC1nRWc4THdwM3h1T0tpUERTODZtWktRSjhiTW1CMW9CdzdjMUI0WDlR?oc=5",
+     "time": "2026-12-29T10:06:16+05:30",
      "tone": "neutral"
     }
    ]
@@ -142,39 +142,39 @@
    "mood": "mixed",
    "items": [
     {
+     "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5",
+     "time": "2026-12-29T13:25:04+05:30",
+     "tone": "bad"
+    },
+    {
+     "title": "Market Midday, 29 December 2026: BSE Sensex and Nifty 50 Trade in the Red on Rising Geopolitical Worries",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFRLZXdhZXNaMlA4Nnc3RHZOLTRzaW9uajl3ZG01V05BVmp5RFNHRDVERnB4MzV6SDdFU1gzWU1NWGJqejhVemcwQlJpTDlkTVFJa2xSOTQtUXRBVEd4UjRXQzY4blpmWTZfUzM5UFZDMFgwSUZTOTZtNl9QR2NMVXB5Z3pjakU4ekVVS0ZMaVBuVDlWZlZOLWRab0ljN25PWFlHMlpQeTIyRHcxZmllOEx3aVJhOUM5NnBUM3NQU1prYkRpYXBRYlppM1F1XzhSTEFKQ21mc3FGMFQtUHc?oc=5",
+     "time": "2026-12-29T12:29:17+05:30",
+     "tone": "neutral"
+    },
+    {
      "title": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
      "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RdIBigJBVV95cUxPM1VhSkJycXZVX3hQdjBNcldpemNRNHBKYmlTbjZnZ19yY2EyNHN2NVFqVE4xcU1hV3N6ejRvbEUybXBDX3F3dTJJdVdWQk1ITzhrWko0NWtLNHIwekRTQ3ViaHVpNXVBLTc5S1pYMjNiTEx1U21EeUdOOXEtbjBFUVJXS2h0Q1dHZG96UXdvakxKZ3JsTF9aOHh3ZGI3Y2NudENkUllNQnJfNTU1OEZHX29kdWRMOXZncnBGbklYNjRsUDdQRC1VazRVSGdCZ2Y5dWFwRzJTUko4OHNUeWJXUndFNnppcE8zMklHYUJyNV9ZM2VELXkzR3Jyb3ZiemRBdmdJNl9CZF9FZw?oc=5",
      "time": "2026-12-29T06:50:54+05:30",
      "tone": "neutral"
     },
     {
-     "title": "Sensex Today | Stock Market Live: GIFT Nifty flat, Sensex, Nifty likely to open on a muted note; Asian markets gain, crude rises; monthly expiry today",
-     "source": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQ1pLQi1lR2VfNzk5TktNZ1FuQkRzUk9RUDVqR1FkdkVabVBIMENYZkNEblFqNnpjY25TM3BqblFqNURMeGs1ZXlsd0FJOFpfd1MxZ0FaX2s1aS1JdjRiN2F5ejg5QlRrS3ZuRnFHSTBaTTRfYUtyUWQxdV9Zb1A2RWtqajJwX2JCS3FaMGtsa2VvSTI3SEx4RzNhQWFlb1owQ1R3Z0NwRTNESVh6cnI2M1ZXZzhJZDJadXZyUUJkd3ota2NDX0ozTjlhTjZyNzhrZHpFa2lWVGlMa1gzTUpzZU00eEk3V1p1dk5XMVdxaVM3QTAtUUlhY1JsazcxYm5WZEM5V1dUdHJSa1J6a0l2M3pLMFlYa2x5RkljazVwM19qVm9HaVNR0gGsAkFVX3lxTE43Q25sR1NnWHo3WEhtMzROcDRNamlkSlV1Z2RZY0VVenZoNGNaQlZuWFVqSEhPQXJET2htSkF4OTNGcFU5bVdQd09QZUdadUF0QnEzSnY0THk1TkpwbUxPbWRoVkV0VWhwNm1Vc0VxbFkzMWt4QXBhWjhXVzZMREVFdTNaTGdrLURjZnhLeG1NYmo1UXN2cVdNeGZ5SlUtRFpSNmM2bUFWR0QzYzRRT2lkM0s4M0hEQ0xWOGIyTXV3NU8xdG9VS3MxRFRJMEdvZXpFNjhZY05tZzVCMlpwVWRhNjJEZ2hydHMxOFlwUFVyWDM3aWxaTU9Fd1prVWlmSTlFZm5rcmFLcFVDR3lwUHRaXzF4NTFOSzRyazlhbEVqVmJJeWdERlRiRmZTNw?oc=5",
-     "time": "2026-12-29T07:30:00+05:30",
-     "tone": "good"
-    },
-    {
-     "title": "Stock Market Today: Gift Nifty, IIP Data To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 29",
-     "source": "NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaktxQ0prZDF6cjJObVJoRzdYb19zMTd0MEJYa3FhYU5tMUsxVmpjYi1rSkRyYnJBbmdHRjc3dERWb1B4d0xJLThPVEwwcExEekN3cGRJbGdIeDRBSUZDVFJXRDhjcHVDWWtZbjg1ZFhRaHZxOWpFU2Nuc0pzaGR5MEdxaE9pcDF2TkVYZFV0Q2d1SVd3N19CSkxYSG1SODU1LU9abjNKcHdKWV9hMW11ZmxsaUlWMTFnbUVsazhqOHdtTWJrYmkyb2RVSlE3N0Y5d216MkY1TEt0dTdzeDdVVTBNb2thRm9MS2xXWmtZR07SAfgBQVVfeXFMUEs1LU00S0M2Z3FhSzZQQ1gzR0VwcTR3N21FSERHekVIc1hWeWFiSGI1OUFvbzRIdTZIVTZmMy1pdTJsN2VLSjJJN19ickNJdWxxOTVhSk1SaE9QM1Rwa0czOUV6RGxTeGJneVZ2bWpiZjdWMzdZTlRzZ1d5cWxWakIxREstMkI3SE9YY2phdHdrOHppM0dWMXVwVnc5d25aQ2JzWmMyRzJuUGlKTFhsa1Nzb0Zid2RLUFE0WXFqTmNiSGJNUS1NUlotZVdET09CVjRoem1ZMGRWRGhrTW1pdTBwMTlSd2lIazVZZkl4SWZLMDJrajJSNGs?oc=5",
-     "time": "2026-12-29T06:57:30+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "Closing Bell, 28 December 2026: BSE Sensex and Nifty 50 Finish Higher After Recovering From Early Losses",
-     "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV1Fzekw5RGYxaGp0dl9TMExsTnd1UkpsOXlZM2dkd2xERnJHYnNNd1U0U2NSUnpLSTRPUDVibVZDRk44N0xmVTFrbXBvRmVnZFFTZTBIWGU4NGk5N21GbGhadWt5eFRnVWtyclV0dUhQWFRsNTljanJ3d1hDLXpYdjJfdFNyci1vMnBzTGZ4SXBqWkt4Rzdqa2ZVWldPMWZXdi02bVIyMTVGTjVCWEdPSkJ5aS1zRExrVVpZanAzUUlfaVFTUVAwT0czSzZzSjhhaWstaVlTWllZX3ZFeFE?oc=5",
-     "time": "2026-12-28T16:41:43+05:30",
-     "tone": "good"
-    },
-    {
-     "title": "Sensex, Nifty Open lower amid weak global cues",
+     "title": "Sensex, Nifty decline in early trade as power, metal stocks drag markets lower",
      "source": "DD News",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
-     "time": "2026-12-28T19:38:34+05:30",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0pVV0FOZUEtR0lXSEYtYmJfc2c2OWNXd19ocWV5bXowY0szLUhGRE5oSEo5UzVxdjRfSU5JTGNDUDVmNTRhTkhuUjdlem0wX1Z3VURFV0pEMGluRXhnWnlqM0tPNjBsdmJrdEdMMHVoTmt1WXY2b1ZHUlo3bzIwd2ZCNWczT2xqNEswZ2VERlVBQ0RHb0hxcjJicVB1bjN1bThXVA?oc=5",
+     "time": "2026-12-29T11:17:05+05:30",
      "tone": "neutral"
+    },
+    {
+     "title": "Market Highlights: Sensex Falls 337 Points, Nifty 50 Ends Below 25,300; BEL, Tata Consumer, Hindalco Top Losers",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORnk3VVA0bjY2Z18xVFdWb0RNS1labEhNb1l0Y0h3NnNsMURkb0Z6VXotSG0yX1dMYVBNbV91NGdySzNmT1FMbTQ5bVpsMzdlWjlMbUFOdmJfVkdyT3RxU1FMMkZyZkItX0p4S2I4cHVYVHFnazBhRE5ta2dzNVplRndUSTVOX1NFZEJSUHRzeV9hX2pTSlJiM2RqZUlWXzJTb1dlOFh2NmttT1ZBV3h0MV9iWVhVbkNudFpsNnhSakwydXJoN0xXR29VbXRKVEd0aFNGLVBIcUFqbXl6Z3hIVVhjS3doclAwMFRGN1N0VHMwV2_SAfsBQVVfeXFMTU9iU3dPOFYtcHFEU0dmU3ZtcHlIQ01XTGpmRC1mRzVLY3pneWN1RTZSQkxBYm9qQTdPS2FCcjl0Y2phc3dPeFNuSHRtRnVHOEx3MG5EZm9IcXZrNVJSVVJ6aFhuYlhLT2JjV0JpdVFnUm1zTmUzYklCbklLQTZSSlpTUXBGVDVIUUR1UUZGekZ3cUt3TUhjLTJoVE96U3BESmVQMWM2X2dhSC01TklTcHF0T0Z6azZkSTR0Rl9BMDJwTjZiX3F3Ni1Gc1ZBZzRZOE5NNXRZbjNYY2Z6emlVWXRkanZhVWZpZHRfcU5CVU5hRzE3ekdJVjdwMjg?oc=5",
+     "time": "2026-12-29T09:17:30+05:30",
+     "tone": "bad"
     }
    ]
   },
@@ -186,10 +186,17 @@
    "mood": "mixed",
    "items": [
     {
-     "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
-     "source": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNMk1JQXlpRDl1eDZYQXJJU0F1YmZ5eFVrOThDX2hNbUE3b19hSEhmVkYwY2FaUEJpd3hsLW1nQ0kwZGZ0a1p3WDB4ZHY0MFhFZGdKQ2todHpRUl9zOVJCcGd4QTRBQzNpX2pSNUhJbHFRSG9tLXprX2RacVV4LUJQblJWMTlQcG8tZ3FHNWg1ZFNmMkstMnRNWXUzY3NuS0xROXNQVU5heFhpS09taE1QeFRtUlpTeVQtUksycDJiWU1GcVo2Z3lmczNpZGc3Vm5FZDBZUXlJMVlIR2E4bm54dVZvRFluRVM0andQX0hNdXc4Z1JObEVac0JYZ0dXdkh5ckVKMmhiNUpMQy1oOERVSjg1SnNsRktqUG40ek1RMHFvc2FCem50bUdkUjVnanRZMUZ6b1VkazhraWZnb3VrMnRTSW0wWlphMFA5LThHdkNGaHdMNUF2VmFMaTTSAfgBQVVfeXFMT0Vqa0RWaG5qYkhZek9JdXN1WHRwMEZXUmczeGpqaHpCZHlUeGZHUDdYbThNaXlSMUlBNEdLUXp4X2RFbENWVk9qRWFfMGI5cGdzNjNWbEN3X0trNmpERVo0b2tHdWFIdnd6a2JUVGpYRUZva2RCdndIQTVJN1BnejlrNWZHWC1tM0FoTmdJZU5PVjF4YWRtZlQ0UGR2VjhpaXdGTFpFR25xQTZBdDdPc1FmX054QWdUMWFsakpaZ01LbkRxOWJtekNjandMTkdJRFFHNUhYSWwyTjhrTkN6M01yYTJTWEdsUGlKajAwWWJ2dkNvdWs0clA?oc=5",
-     "time": "2026-12-28T11:17:35+05:30",
+     "title": "Shriram Food Industry IPO Subscription Status Day 1: Issue Booked 1.86x, QIB Demand Leads at 7.82x on Opening Day",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1oyVHJPZUQ2ZFlMektHamJCWGhOVWFTRjdKOUN3VHNDbU0wRmZLaVRYWC1NVFdQOXNPV3pta1VJSHVYNWVpMkgxUW1QZzFMR0JySXFHMy1CcU12VzZVM3NYSDRkbnpCdkdVY0VDdzlOeGVKSURUYVBNQVZtYXZnNzhnVHF5R2ls?oc=5",
+     "time": "2026-12-28T17:23:07+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "Jio IPO Live Tracker – Subscription & Latest Updates",
+     "source": "Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUGJHUTdGMmpRZFZQSU5xaGE0Y0NKZUlicU9tQXFJMm5ENWVPYmpIQkFUSTVWMTJ0enoyTWdCU0lOMXlSMmxFOEFTUk5ycEd3Y1plOFA0WXg5c2xIdXRtbk9ucjBNNk9Oc1Q1WVBR?oc=5",
+     "time": "2026-12-29T13:20:12+05:30",
      "tone": "neutral"
     },
     {
@@ -200,10 +207,10 @@
      "tone": "neutral"
     },
     {
-     "title": "Indian IPO GMP Updates Put Conceptia at ₹50 Premium Today",
-     "source": "Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSWxuZ3UzaGloVlNZdXFTcjVSd2pMdlJEY3RtbmRiVC1FdW9vbjB5NTQ4eHlyNU04bXFOdWxuWEtrSTQyb2Y2YVhBamt6QnVWRUdNQTRlQjliOFBVZ0V0Wk9Ia0xORk1vcnZhR2NsdFZvaHpsaXlwMGJwYnowMnh2SS1IUFc?oc=5",
-     "time": "2026-12-28T18:30:43+05:30",
+     "title": "Oswal Cables IPO Opens Today: Should You Subscribe? Check Subscription Status, Price, Recommendations, Othe",
+     "source": "News18",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQemttaWZmMHU1N0FnX1lxUGxMaS1pcUxfTkNydFBLMGRKZi1vUjkzNnE4WmVuWlNXdlBtbjQycWJwMk1UZFh2bUdYOVZBSm53bnJCZnFKRUNTdTJxMFEzUVdZaUU3Q01TdVpTQk16REJGWUdWTExidU5UeWd5QnB3eUlOMFVVZmtFMW12cldOYjdnQWFrbXVkOUJDd3Q5OE1Xa0RJN25xeHc0Rkh6dkpGYVYxV285Z1FkMG53VmdLeVRkRFdxeURHMU9hSUNhZ2xvUG02aFZsMzR0cmNkTDN5a1IzOWZyaWhsbll1S1oyZWd5LUHSAfgBQVVfeXFMTy1kQXhYZlBmLTc2UUhUdWhzMXg1SXBtMWcwTk9FSkE5cG1xRVg4RFdIdzZPb09MQW5mTmtjVjdVQVVyRER0ZjNGNXM1TTIyd0w0RkFoQ01xR2FTaHdXQnBNdUl5eldweVdnVWdYdllBWWZqOEkzc3pwSEgwSkU3cmhaSnBkMXo0dS1KWGktSldJMUpYNzY5NDg0MVZvZVRVMXdZeGVBV1hGMFdQc09hU1EtaEoyd1hxSTIwcjRUV0lIdjdIcnFDbHcwQjVqRDNXZnM3b0hySGNCTlZNMklZMW8wRjFCUF9SVUt0NHZwWjNvTU5JSklmdlg?oc=5",
+     "time": "2026-12-28T09:09:44+05:30",
      "tone": "neutral"
     },
     {
@@ -211,13 +218,6 @@
      "source": "NDTV Profit",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzBvNk5sb1NfLTRYN1FORWxYbTZBYkRMZ3h0TkpVbTFQc3lSVGRBZmdwMmR0LXRSWWUwMnZyekdRaHlqOUdIcEsxYXFvMWlXekNvOW1RMElvZ0VSMndvNHlacnBNN3pZbUYzZXZia2U1Y05rajRkMEUxMnA5VnNLUUhvaEFSTVhUa3V0N2ZoYThUa2hueFlYSmRrNHM1cmFEakRQVWRsTXU1U2RPX1RXUGd1QU5Ob2tfVzJIVjVMNGd0OWpjSHF2LVVRcUx0Y1pZQUJJYUtjRQ?oc=5",
      "time": "2026-12-28T07:17:28+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "Oswal Cables IPO Opens Today: Should You Subscribe? Check Subscription Status, Price, Recommendations, Othe",
-     "source": "News18",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQemttaWZmMHU1N0FnX1lxUGxMaS1pcUxfTkNydFBLMGRKZi1vUjkzNnE4WmVuWlNXdlBtbjQycWJwMk1UZFh2bUdYOVZBSm53bnJCZnFKRUNTdTJxMFEzUVdZaUU3Q01TdVpTQk16REJGWUdWTExidU5UeWd5QnB3eUlOMFVVZmtFMW12cldOYjdnQWFrbXVkOUJDd3Q5OE1Xa0RJN25xeHc0Rkh6dkpGYVYxV285Z1FkMG53VmdLeVRkRFdxeURHMU9hSUNhZ2xvUG02aFZsMzR0cmNkTDN5a1IzOWZyaWhsbll1S1oyZWd5LUHSAfgBQVVfeXFMTy1kQXhYZlBmLTc2UUhUdWhzMXg1SXBtMWcwTk9FSkE5cG1xRVg4RFdIdzZPb09MQW5mTmtjVjdVQVVyRER0ZjNGNXM1TTIyd0w0RkFoQ01xR2FTaHdXQnBNdUl5eldweVdnVWdYdllBWWZqOEkzc3pwSEgwSkU3cmhaSnBkMXo0dS1KWGktSldJMUpYNzY5NDg0MVZvZVRVMXdZeGVBV1hGMFdQc09hU1EtaEoyd1hxSTIwcjRUV0lIdjdIcnFDbHcwQjVqRDNXZnM3b0hySGNCTlZNMklZMW8wRjFCUF9SVUt0NHZwWjNvTU5JSklmdlg?oc=5",
-     "time": "2026-12-28T09:09:44+05:30",
      "tone": "neutral"
     }
    ]
@@ -230,39 +230,39 @@
    "mood": "mixed",
    "items": [
     {
-     "title": "From world favourite to laggard: How Nifty and Sensex fell out of favour in 2026 global equity race?",
-     "source": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPT1dxQTctell3UFdUTkZreUNhSnZ0THItUnBhY1FDSFBHVGVMYno3UW01VnJVS1FxZHJsY1JtX3RwVEJzdjZsVUIzWmVuWjVnSmlnMmdNLVo4cW0zSFZjWmdINXRjQktlaWJFR0FRQ2ZJN0VkQUpQV3NLbnd5TjUwWUpTbnJVVXJmUS0wWS1aRFNSaC02cmdhbWl5OTMxcmNLRldvUDhOSXQ0ZXR2UE05S083dmpVcGxNVENPVjUzamRtMkEzV0VlRFI3NUwxSXAzbTVIRHpXTkxIZ3FDblJ2NklUYXVYbXgwN2JCLXZMNnZPZVpCQm9laF83cHZvYkhkdEHSAYcCQVVfeXFMTUtyemV2LTZRR1luOUNCSjRlUUczX0kxdHVqeEJlVHlnaWNMRmpRRWc0VDhVYjlqcnU0azYycFMzRi11cmRESDRhT1ZMYnljLUJsektLeEM3X20yVGp3T3NSTzlFcmx1SHNMc3UyaEctY25SZE4xdnptbXZNZUh0LXM2Q04zcGQtWmNkQXpTYURjMmswSE5YV1J0ejJ5enpjUkJJTXJyOXRSMzgtQmRBRUdCU2RWdWcyS194aDB0MTd0N3JFdm1NSnRKSVd4bXpHOU9kVEx2SkZYb2ZibnNJMjJBNlZmbWpKTzFJQ0dnVmRwdFkzdEd3N3pYWTFkdDcwd1c4MlN0MFk?oc=5",
-     "time": "2026-12-29T08:56:45+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "With Nifty poised for a nearly flat 2026 finish, Hemang Gor sees Budget signals and Q3 results shaping 2027 ..",
-     "source": "cfo.economictimes.indiatimes.com",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPakhOaEJaVjZYZTVuUUpfT2tmb3c0d3FsaWpsdHZYZnRPLTBnbnZpZFlUMEFfNjJxeGVXaXhGM2JtV3Y4OFVkSkRaYmNTaHdMdWF4OXYxZ1RDa3R6Y2k0N0hVQW5XM1gzd3B6d3FGNjJkSnhScko5d2dSMXZTYXpfbm1UX2FKNHFnSVFoRmV4VC1hLXRCbFlBRVY5akpuSGRJSFlFdlNKYzVwWGNDT3hWdnV6WVdDMDV4QlVvUTRPME55M0lrSmxDcHZvUmVhZVQ5OGRHMmZycDdKMW51T2dUODQza3hhTHZYUUNFS2IxM1BRbm5hT2xhdEt3MXRhYTI1d0VEYTFRYk5NQdIBjwJBVV95cUxNTjlXWVhpMjdXRjJha1JVcTVPaXFzQzNkZmhMc2YwSkh4UE9mRmwtOUllS2NHbGYxNEZqbndMbm11LU9zZUJHeE5MdzV3dHFNWVRQWlJKR1BTWVQwbmh4UTdGZ2VuMFJnLUtaaVhHZm5pY3pOQWo2QW83YmdiN1J6dlZ4aUpNeTZGNkUzYm9xWWE1ZERtRUxZX2N6eUlONUdKZnI0QXUwOUptamFrdWZzemxfMkwzLV8yQThGYzhHYlZoZmpPNXJ5WWZnOW1neVZYY1FjM0ZabERROUQ4aFNGN2RPMjllQ1dEYlhoaDJUd0J6cVFrbzVVczNxNE5yR3NYbEpRcGVuWmRwdWRRUmJB?oc=5",
-     "time": "2026-12-28T18:27:55+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "India's medical tourism grows as hospitals diversify overseas markets",
-     "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelFTSzBuNjBKV1BLSEJ5a1hVRm8zaHNmVVRyNTNjaVhTYjFNVk5PUVB4U1BoZXBhMzdUM2NwNmNpNWZqaHc1aXphWU84S1JwbjJ6a0tmV3JjMnYzdFlqa0lnR2RRbnByUlRZVFpXN2RRblFCTFk2Z083WVdYOU5Uam9LQ2JrS2hWSFMtR29uWUpsLWE3cG8wR0Z5YWstMW9jNWQ0SWNyVkhuMC16Sm9uN1ZsZkNoRDRRa2Q4QlNseC1kZUJsY0lzTk5uaElsQTB2Ri0w0gHYAUFVX3lxTFBUWEZ6cGFDMlY4QnF3T0pMc0YzS0stZmw3WTQ3aXJqbTI5Rzh3ZGlhc0dOOFEyakVlRGVYQmhkTldkVS1sUUIxRnJjNmM5Q0NKdll2d05MY0Rxc21kYzRmYWp5LVBLV2E2dHdFX0NBV0lXRXdHblRQcnI5RVk0ZTNZbGN1aHlocy1ObmpZNk1KMGpUTWl1dUJJRXQ0SEdnZU5UUmd1UV9YMWpSZTIzaEgzX1d0THdiN1ZYblYxRE5hN3pEemZobW03VEZXN2NxR2RLSHVYVHNnSg?oc=5",
-     "time": "2026-12-28T20:50:45+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions",
-     "source": "News18",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5",
-     "time": "2026-12-28T15:15:33+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "Markets ease amid geopolitical caution; metals outperform",
+     "title": "Markets trade flat in early deals amid elevated crude oil prices, geopolitical tensions",
      "source": "DD News",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlVzUGJxT01vUFhFY3JRNzJXcDczT1FfZFlXUzMtQ3FNYU93WU01QzFVTXFBZUUtay1aQjZJS01NdGlRNVV0WkdWWGRhY3Jta0xYaXo5a2VYOXdFM0VkSW9jOUNqckpXMUtCeHl4Q2VuZ09ZYzVFaVpxNXYxdzVOOEdxbnBPU0tCdGc?oc=5",
-     "time": "2026-12-27T00:21:26+05:30",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFZkOFp5SmZwQmo5NnhoUUhrY2VXcmdmOVJkb0tKZG1TYUMwNkdwUHdlTk50RWp5dFJ6Z2t0eHNtUlZJb3M1M0tNQ2piSlJDYXV0LWV0VTM1c0QySi04WUpzY2V4WmdFeENtSGxodGU2R1RocE9FR0VNTVNHbjdlQ1MtYUhBRTJBUGEtcUdKVXB5MWs1TXM0bGhqTDRQRC1faW16RjJ3bnduY3VsakV6RWZ3?oc=5",
+     "time": "2026-12-29T11:10:50+05:30",
      "tone": "good"
+    },
+    {
+     "title": "Indian Shares Decline On Geopolitical Tensions",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS1hneHdCSk9xUWdPZ3JMa2NpamhpakswTGFValRQcWtJMVBrSERlLTNvZFBxTWFlNmduYW1ZSlplYWx3N21ENk84emIxblNDMktJd2JJTlp4cE1uYWlyRUZvWFhfR0tudlNsS0FVRGdwM0FJMTRWVGJGV0hlb3d1Rg?oc=5",
+     "time": "2026-12-29T16:01:00+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
+     "source": "cfo.economictimes.indiatimes.com",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQazF4bGp2Uk4xSHRIWFhfR2FMdGJEd0lJRWk2VGxhREJUQVQ1X2p1aDJ1N1ZOdExVZGpnVE84Wk5XU2NVYk8yVkZVNy1rb1RsbkI0Sl9BdGNnRk9CUHVHZktpd1lJM3BGWExEYkk0UG9yQkNTOUpKWlkxV0ZsaVVtUDItaW9mdV9YdWhjdzc5SzhoOGVIbjE2VnNZSGFqbXdCX3FyWEhReXBhWUx2RGdWVjRtSk8yTWplSkRfdVN0VHNZYnVvdjhpMm9qSFkxdGZqMGl5THlfWXJyLWVkNUpmWENmYVMzLXp3dk4wRVNBSEpLY3J1N2J2SnlfQzdNcG5ZaXI0aGE1T2FUUEw3UzBjanhR0gHcAUFVX3lxTE5sMFhLWW5pUElIZWR3NWR6b3d5WUx2N3dmSEhCSzFCSHF6QlRKNXVBTWhJalgwWl90RnY2andGQ1g4ZjVudDlWbXlSaHYwbEFUYXhUZWhiaW9KalhBTnYtcWpNLXh1emVCUWcya2V3cWtCeFpsTy1Fdi1QX0F4ZG1PUjZXd0k2MDgxdEw1WmFRWkhyOTdEOXN4elRKcWQzdkplbHBuYUhvQVlBd3BPdk5UU0VySkZrSlV3Mlc1V0xOVzVwcXRCQUdtckN6RlZ0WkZPckJGWHFReVVBYWI?oc=5",
+     "time": "2026-12-29T11:01:29+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "Crude oil's roller-coaster ride in 2026: How geopolitical shocks rattled India's rupee, bonds...",
+     "source": "Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUThJc1ktRmctcjB1czJ3by1wT0dPWkxkRm1fdXZ0TW0yM1RIaUJMVFFER2k3N1ZOeGxxMmktT1VhTjRqLXVoU29zTUI2SW41Ql9nNTd4c2ZrQ19YTHRkNFI5dDMyZ1dKQzUxRUhELTh1OEM0TWpBS3BLNURLa2NqUlp4QWxEbk1nMWtnWFllbU9FNUhmUFNZWmYwcUE1UkNiQVctM0RDVGxpLWtsTktQeUtOUGZybGlMcWUwNUh2bUhjRG9Fc1ZMZFNnSFJia2xYdHBhbUtGcURYaDk0dndEZEotY3o3RjBKMzNmalh3WS1VbEZIX1Y4YXBvLTk1ZTBNMmlKc3pwUdIBjAJBVV95cUxOYjdUOGZBMGUwQnQyUWFieGdiVFlSSWpHQ3pYdjhlUVFUYjFibUU4NjA2X09qOU44OE93N05lZXRfc3Q5SmlMYkVPMVVfblRlZFRKZXhYall2OUtMbUtyN2tGWGh6SFRnY3Z3YlRXSlJfWjc3ZHJxQWl1aURMdUUwNjhxMWNRSDQ1MlRnaG93SDJtaElFVHBMRjl5MTljdlROaUNnMlpzZExFU2hrTWE4NTUxd1JiTW5NM2prYTJjazR6YmszaG9jWnBueExUYkNXUGJOZTNsUjlmQUJDZjhNRkF4ejlwVnZydnJZbXVTX1BDRnhpTVZEYWRhV2xISlZ1ZDFYTzZxUHRvNXRS?oc=5",
+     "time": "2026-12-29T10:12:06+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions",
+     "source": "The Tribune",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVDJqdjRDbTVsbUx0bEFTbjdseVhZcVJzWFJOSkpZN0Y1Y2ZiOXQ2Q0pESWt0LTFHRUM4Q2dSeEI2WTlEdjJTZGUtZjdScWl3aGQ3ZDAzVVA1czNLcExGN0N4WVNsaGJYaGJoZkVIOUNEa2tGUzNqcnhPbEZ6X0xzVjFrN1V3bHM1Y0ZuVWJxN1J6RWVXZExsNHZnbWg5THktcExjaFR1aV9ESFlUY1kwcmVpN2FoUExtU21hUDFXZW1tTlN6TTNTYl9jX1JpYmRNLW1EWHFhY05tOXMx0gHgAUFVX3lxTE96NzY4U2d3SlF0UWFzNllpMWU4TWhPSHlFdkJGRFNmLWVGaXRxbzdRREczSlg2NHNvUU1NN0tKSlVFd0psV18ybEVKRVFlQU9NNHFLXzA2UE5YaVRWMkVrX2gyVEFpS0tHQTA0R21ySWZjd2wxSGRfcHFMM3lhaENYZ0pyU3RpX3FLUkRQQjhwX3lINGV4OGh0MTVIM0NTeWF3cWZINWVyamFyaFZETnJxbGFfUGU1T1V3UzRCenF5WTFUeVJtdTc5Z0luLVAwS3BmeWFrZndXazhYcTF2Y3o3?oc=5",
+     "time": "2026-12-29T20:57:46+05:30",
+     "tone": "neutral"
     }
    ]
   },
@@ -271,41 +271,41 @@
    "icon": "₹",
    "means": "A weaker rupee makes imports, foreign travel and gold costlier.",
    "rule": "Plan big imported purchases with 'Can I buy?'. Gold SIP is the hedge.",
-   "mood": "bad",
+   "mood": "mixed",
    "items": [
     {
-     "title": "Official exchange rates on selected date | Bank of Russia",
-     "source": "Центральный Банк России",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5",
-     "time": "2026-12-29T06:50:05+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "Rupee slumps 50 paise to close at 93.51 against US dollar",
-     "source": "bfsi.economictimes.indiatimes.com",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUF9CVHRPdUM3T3BSTl9xNVFKSGhtdEJVeUFTVHpSdWNFdmRpZjdyLWUwX2JPT2hfZlJtODhENXBpOGhZVmg4eGd3bXlrSEJmRHJfUEdPSjRFeGFBbUVPT04zb0d4UExxbkNCY3FVVEFaSzNOcUJkM1k1dkpsX3kyVk8yTkRIRnJJM1kxLVNQOWlCMHdJbGl3Q3JDYWR4cC1ubHlHX1FlLVRzczhyelVOVXY2OV9rVzZkSXfSAb8BQVVfeXFMUGZDYnhwN19HY084djRYYzVnWlk3RUFYcjh0N1FuU2dTVWdlYVVrYXk0RFJPRi1pMUt2dldDSkp1cmdLTkxadjIxZjY1NEZGMEdTQ3A5aUFUSFg4bjVFSUFXYk02ZFJxOEZzNkdfTmJ4RHJuWVVJcjVZblJFWW16bVJ1bEc1OTZZM0ppUXVqdmlNcHVxWm5qTFBOUWZrUENvU3Q4MDMtVW1jNkJMeXl1ZllTM1FISHRjY3hJbXdTN0U?oc=5",
-     "time": "2026-12-28T18:48:45+05:30",
+     "title": "Rupee Vs US Dollar: Indian Currency Falls 9 Paise Against USD",
+     "source": "ETV Bharat",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnJtblFaOUNyVExuSWdZZUNMZ3NJY1VEYjExZDBEeWxfc2RuazdtNGZlN2xkdzVvcU9WbXZxN1V5SmVKX2IxcEJrS2gwb2dNdUk3LTBILWdSNm4yOTlSeG9qdThITGk2MHo0dndoM2FJcXRRYkhDUWp0cmlSSHlralUxUkJhQ2JKQmJERzhYc0g3VFdNX3FFRTRTZkdGTkJXV2RDOTNHVE7SAa4BQVVfeXFMTUMyMlFaalBPdGZZTFJNWU14dmJ5TUY2bFRkMkw0bzY1M1JMM1ZVOGhYcl8ySl9ybFdrQWhRVGN4ZWMxUnZneEladFhidnpOSFd2azZCQkRFNEZ0aElpOFpuTF92VnJ1VjNFeHZCUzYyUnRId0w5bW9KQlVwMXNYZXh3Mk1sOWlNSjZfdEs3NE1WOFVrM01mUWQxcWU3QXJpQVljQm5kUUw4TmI4VnR3?oc=5",
+     "time": "2026-12-29T09:25:09+05:30",
      "tone": "bad"
     },
     {
-     "title": "EXPLAINED | Gold Prices Are Heading for Their Worst Year Since 2013. Why Has the Fall Been Smaller in India?",
-     "source": "Open Magazine",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa0NhN3FhVlo4R2d0MHBKUndQdHYtaEwxVEpMelBWZlZLUTNKaHRYOW1vX0RXYkFTXzZwLXZQNjR6OU1WbnFUd0ZGSnlsbGttak1nX0pWS3docDJKMEFZeUdfazVsUFVzYnBtVjZRMkM1OHIzNmdRTGQzVTNUQjdLRkFMODJ3bkUzaGNobUE4cGlfbS1SeUlrUklYN2ltbGU5MVBLckpxR0duTzRSUl9uZUpCY1BkUUZwYTdBOEw2QVg1czltX0ZTcHBmQkF3THc2aWtqcVVpTFk?oc=5",
-     "time": "2026-12-28T13:47:07+05:30",
+     "title": "Rupee falls 5 paise to 93.63 against US dollar in early trade",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNQUNMa3dBTlhMMVpLT1RETW9JdjdQVnBZVHBTbXgwZUJhVnNIYTRkM2lId1hWZHJ4ZmdBU0VhS1Njbi15SlIxai1GS1RGMmJJdnIwSEk2LTBIZ3R4MUJMSlQ2WHlrV0pCSnFVRk1LSmNpTnJ4cUtQajFScHlHdUk3ejlhOFF5dURWYWFvdnlCZjRyWUMxQnlSWDVkXzhseTNnY3RENGs3RVpidk9ZU25qeko2b085c0hjNnhudEFnMk9iMHlSd0ZUZmFRV1hmUkl5WXJaU1pfeHFsV25QMGhaaUMwZEZua0FaMzlSN2FIb0ttdGt2RnYzNzIzZmhNWnIyN0RncmlJcy1jblNtNks5ejdaMTFqdTdxRVZLS3RVSWV1dkVpQUZzb1ptcUlfSmVPZk1YY2I3eXhYSE5teC1RNNIB3AFBVV95cUxOeHVrWjJnNWlOMmVETy1aaUgzejlkYkxyUXNOUENMS2VXOGlkbVhiODBLcXdFWjh2b3VXaEQtMkRlc29wZ0toaVU2b2RRcE51amFwRVpacG11TnRvUDNTbTljTXRWVWFTdnNiYUZ1SHR5NXd5MEpwaFA0OW5hejFGVjlnUFZ1MXkzdVNPNi05b3BRSE80OFVDRHRpWWhVa3UzaUhRcFFWdWR3MmNKbXQ0X3pZekpDa3MtQVlfMUp3VEtzRjY4YnMwYURUMVB1WlNxQ3N2dm9TdUwxWEJ6?oc=5",
+     "time": "2026-12-29T10:07:05+05:30",
      "tone": "bad"
     },
     {
-     "title": "Rupee falls 50 paise to close at 93.51 against US dollar as crude prices climb",
-     "source": "Goa Chronicle",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTJBaXdpTHI0b3lPVzVpRFZPWHY0UHh6cFp6TWJ6Y0xodnplWTF5MGxPQm5tOHAzbTQ4Smw1cWdWWDBieDVCeTdVRXEzQ3hLVW1sMXNVQnd0blZEUUV2SmRPNUZOcGZkX0EtTEpwZ1ZnVUdQZGE4WkRXOVV0WjNpSG5GV093QWowLWM3RDJCMEhqUWhacTYxeGt5dUs2cmJzZ3RFQXEwdw?oc=5",
-     "time": "2026-12-28T18:42:17+05:30",
-     "tone": "bad"
+     "title": "Gold price outlook: Technical indicators signal recovery towards $3,825 in 2027; key levels investors should watch",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUnBMTXE2Ty13TzFPR19NYnRXOC1DTmkzOU9tYVV5ZjNQS1J5Vk1NWE0tSVAzS0U1NkxzSlU2WEszVGxkYmE5TEticUtPYXZSc0RkaU5pMXExMmpvMmhpd2Y5aWthdEdCb2t4c0Vsa3JSandjMFA1cUNZTUpHeXBMei1lV0dZd0hqYmFHWnBtLWxvZzNyY0o1R2tTTjJURnNfaDBjUGVBdDRkRlM3SmdPX25tSzJsWEdBSkJZUV9ZakN5OGt2Sm1keGNVRHZETER3bnlVU1ZYb3p6Q0VsWTBUQlRhbFkxSU9ybFAwRmpHVExmdGI0Si1GeFNqVlRwd2RpRndleFdxUUs1M2vSAZACQVVfeXFMTXZTT1FfOGs1Q3dld3pWRnhvSDJwdlNyT1BZLUVtLXdOU0NWZjFvUl9NbXl3UTNhYW5maWpFZEpXZzhfemtvTktpc2dtZTlkOFIzUFd0MUlWR0dBYUNaeXkxMmdxZWxCWE1lUklxb1ppZHFiUUZBRllESDFiSnVnejRVUUpsbWY1NTB2bW1ndjZIOFpnWktTOW53XzVaZDlmbEEyRERiMTUxZ2dDa1pJM01WV1l4RUFtd2ZYMXpDeXUtT2pTWFVCYnZvSk1sOFM2anpwN3RLamRMTTNlWDBPbVUtUUlyTjVNa0Q0MnZCV1h1bDhIc19aUF83NGg4VzRvbEtfU1c4SmlQZ0RialIzV18?oc=5",
+     "time": "2026-12-29T18:06:04+05:30",
+     "tone": "good"
     },
     {
      "title": "Forex intervention aimed at containing volatility, not targeting rupee level: RBI",
      "source": "DD News",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzRzWi0wWU1iaWllZVZRQXhybU5aSl9wdnc1U0Z6aGJPYlRORmZJYTRHb0FwYm81UEdPTVk1UVhtNDktamFFTnJ0WnNKN2s5ZTI2SGZ5VFl0ZlN3dWg2SHh4ci1oQXNYMllQdEtsd2lfdXNzSUpScjFTZ1NDdE9aM0ltdFBmajVVTURPbG1haTFsaFJiMXFkSHFueUtmRnRFeFFJVEN2VkY?oc=5",
      "time": "2026-12-27T23:02:18+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "Rupee enters final trading week near ₹93 to the dollar",
+     "source": "Goa Chronicle",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUGsxVjNtYTYxVUl4MWNlbEdISHFSZkRTQmdNU2lHN3ZWb0R6Zmo4NHRURjBhbFJJdXY4TmJIVFZZbUtWTk5LOHIyQXJOVzdPampkdnpCYnE3ZTl1dDNtN3BZeTFOWEgxNi1hV2JnZ2NpcEFzUWE0QkRFZk5qdnYxOHZMWWhNT0FTTzlESURzOHV0UQ?oc=5",
+     "time": "2026-12-28T11:07:23+05:30",
      "tone": "neutral"
     }
    ]
@@ -318,6 +318,27 @@
    "mood": "mixed",
    "items": [
     {
+     "title": "Year-end tax review 2026: Key income tax, GST and compliance changes that taxpayers and salaried employees should know",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMFJDUzlkdGJGc05iSk90WlkwTm50cHFNOGhLbDBQYUxuOXlEQmhmemtBOVNmUnZFQm5pcWNJOWsxQlZvTFJEQmUzelEyVFpCcW9IODBYZEFxajI2MXpqclROdTRTd3AyTm1uMmJtV01wRUJHanlIWU1SbFRDOUlINUhTMDlUY1ZPcThKVTJfN0J6TEFzZUtZWHBSclFuWk90YmtWelBzcDFRay1yTXdrUEhJVm80dWZNZmhUa1l3NGxvY2M3a1lPTy03NzAyMEZ5eWszU2twWGpsd0hrdGNGMkpaZGtQbmMwellZQmJnTnhaSzNNVmNhMDZncUl1YVVZSHE3Z2xPWVhENnlfY3J0btIBlgJBVV95cUxNZkYwcS1xY0VKbGc4M25YWFNVSFNMRmxOQXllVnI0Vm5tWGx3TnZHQ1VPTnJUZHBycW5PQW9jZjFDRnJPNExhUjhFcDZWdVVPX1NVQWVmTTJReDJtSDhoSXl1X3Z6b0Z0TzdpSURZdWk3TWVwRkJLMmViVUc3SU1sTlE4QzBSN0VZTzBHOHgxX1F4ZHhsdFRPNGV6dVdkU2I5ZmJkQVZVcHpYQ3BPUzBkTWhMVzRyYUtPWFV0OXBnX2sxV2YwYU5aclRpQUk4VVkxMmVXMnJMdW9TZ054NUlyUE15aFN5MTRuZUtwSjNlTWI2cnpQOERxX0daaHZpb3NqSXEyeTQwaEdKWFRjY3k1azJSN2V2QQ?oc=5",
+     "time": "2026-12-29T20:10:52+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "PIB Backgrounder",
+     "source": "Press Information Bureau",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ25CWjQyQmpyczB0dW9fUlVHUTBkVW9ZNm8xUEluV1FzTFN0NEpIQkg3N2J2YzNfbXJrTnF2RWxBLUlSaFBxR1pNUEZ0NUtwLTQ1ZENZeWNyenZlQnJXa09XdGZ0TTVQVzd5TURuSzJuUE5GRWpRSVhDeW5laVpuR0ZNWTl5NlV5VW53?oc=5",
+     "time": "2026-12-29T14:21:00+05:30",
+     "tone": "neutral"
+    },
+    {
+     "title": "India's tax overhaul in 2026 brings new Income-tax Act and softer GST enforcement; investors seek LTCG and STT relief in Budget 2027-28",
+     "source": "PropNewsTime",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMXFqRm84NlEtUzhhM0dOdnVzdndYSnJTakNqWk95cGcyTmF1dHRqaElrWGZJeU5vYW5kSTJqb2JZbndOb1NtdFBsejVSR0daa2FQZUdNeUY2QXkyRmNZN01NeDFFYk42bXYwQ0JLSUs3U1F1RnlCRlJCTDhpWjVyOHNDd3kyUXdneHp3NVM2czI5RTdhYzJVckZ1bTdwNGF5Uk9WeVJZakx0SlJpX0VKb1ZOaVd1Nm9vUjBWTkxGUXpNQTJLT21ZMFRDQWh2clNzMG1nZEdUUnl4ZGxiTnFYY3l5U3dqRDh2bkN2OU83NnJyVWhhWnNpajBYenk3Ynhya1NkLVRMOFViSGxQdl96Z1l6b0Y?oc=5",
+     "time": "2026-12-29T17:30:00+05:30",
+     "tone": "neutral"
+    },
+    {
      "title": "Govt cites GST, enterprise surveys and revised methods behind changes in GDP estimates",
      "source": "cfo.economictimes.indiatimes.com",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLXRQVjBKUTBFaVZ4cE9GcFdlczEtOHc3VnUyUUVLV0NjMlRXM1BCTkltWGRmM0puV3VzX2hadGZYeldnV3J6QnZJYVZZRkZWS1pVdHRkVlY4dnJuNUdLRzdnbFdxajk1VmJOZlJnQ3NxTTc3Z2hfUXIxeUJsY1l2cjhhNC1DMjM2cEVRaTg5N0MzdFZrVXVxejJScDhjdGg4TEJIam1NRmhKU3phRjN2TzNlbWEwS3ExcWlCUTNNSjZtR21fNzc0VVNpZU9SM19kZWZsdEYyQ0JLOHhjMDhLbndlaFRoYXFPUDdFeFQtWXN2S2gw0gH6AUFVX3lxTE9sRmZTOHlDeE9TT1VYaFJpbWRpQ3A4YnZNeTFDU0FCZnFzWWw0Y3FUQnhZTnRGUUhKRVdfVkpvdkRieGs5QklkQV9SR0pEaG93S2hVOTNzdGQyNlZweHE5NnIyb2xOb3YtSmlwUEdXSlpGZ29JSW1HUGxOUmZXdlF3ZGJjb3NHUllZNG1FXzBwTUUzUW5YbGNFYTdpVmViS3VpMENqcnBpckdhYktrVjNLZlNvT25qSXBXTGw5WGpOMTBIdlNTVXFkMU5xazEwbndiVXFULXU4dlV5dWJrZ0RUWTRtVklVcWtNYmNJYjJYVU1tS2g3VUJjOEE?oc=5",
@@ -325,31 +346,10 @@
      "tone": "neutral"
     },
     {
-     "title": "Parliament clears three GST amendment bills scrapping arrest powers of tax officers",
-     "source": "Goa Chronicle",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2MxTWdoNkdZdW9UYkhBZ3o5NmZyZVVncEFlWERpNDVueURpQ0ZwTzFqaHB3R1o2aGFGQlg3SEtuZEpxSElkUDQtRFpYZ1hYUEY3dldtWEdXakVfYU9WWFVCcmlOT3V0ckZZd2pZUjJpYjlENl9ZSVZyUHEtXzFVMElaMFR1NzZycWpnS1l0ekNSempaYWQ2UzJ2Ny1kNm8wZ1l4aTh1WHZxRHdTanc?oc=5",
-     "time": "2026-12-29T08:44:37+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "P2P Crypto Trading in India: Income Tax, 1% TDS and GST Rules",
-     "source": "TaxGuru",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEJvSzNtRUJaQmFPbUs1dkk0U2hVZXExcm1pOTFnN3J0NHdFZWNVeFRpbFd3Wld1TFptN2o3Uk9FazlaRXZmRlFESFVtZGZ0Mm1kd0NTOFZ1Vi12cGpUeFRza2hBNC1ENXM0TzhudUtSenJsLS1VU3ZTR3lnWnJlQWQwTVBhaHJ5aHVueWotcTY2VmdUaUE?oc=5",
-     "time": "2026-12-28T15:42:12+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "Parliament approves 3 GST amendment bills",
-     "source": "The New Indian Express",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNWwxNkp3R000Y19UalVzWnJiMUd1UzdMcFFJdnpSdnllcGlNM05QYmgtTG1IbjIzc1J5YWMxODVTa0RKMFFDM0RDMVNyaXM4ZnVpNEd1SXBCcTAxOHNsaGFOTVZKR2lVQmhJSFgyWmJoY1RIYV9BUjRNZS1BVWtnU1duVW9kTkI5MVp6VFJBM1pBSjNwSUR5WDN30gGnAUFVX3lxTFBBd2tFaE5ISjdncy1YaGhYZ2Y0b1U5ZC16S2VLUHYxNzNnSkN2SWJlNlZRTGRHeTJGMlhrbFVaRVVON1Mxdk9rVFN4WVNuNkxiZ2g5Sjk3eFliMG81eEZ1Z1BQamNydFgwbzhwZF9HaTJ3V0VnLU5PYU5QM05vQkdrSVhHVy0wR29MVzhWXzZKU0RUYmdDNVpyVUlnVldKRmdmR1lZNHJ3?oc=5",
-     "time": "2026-12-28T19:33:31+05:30",
-     "tone": "neutral"
-    },
-    {
-     "title": "Parliament clears GST bills, raises prosecution threshold fivefold",
-     "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaFRlcHV3Wkhpak53MFlMV09SQUNzMm10dXZOVU1ZMVI3c0NLSkQza0tqLVlSdHlTY2JZX1dNUENRS21fSEFNUXlTTTRwNnE1NGc3NHVGV094NkVuMllvZVgwWFd1V252N2hnWl9vVURQWlVxVGFxVFVUVndTT0dtYUFlcXo1NFRMZUdtZ2pPakw5N3RTOHNNbFZHVGstM1AyS0tXaGJ5RnkxX1AzU08xQ0t5dFVCbmVIdGtjREJsUG00NDlWRVA1SmhqYTRudFhXUTJraTJfSjVZQkNSMDZfMmQyVUFCbkg3Y0FnZlROLTUxYmRxTzhkb3E3N3U5VzjSAYQCQVVfeXFMUEhBdlZxamlQLXdJQ3dEVFRRYUIwbUVrYWEyUnltd25ZLUFqYVJyRnA0MndBUWloQUZ2ZFR2SDd3dmdZdDJ2WWk5RGFXZVl2UmxodDBpZndrTzBvd0NvdVNCTTNfeFl3NmVhc0U1eUJqS0s1bnFBZHR3cFhkeTNwYXl4TTdFcGYxT1NLaGZ1YmFoX3ZVUl83ekE3MGpPWms0dEJkQXJYbXM4Y20yeFZaU2xYUnZNc1ZZQ21UUUNQNEJSYkFnV0RFc1FYdnQ3ZnM3NkJ4NG0tcTVJSVBId21RbV9PUmNNVTJVdTU3NGtROGlCU1dUdWZWY093V1lXM1NoZnpYdEE?oc=5",
-     "time": "2026-12-28T21:27:59+05:30",
+     "title": "Tractor cycle: More machines, or more mechanisation?",
+     "source": "AgroSpectrum India",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Yxb1NnZUswVVFmRG5oMDY0QzRGS2JWN1BEcVZLNGVEeE1fY1AzN0xUUTNKRUJQVnBxWnBIOUNYMHNqVGJHRnh0OEpObERRTURRRmk4YkFCd2VnSlBCeDN0OGFYdUhTdF9lOUdfcXlfR1JSSFBmQlFQc0dEMnNxcktrWHJTWThleWhPdWtnU1BmeEVFbkdKdTdxZVQ5X2R4T2d1NQ?oc=5",
+     "time": "2026-12-29T18:28:48+05:30",
      "tone": "neutral"
     }
    ]
