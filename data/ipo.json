@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T09:38:45+00:00",
- "updatedIST": "30 Dec 2026, 03:08 PM IST",
+ "updatedAt": "2026-12-30T10:00:32+00:00",
+ "updatedIST": "30 Dec 2026, 03:30 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -190,6 +190,25 @@
     {
      "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wSFZheC1ZajRfbjVERnAwanlaNl9UVlpmSlZNUFFzQUV5TEtjVTMxbFlBWFNkTEQ5QkpBYXVsRTN5ZGpRaFptUFJrOEZUVmJYSEZDU3FLNEtxbGk5M0NfZk9mb2pHLXlNQlEyR0J3?oc=5",
+     "when": "28 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Aragen Life Sciences",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5",
      "when": "28 Dec"
     }
    ],
