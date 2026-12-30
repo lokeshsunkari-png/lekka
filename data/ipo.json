@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T10:00:32+00:00",
- "updatedIST": "30 Dec 2026, 03:30 PM IST",
+ "updatedAt": "2026-12-30T17:36:04+00:00",
+ "updatedIST": "30 Dec 2026, 11:06 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -99,55 +99,15 @@
    "guess": "−15% to +5% (guess)"
   },
   {
-   "name": "Supreet Chemicals",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Supreet Chemicals IPO Subscription Status Day 2: Issue Subscribed 2.59 Times - HDFC Sky",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12UHpGX1kzUDdnMThJQnNiaERfSnhNWlMtS1Z5ZGdqcFF5cEd6dzNrSWFHT1VncEpOZlN3TVVMZTRhd244SXhGckFINmV2R3ZUcTZNRjRkOG54cU1iOHpXeUh4V3VYNW9ka2NyLWx6TFQ0dEV5b1FKMDBrVGE?oc=5",
-     "when": "23 Dec"
-    }
-   ],
-   "subscription": 2.59,
-   "score": 35,
-   "verdict": "SKIP",
-   "reasons": [
-    "subscribed 2.6× so far"
-   ],
-   "guess": "−15% to +5% (guess)"
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sagar Defence Engineering IPO Subscription Status Day 2: Issue Subscribed 0.27 Times - HDFC Sky",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVm5UaXlBbVhuYXRqRVpXN0xfSEJFLVZNSzFFUlBLWGZDUm1GVF9qOWFQTDdvdlNVaGxNbkd1dF9sMGdCQWRCQ1F6YjJ3bHBQT1ZHZTBqUjJhT3hLT0lGeDk2Z2l6WjdiVWFpTjFPRms5N0NsUnZZT1MyQjdmSlVKWWlXeDhJWlU?oc=5",
-     "when": "23 Dec"
-    }
-   ],
-   "subscription": 0.27,
-   "score": 35,
-   "verdict": "SKIP",
-   "reasons": [
-    "subscribed 0.3× so far"
-   ],
-   "guess": "−15% to +5% (guess)"
-  },
-  {
-   "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
+   "name": "Latest Mainboard",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
-     "when": "30 Dec"
+     "title": "Latest Mainboard IPO Listings: NSE & BSE Price Tracker - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKUEhSclpqa2xsM0xfMUF0VXg3czdUQWM2V2RubnhIZ0dUSEp5cjRFZU5TUVB4T0xTbUQ3RkNsNkJuOGJRMmo0S0h0NUtFaTlBTjlnTFdGbHZqeEdlV2h3dEg5bVo2RlJTaVdGLXMxR0xjZkMxbXlST3dQbnFjTVk?oc=5",
+     "when": "26 Dec"
     }
    ],
    "score": 50,
@@ -172,6 +132,25 @@
      "title": "India IPO Daily Market & IPO Updates | 29th December 2026 - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUW11ZzZBdldJWjNRVklJcE41cTBFMkRhem02ZE5VQjM3Ri1NVTFxaWFmOVU2R3JVa1hnRm00T0psS214YmZTRThYeVRPbEpzWFlSeDV6dHpLejBiRXVBOVdMN0piTTU4ZEdjYkQ2TXFHeGNWUW1fM192YzR4VVNNbGpEYnJ4RzJSMm5CdXJLYXFqUUprbXJz?oc=5",
      "when": "29 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
+     "when": "30 Dec"
     }
    ],
    "score": 50,
