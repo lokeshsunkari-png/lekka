@@ -1,43 +1,43 @@
 {
- "updatedAt": "2026-12-30T17:51:01+00:00",
- "updatedIST": "30 Dec 2026, 11:21 PM IST",
+ "updatedAt": "2026-12-30T23:50:37+00:00",
+ "updatedIST": "31 Dec 2026, 05:20 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
    "last": 25078.65,
-   "prev": 25274.85,
-   "chgPct": -0.78,
+   "prev": 25390.65,
+   "chgPct": -1.23,
    "high52": 26328.55,
    "low52": 22231.8,
    "offHighPct": -4.75,
-   "chg30Pct": -4.1
+   "chg30Pct": -2.06
   },
   "sensex": {
    "last": 81642.69,
-   "prev": 82181.98,
-   "chgPct": -0.66,
+   "prev": 82519.08,
+   "chgPct": -1.06,
    "high52": 85762.01,
    "low52": 71593.24,
    "offHighPct": -4.8,
-   "chg30Pct": -3.97
+   "chg30Pct": -2.04
   },
   "vix": {
    "last": 13.39,
-   "prev": 13.1,
-   "chgPct": 2.19,
+   "prev": 12.95,
+   "chgPct": 3.37,
    "high52": 27.89,
    "low52": 9.45,
    "offHighPct": -52.0,
-   "chg30Pct": -17.16
+   "chg30Pct": -19.11
   },
   "brent": {
-   "last": 84.94,
+   "last": 85.46,
    "prev": 89.37,
-   "chgPct": -4.96,
+   "chgPct": -4.38,
    "high52": 118.35,
    "low52": 59.96,
-   "offHighPct": -28.23,
-   "chg30Pct": -11.21
+   "offHighPct": -27.79,
+   "chg30Pct": -10.66
   },
   "usdinr": {
    "last": 93.67,
@@ -49,33 +49,26 @@
    "chg30Pct": 0.74
   },
   "gold": {
-   "last": 115865.5,
+   "last": 116029.63,
    "prev": 117004.62,
-   "chgPct": -0.97,
+   "chgPct": -0.83,
    "high52": 174591.03,
    "low52": 115402.62,
-   "offHighPct": -33.64,
-   "chg30Pct": -3.72,
-   "usdOz": 3529.5
+   "offHighPct": -33.54,
+   "chg30Pct": -3.58,
+   "usdOz": 3534.5
   },
   "silver": {
-   "last": 133149.3,
+   "last": 133444.75,
    "prev": 135030.33,
-   "chgPct": -1.39,
+   "chgPct": -1.17,
    "high52": 377781.6,
    "low52": 131481.64,
-   "offHighPct": -64.75,
-   "chg30Pct": -5.49,
-   "usdOz": 40.56
+   "offHighPct": -64.68,
+   "chg30Pct": -5.28,
+   "usdOz": 40.65
   }
  },
- "alerts": [
-  {
-   "id": "oil-low-20261230",
-   "level": "good",
-   "title": "Brent crude $85",
-   "body": "Lower oil helps India: inflation, rupee and stocks. No change to your plan."
-  }
- ],
+ "alerts": [],
  "note": "Gold/silver = international price × USD/INR × India duty+GST factor (estimate). Jeweller rates differ by city and making charges."
 }
