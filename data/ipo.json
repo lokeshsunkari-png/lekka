@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T01:59:56+00:00",
- "updatedIST": "30 Dec 2026, 07:29 AM IST",
+ "updatedAt": "2026-12-30T09:38:45+00:00",
+ "updatedIST": "30 Dec 2026, 03:08 PM IST",
  "ipos": [
   {
    "name": "Carlsberg India",
@@ -74,6 +74,51 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Transline Technologies",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN1ZHUXlZZUNLV29Nd093NlNJRjgzZWF5N19fWWFvTElyZ1A2cTdxbUpjTFJjdkNkNEN3LXpuRVpYVWV2c2NPTUNFVGtPV01WelRaQ2EzdVFJdXVVVnRDYUljVHlnZjNjbHZEZWJ2d2E2SmNxTjFwWkp2cTFNMTRDbjN5RnFNV3N5QU5lNjM1RmVTY3NXdDZPdlA4b0pfTi1PRDdOTk5tQzlXVUdSUDNKS0NzOGFfVU0yUmtodk54WnNUaTd5REFuY3BnSVBlMlpGQTJ2eURzcnRHbUZfRW1WS3VoNU9pWU5PWVhmRXprRHE1b0pVX2Nfd0c3V0YwRjdJ0gGGAkFVX3lxTFA2WFhXTzNIeEJsUi0tSDIzdzJoWUY3dGp6bVFOanhLMnpCc2h2LWl5aE9CRzJrOVZjeHFUaE8tNGlIOGNQZmQ5dVZXTW9LeVZHZ2xjc2FOQmc5Yi1DVWFDS3Jmc09fQWgwVEN0SHY4YUlSOHBJRHFzU3I2TjdRWTZMX0hNYzg2MXJpMkM5cTQwUGRadm54c2NIRl82ZVd0QUsybmItM0J2ak5YOURXTE5JZHh1Z2NnRUQydGV2MGdYREZSY3dwazlIZ3hFMXRhbVQyUnVoME1MOXk2Q204VHJ2M0Fxc1ZUeTBpOTdwWHlvR1d2Wm1wV0hFaFAxdkRKT2pURWROcWc?oc=5",
+     "when": "26 Dec"
+    },
+    {
+     "title": "Transline Technologies IPO Day 1: Issue subscribed 1.63 times: Should you subscribe? - ET Now",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZzl5UDMwdXE3bVlIcUkwZExtYi1IcFd5aHcza1lHZGl5NjdlYTZlekhpQ1Foc0RXSTk2eDFfNDdKVDBFU2t4MWJEUHp0Q0FNOWtnbTR6MV8yNEltZ2dtc2NoNW9oOTBxRm9RZ2RaYmFyemxyM1FRdm5vY3BzMVFhNlp0VzMxcnNFZGtFSi1WSmE0dUtJMVdhOWZPaF93WjQ1YmlUeDFQQ1NMUUtxQTZfSFhjUUljNFFIVE9kS0dpTTdPTkhPTm1DNUZucW5mb0xxdVZn0gHYAUFVX3lxTE5jUE1ZTzBVbk95ZmFtRE5TZXEyR0JqXzdraF9uTHBzUngwcGh2RmdMWm9pZXpJd21tM1pZcWUzclpVQjFGX1FweXh3TU1rcmdqYmFDNFprOEQ3NzY2LUtsZHdBTmFEMFlwcVpYNVFtdG4wRlZXN3oyZTh0alZ4OFBWTGNWeDh5RGIzM3dSRHpWeG55SVhnNUl5OWZ0Snd1T0RXMllxTUZ1MW9oRFMzdkxyZDJDd0Z5bGZiSjc0OFlQczdTOUE4RklJQTVxbEd3RHFsUmRVdFdVeQ?oc=5",
+     "when": "28 Dec"
+    }
+   ],
+   "subscription": 1.63,
+   "score": 35,
+   "verdict": "SKIP",
+   "reasons": [
+    "subscribed 1.6× so far"
+   ],
+   "guess": "−15% to +5% (guess)"
+  },
+  {
+   "name": "Supreet Chemicals",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Supreet Chemicals IPO Subscription Status Day 2: Issue Subscribed 2.59 Times - HDFC Sky",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12UHpGX1kzUDdnMThJQnNiaERfSnhNWlMtS1Z5ZGdqcFF5cEd6dzNrSWFHT1VncEpOZlN3TVVMZTRhd244SXhGckFINmV2R3ZUcTZNRjRkOG54cU1iOHpXeUh4V3VYNW9ka2NyLWx6TFQ0dEV5b1FKMDBrVGE?oc=5",
+     "when": "23 Dec"
+    }
+   ],
+   "subscription": 2.59,
+   "score": 35,
+   "verdict": "SKIP",
+   "reasons": [
+    "subscribed 2.6× so far"
+   ],
+   "guess": "−15% to +5% (guess)"
+  },
+  {
    "name": "Sagar Defence Engineering",
    "status": "open",
    "sme": false,
@@ -94,32 +139,13 @@
    "guess": "−15% to +5% (guess)"
   },
   {
-   "name": "Transline Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive - Livemint",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN1ZHUXlZZUNLV29Nd093NlNJRjgzZWF5N19fWWFvTElyZ1A2cTdxbUpjTFJjdkNkNEN3LXpuRVpYVWV2c2NPTUNFVGtPV01WelRaQ2EzdVFJdXVVVnRDYUljVHlnZjNjbHZEZWJ2d2E2SmNxTjFwWkp2cTFNMTRDbjN5RnFNV3N5QU5lNjM1RmVTY3NXdDZPdlA4b0pfTi1PRDdOTk5tQzlXVUdSUDNKS0NzOGFfVU0yUmtodk54WnNUaTd5REFuY3BnSVBlMlpGQTJ2eURzcnRHbUZfRW1WS3VoNU9pWU5PWVhmRXprRHE1b0pVX2Nfd0c3V0YwRjdJ0gGGAkFVX3lxTFA2WFhXTzNIeEJsUi0tSDIzdzJoWUY3dGp6bVFOanhLMnpCc2h2LWl5aE9CRzJrOVZjeHFUaE8tNGlIOGNQZmQ5dVZXTW9LeVZHZ2xjc2FOQmc5Yi1DVWFDS3Jmc09fQWgwVEN0SHY4YUlSOHBJRHFzU3I2TjdRWTZMX0hNYzg2MXJpMkM5cTQwUGRadm54c2NIRl82ZVd0QUsybmItM0J2ak5YOURXTE5JZHh1Z2NnRUQydGV2MGdYREZSY3dwazlIZ3hFMXRhbVQyUnVoME1MOXk2Q204VHJ2M0Fxc1ZUeTBpOTdwWHlvR1d2Wm1wV0hFaFAxdkRKT2pURWROcWc?oc=5",
-     "when": "26 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ETHospitalityWorld",
+     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
      "when": "30 Dec"
     }
@@ -156,44 +182,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Svatantra Microfin",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Svatantra Microfin IPO: Dates, Price Band, Details & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BdHVUbE1BcnpmNzdTVUpway1aUHNMeGlDSkRkSHlId1FmTWQ0WTg5TElSZENMMWlmT25KRVFCS010VGw1WWpkQU1BaHBsakxGNXgzU204RjM1SGNyRWV2ZENRZ2xNRHM?oc=5",
-     "when": "23 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Sillverton Industries",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Sillverton Industries IPO, Date, Price Band & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTEtWQ3c5V0dhVERibDRHYkVYSThfcTZ5LVJUM0REbHZMYzNkMkc3Y1p6LUJwUXA4dTEyQXpjN2F2WE9aR1p1QjBJejZCWlFxUUx2V2xiWFRqajR3Y293RzBCQ01DN081NG5N?oc=5",
-     "when": "23 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Apar Advertisers",
    "status": "upcoming",
    "sme": false,
@@ -202,25 +190,6 @@
     {
      "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wSFZheC1ZajRfbjVERnAwanlaNl9UVlpmSlZNUFFzQUV5TEtjVTMxbFlBWFNkTEQ5QkpBYXVsRTN5ZGpRaFptUFJrOEZUVmJYSEZDU3FLNEtxbGk5M0NfZk9mb2pHLXlNQlEyR0J3?oc=5",
-     "when": "28 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Aragen Life Sciences",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5",
      "when": "28 Dec"
     }
    ],
