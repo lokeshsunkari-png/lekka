@@ -1,38 +1,18 @@
 {
- "updatedAt": "2026-12-30T23:50:38+00:00",
- "updatedIST": "31 Dec 2026, 05:20 AM IST",
+ "updatedAt": "2026-12-31T06:57:53+00:00",
+ "updatedIST": "31 Dec 2026, 12:27 PM IST",
  "ipos": [
-  {
-   "name": "Carlsberg India",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Carlsberg India IPO Subscription Status: Subscribed 64.75x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOLVZoTWl0cjRPeWRmYUk3d2k3NXRzZG9MY3VRM2M2a1dmdGpmSklOSjhVSmY1RTZxQ19wTHdEd3FaMllKNXFkdU0yanpiMkRuamU0YlVCVWZ0dXNDVlpQNnUzd2Y5V09rYlJzcw?oc=5",
-     "when": "24 Dec"
-    },
-    {
-     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "24 Dec"
-    }
-   ],
-   "subscription": 64.75,
-   "score": 75,
-   "verdict": "CONSIDER (5% bucket only)",
-   "reasons": [
-    "subscribed 64.8× so far"
-   ],
-   "guess": "+15% to +40% (guess)"
-  },
   {
    "name": "Anjali Labtech",
    "status": "open",
    "sme": false,
    "source": "news",
    "headlines": [
+    {
+     "title": "Anjali Labtech IPO: Dates, Price Band, Details & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSUNVelBMSlhMNTlRTW0wV3VIYXVkcXphaUdDaUZ3SHRIbTdtVDhBTUgxbEE3TEpFVDhuakdNWDlCRWh4eUhNdmpacHNKQWJWdVM5X0dxRlF1MHZwSGg3Zk93?oc=5",
+     "when": "28 Dec"
+    },
     {
      "title": "Anjali Labtech IPO Subscription Status: Subscribed 103.27x - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUG9RaFA0QU95Tm5jMjNuMTd5dlprNFN2d3o1WDNEWkZ6eUd0clR4UVJpZmJBYU9kZVdRLTJyeWY2eUM1RDdGVUdBZEVlLWJIaHh0RTg5b2xVOEJoWFplMnFaS3cxZm80aURMV3cxbW0?oc=5",
@@ -58,6 +38,11 @@
    "sme": false,
    "source": "news",
    "headlines": [
+    {
+     "title": "Oswal Cables IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VOWtscUZ2VHdQb3c3WWZ6S09IcWIzNzRtNHNnb1ZXY3NUcGVBUmFUUktqbEJhZGFuX1lmdVQzRFFmZUo1ZlpoYW1LVVoyWjB2S0s5am5rUVZ0R3gyUm1Z?oc=5",
+     "when": "28 Dec"
+    },
     {
      "title": "Oswal Cables IPO opens on December 28: Should you subscribe? Check 5 key details - ET Now",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUxiVDhvOTV6N0F5aTVLcElSZ2pPWGotOVVSSHcwZGhxbWN2dVZoZlVxQWgzY096bno3TENFQlZaN0xPdFUzNUp4Q2luOHdicWs2NUdkemI3NUh2SmRzNEdjZUthNVpxVnFqNjNIbFkxMHdDUXBnVW53RFl1NTlKM2dpR1RWLVNueXBHNDN0dm5oV1EwbVJ1OVR6ckswZ05mT3FYUnpJRjlqd3RmcXM3NF9Rdkhqc3ZzZnVyUDZXeEttZnRHSXRkdHdaZk9oc0HSAdQBQVVfeXFMUG5VVml3VzEySk50NUI3NTJjTENHZkNqMUZET2szNGNRbWk4WGxtLTBVSkpCdDdnYzlsbEctbE1aM0dPUnd4Uk5XRTBVb2xnTWlKcmJHUlFKUjRCTnV5Z2o5ZlZ1LW5zcFhjdGJGZ2xQUTRqSjh6NWViRU1PaC04bm0wZHJXeUJNMWNLM3hNQ1dBYWhwSTMwbGdjYVlqU1FvMXM0eGxHbHhXTVA4c0J3WG9QS1BtYkE0T2JGTWFTcm9oQXhnSnhNaU9WWGMwZE91ZXdyQlk?oc=5",
@@ -123,6 +108,44 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
+     "when": "30 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Carlsberg India",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
+     "when": "24 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "India",
    "status": "upcoming",
    "sme": false,
@@ -152,25 +175,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
-     "when": "30 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Apar Advertisers",
    "status": "upcoming",
    "sme": false,
@@ -179,25 +183,6 @@
     {
      "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wSFZheC1ZajRfbjVERnAwanlaNl9UVlpmSlZNUFFzQUV5TEtjVTMxbFlBWFNkTEQ5QkpBYXVsRTN5ZGpRaFptUFJrOEZUVmJYSEZDU3FLNEtxbGk5M0NfZk9mb2pHLXlNQlEyR0J3?oc=5",
-     "when": "28 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Aragen Life Sciences",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5",
      "when": "28 Dec"
     }
    ],
