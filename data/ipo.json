@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T06:57:53+00:00",
- "updatedIST": "31 Dec 2026, 12:27 PM IST",
+ "updatedAt": "2026-12-31T09:55:11+00:00",
+ "updatedIST": "31 Dec 2026, 03:25 PM IST",
  "ipos": [
   {
    "name": "Anjali Labtech",
@@ -31,6 +31,26 @@
     "subscribed 103.3× so far"
    ],
    "guess": "+15% to +40% (guess)"
+  },
+  {
+   "name": "Supreet Chemicals",
+   "status": "open",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Supreet Chemicals IPO Subscription Status Day 3: Issue Subscribed 45.23 Times - HDFC Sky",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHVnBvLXktU2xyYk4wTnJxcFVhbU0tZHhwNWlFZ2J2S3BLWWdSaXp6MjFVYmtEaVdHRmRUalp0V1NFR0dudHpJSHVyVmZwalJCX2VhZDlDYmRXaWZzcnlqVERXekNlMnFLTnZvRjNqbTBXRTU1ZkFRMzYyNDg?oc=5",
+     "when": "24 Dec"
+    }
+   ],
+   "subscription": 45.23,
+   "score": 65,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "subscribed 45.2× so far"
+   ],
+   "guess": "0% to +20% (guess)"
   },
   {
    "name": "Oswal Cables",
@@ -108,15 +128,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
+   "name": "After a Rs 2 lakh crore",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
-     "when": "30 Dec"
+     "title": "After a Rs 2 lakh crore IPO party, can Dalal Street handle twice the rush in 2027? - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcGRSU3FQNDI2QmZTUlNXOUtWTG92TUJKTHVLbkZrV1BhX3J5WmduV2gxY0pxSlVhbW5TOUV0TEFBcEVDSDJOejd4R0VNZmo0Wm1BcFczR21lVjlkaUJ3RGFkNGVDOUxEVkxCbzdQQ0UxbE81cm9LWmNqaHA0YXRReW9PMmFjeW9YZi05Qzk5UFRwUW5teHJpNmV4SHlKbGlGNWpHTV8xc2tIaVhLQTZwUDlXbUNyY3UyUEdLZkhkOFpkd1VyWVZ6WnpyZ0VvTzYzYlluZmJGQ3RlekwzWnRVNmU2Y1VSV1pibUHSAe8BQVVfeXFMTlR2V3k1TkJVMWlnN3NCeXJuMmhpVEJobFU4U0pmaF83cG15aFNYYm5NLWhSZHBjaDJuMUxhTm9UXzJxQXlyYmFST3R5dXYwNTZac1FsZVJ3WjZrQ3lJN1Y0NE1aX3JRUW93SEZxaUZyb0JwSkJTeHBONU5CQjMwVVZVcGctak54MFFIbFZfa2VaUnRoTEYxOHg2ekp1cG1mc1NleXBfYlBxbzkzUWNRRWhtY0NiaDZkNTdUa0tmVU9lYy11R3pSSEFXMDN3Q1pKZkFtZ3hwV1J0NnBVN1dXS1h1ZW1pbU5QRDV3dVgxRWM?oc=5",
+     "when": "31 Dec"
     }
    ],
    "score": 50,
@@ -127,15 +147,15 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Carlsberg India",
+   "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Carlsberg India IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5",
-     "when": "24 Dec"
+     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
+     "when": "30 Dec"
     }
    ],
    "score": 50,
@@ -175,6 +195,25 @@
    "guess": "unknown until bids come in"
   },
   {
+   "name": "December",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "December IPO Allotments Set Four Listings for 30 December - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeW96Sm9NVWpOdFFTZFlucUpsMUJIaFhWUU9rc1p1QTNqUzJwMEFZeEs4ZmRjTy03TVBwRTZxSk16a3hPOFR2VWh0bWdJYy04WFlPY0U5SzVPeEliV1hSM1A4RUlONHdJbEMyZkVLVzhlcVdqaGFaaHFmY2UzT25mcHpwOUxPUQ?oc=5",
+     "when": "29 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
    "name": "Apar Advertisers",
    "status": "upcoming",
    "sme": false,
@@ -183,6 +222,25 @@
     {
      "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wSFZheC1ZajRfbjVERnAwanlaNl9UVlpmSlZNUFFzQUV5TEtjVTMxbFlBWFNkTEQ5QkpBYXVsRTN5ZGpRaFptUFJrOEZUVmJYSEZDU3FLNEtxbGk5M0NfZk9mb2pHLXlNQlEyR0J3?oc=5",
+     "when": "28 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Aragen Life Sciences",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5",
      "when": "28 Dec"
     }
    ],
