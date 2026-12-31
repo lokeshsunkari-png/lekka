@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T15:31:51+00:00",
- "updatedIST": "31 Dec 2026, 09:01 PM IST",
+ "updatedAt": "2026-12-31T17:34:31+00:00",
+ "updatedIST": "31 Dec 2026, 11:04 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -31,13 +31,13 @@
    "chg30Pct": -15.11
   },
   "brent": {
-   "last": 89.88,
+   "last": 89.99,
    "prev": 87.03,
-   "chgPct": 3.27,
+   "chgPct": 3.4,
    "high52": 118.35,
    "low52": 59.96,
-   "offHighPct": -24.06,
-   "chg30Pct": -5.18
+   "offHighPct": -23.96,
+   "chg30Pct": -5.06
   },
   "usdinr": {
    "last": 93.58,
@@ -49,24 +49,24 @@
    "chg30Pct": 1.42
   },
   "gold": {
-   "last": 118164.94,
+   "last": 117853.39,
    "prev": 115882.45,
-   "chgPct": 1.97,
+   "chgPct": 1.7,
    "high52": 174413.97,
    "low52": 115285.59,
-   "offHighPct": -32.25,
-   "chg30Pct": -0.68,
-   "usdOz": 3603.2
+   "offHighPct": -32.43,
+   "chg30Pct": -0.94,
+   "usdOz": 3593.7
   },
   "silver": {
-   "last": 142065.53,
+   "last": 140261.84,
    "prev": 132076.34,
-   "chgPct": 7.56,
+   "chgPct": 6.2,
    "high52": 377398.47,
    "low52": 131348.3,
-   "offHighPct": -62.36,
-   "chg30Pct": 1.22,
-   "usdOz": 43.32
+   "offHighPct": -62.83,
+   "chg30Pct": -0.07,
+   "usdOz": 42.77
   }
  },
  "alerts": [],
