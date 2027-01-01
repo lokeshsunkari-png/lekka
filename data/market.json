@@ -1,34 +1,34 @@
 {
- "updatedAt": "2027-01-01T18:21:27+00:00",
- "updatedIST": "01 Jan 2027, 11:51 PM IST",
+ "updatedAt": "2027-01-01T20:11:46+00:00",
+ "updatedIST": "02 Jan 2027, 01:41 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
    "last": 25275.5,
-   "prev": 25309.9,
-   "chgPct": -0.14,
+   "prev": 25078.65,
+   "chgPct": 0.78,
    "high52": 26328.55,
    "low52": 22231.8,
    "offHighPct": -4.0,
-   "chg30Pct": -1.54
+   "chg30Pct": -2.39
   },
   "sensex": {
    "last": 82228.83,
-   "prev": 82249.19,
-   "chgPct": -0.02,
+   "prev": 81546.42,
+   "chgPct": 0.84,
    "high52": 85762.01,
    "low52": 71593.24,
    "offHighPct": -4.12,
-   "chg30Pct": -1.68
+   "chg30Pct": -2.67
   },
   "vix": {
    "last": 13.37,
-   "prev": 13.37,
-   "chgPct": -0.04,
+   "prev": 13.39,
+   "chgPct": -0.19,
    "high52": 27.89,
    "low52": 9.45,
    "offHighPct": -52.08,
-   "chg30Pct": -16.99
+   "chg30Pct": -15.25
   },
   "brent": {
    "last": 90.26,
