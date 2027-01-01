@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T11:32:41+00:00",
- "updatedIST": "01 Jan 2027, 05:02 PM IST",
+ "updatedAt": "2027-01-01T18:21:28+00:00",
+ "updatedIST": "01 Jan 2027, 11:51 PM IST",
  "ipos": [
   {
    "name": "Anjali Labtech",
@@ -37,11 +37,6 @@
      "title": "Oswal Cables IPO, Date, Price Band & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VOWtscUZ2VHdQb3c3WWZ6S09IcWIzNzRtNHNnb1ZXY3NUcGVBUmFUUktqbEJhZGFuX1lmdVQzRFFmZUo1ZlpoYW1LVVoyWjB2S0s5am5rUVZ0R3gyUm1Z?oc=5",
      "when": "28 Dec"
-    },
-    {
-     "title": "Oswal Cables IPO opens on December 28: Should you subscribe? Check 5 key details - ET Now",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUxiVDhvOTV6N0F5aTVLcElSZ2pPWGotOVVSSHcwZGhxbWN2dVZoZlVxQWgzY096bno3TENFQlZaN0xPdFUzNUp4Q2luOHdicWs2NUdkemI3NUh2SmRzNEdjZUthNVpxVnFqNjNIbFkxMHdDUXBnVW53RFl1NTlKM2dpR1RWLVNueXBHNDN0dm5oV1EwbVJ1OVR6ckswZ05mT3FYUnpJRjlqd3RmcXM3NF9Rdkhqc3ZzZnVyUDZXeEttZnRHSXRkdHdaZk9oc0HSAdQBQVVfeXFMUG5VVml3VzEySk50NUI3NTJjTENHZkNqMUZET2szNGNRbWk4WGxtLTBVSkpCdDdnYzlsbEctbE1aM0dPUnd4Uk5XRTBVb2xnTWlKcmJHUlFKUjRCTnV5Z2o5ZlZ1LW5zcFhjdGJGZ2xQUTRqSjh6NWViRU1PaC04bm0wZHJXeUJNMWNLM3hNQ1dBYWhwSTMwbGdjYVlqU1FvMXM0eGxHbHhXTVA4c0J3WG9QS1BtYkE0T2JGTWFTcm9oQXhnSnhNaU9WWGMwZE91ZXdyQlk?oc=5",
-     "when": "25 Dec"
     },
     {
      "title": "Oswal Cables IPO opens today: price band ₹100 to ₹106, ₹435 crore issue, anchor investors put in ₹130.5 crore - Business Upturn",
@@ -82,6 +77,25 @@
     "subscribed 1.6× so far"
    ],
    "guess": "−15% to +5% (guess)"
+  },
+  {
+   "name": "January 2027 Indian",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "January 2027 Indian IPO Calendar Has No Mainboard Dates Yet - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdF80Mmk3ZlU5RVk3bUVDRkJ3ZU5WVDE5NFcwTGh6djRFZExXcHBGZy1OemY5UVY1OU5aRVJqZkJnSXJvUlhkWGdLV2hSUVY4bk9kWlBHQ2xjcVdyNjRKZjlHT0tnVUF6ZFRfSjV4MmV2dE0taTZBQnJaTU1JbC13ZUVoVno0Zw?oc=5",
+     "when": "01 Jan"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
   },
   {
    "name": "Latest Mainboard",
@@ -159,25 +173,6 @@
     {
      "title": "Apar Advertisers IPO Date, Review, Price, Allotment Details - IPO Watch",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wSFZheC1ZajRfbjVERnAwanlaNl9UVlpmSlZNUFFzQUV5TEtjVTMxbFlBWFNkTEQ5QkpBYXVsRTN5ZGpRaFptUFJrOEZUVmJYSEZDU3FLNEtxbGk5M0NfZk9mb2pHLXlNQlEyR0J3?oc=5",
-     "when": "28 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "Aragen Life Sciences",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Aragen Life Sciences IPO Date, Review, Price, Allotment Details - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSXdiMVBLektoSVRHaWN2VkUwQWFjbVFTcF94bWo3U3dCcl9wUlVSd3dVVEQyeG9URi1jUnktVFIwcDdNLVRhTnhralY2MkYyUnV5TWstTy1XLVRyX0lobHZXSQ?oc=5",
      "when": "28 Dec"
     }
    ],
