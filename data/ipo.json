@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T22:00:07+00:00",
- "updatedIST": "01 Jan 2027, 03:30 AM IST",
+ "updatedAt": "2027-01-01T02:57:24+00:00",
+ "updatedIST": "01 Jan 2027, 08:27 AM IST",
  "ipos": [
   {
    "name": "Anjali Labtech",
@@ -103,25 +103,6 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "After a Rs 2 lakh crore",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "After a Rs 2 lakh crore IPO party, can Dalal Street handle twice the rush in 2027? - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcGRSU3FQNDI2QmZTUlNXOUtWTG92TUJKTHVLbkZrV1BhX3J5WmduV2gxY0pxSlVhbW5TOUV0TEFBcEVDSDJOejd4R0VNZmo0Wm1BcFczR21lVjlkaUJ3RGFkNGVDOUxEVkxCbzdQQ0UxbE81cm9LWmNqaHA0YXRReW9PMmFjeW9YZi05Qzk5UFRwUW5teHJpNmV4SHlKbGlGNWpHTV8xc2tIaVhLQTZwUDlXbUNyY3UyUEdLZkhkOFpkd1VyWVZ6WnpyZ0VvTzYzYlluZmJGQ3RlekwzWnRVNmU2Y1VSV1pibUHSAe8BQVVfeXFMTlR2V3k1TkJVMWlnN3NCeXJuMmhpVEJobFU4U0pmaF83cG15aFNYYm5NLWhSZHBjaDJuMUxhTm9UXzJxQXlyYmFST3R5dXYwNTZac1FsZVJ3WjZrQ3lJN1Y0NE1aX3JRUW93SEZxaUZyb0JwSkJTeHBONU5CQjMwVVZVcGctak54MFFIbFZfa2VaUnRoTEYxOHg2ekp1cG1mc1NleXBfYlBxbzkzUWNRRWhtY0NiaDZkNTdUa0tmVU9lYy11R3pSSEFXMDN3Q1pKZkFtZ3hwV1J0NnBVN1dXS1h1ZW1pbU5QRDV3dVgxRWM?oc=5",
-     "when": "31 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
    "status": "upcoming",
    "sme": false,
@@ -160,25 +141,6 @@
      "title": "India IPO Daily Market & IPO Updates | 30th December 2026 - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPenN5RnotUTVYOVJqQTFjOUNZT3NyUzFzd2NnWHZoT2pLaHkwbkVaOTVoamh4Q3dMS0NLVEVSUGFISXBWTmlXU28zY1Q2RGx5UDA3UllHT01XVW5jbVllOXlIZWhrZG5oMEVOaVNwMnRkTFNydXBfV3BHWFdBZEVLRFdWZW5nR0pLS1RCN2NmeElWNFkwQWxZ?oc=5",
      "when": "30 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "December",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "December IPO Allotments Set Four Listings for 30 December - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeW96Sm9NVWpOdFFTZFlucUpsMUJIaFhWUU9rc1p1QTNqUzJwMEFZeEs4ZmRjTy03TVBwRTZxSk16a3hPOFR2VWh0bWdJYy04WFlPY0U5SzVPeEliV1hSM1A4RUlONHdJbEMyZkVLVzhlcVdqaGFaaHFmY2UzT25mcHpwOUxPUQ?oc=5",
-     "when": "29 Dec"
     }
    ],
    "score": 50,
