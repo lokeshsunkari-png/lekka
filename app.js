@@ -295,8 +295,8 @@ $("#addPane").addEventListener("click",async ev=>{
     if(d.pay&&d.type!=="transfer") d.acct=acctForPay(d.pay);
     if(!d.note) d.note=d.category||TYPES[d.type];
     const clean={...d}; Object.keys(clean).forEach(k=>{ if(clean[k]===undefined||clean[k]==="") delete clean[k]; });
-    closeSheet("#addSheet");
-    if(editId){ const e=entries.find(x=>x.id===editId); if(e){ Object.keys(e).forEach(k=>{ if(!["id","ts"].includes(k)) delete e[k]; }); Object.assign(e,clean); renderAll(); await putEntry(e); toast("Updated"); } }
+    const id=editId; closeSheet("#addSheet");   /* closeSheet clears editId, so keep it first */
+    if(id){ const e=entries.find(x=>x.id===id); if(e){ Object.keys(e).forEach(k=>{ if(!["id","ts"].includes(k)) delete e[k]; }); Object.assign(e,clean); renderAll(); await putEntry(e); toast("Updated"); } }
     else { await addEntries([clean]); afterSaveToast([clean]); } }
 });
 function afterSaveToast(list){ const sp=list.filter(e=>e.type==="expense").reduce((s,e)=>s+e.amount,0); const st=monthStats();
