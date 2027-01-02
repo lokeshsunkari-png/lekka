@@ -98,7 +98,7 @@ def main():
         mood = "bad" if tones.count("bad") >= 3 else "good" if tones.count("good") >= 3 else "mixed"
         topics.append({"key": key, "icon": icon, "means": means, "rule": rule, "mood": mood, "items": its})
     if not any(t["items"] for t in topics):
-        print("No news fetched — keeping previous news.json", file=sys.stderr)
+        print("::warning::News agent: no news fetched, previous news.json kept")
         return 0
     out = {"updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "updatedIST": datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"),

@@ -94,6 +94,15 @@ Free limits (50,000 reads / 20,000 writes per day) roju 100s of entries ki kuda 
 
 ---
 
+## 🔐 Security notes
+
+- App code ippudu `app.js` lo undi. `index.html` tho paatu rendu files upload cheyyandi. Code marchina prathi sari `sw.js` lo `VER` number penchandi.
+- Kotha website nunchi data kavali ante `index.html` lo **Content-Security-Policy** ki aa address add cheyyali, lekapothe block avutundi.
+- App PIN casual ga chuse vallani matrame aaputundi. Data encrypted kaadu, kabatti phone screen lock strong ga pettandi. Backup file kuda plain text, evariki pampakandi.
+- Firebase files `vendor/` lo unnayi (version 13.5.1). Tests: `cd tests && npm install && npm test`.
+
+---
+
 ## 🛰️ The agents
 
 | Agent | Runs | What it brings | Your phone uses it for |

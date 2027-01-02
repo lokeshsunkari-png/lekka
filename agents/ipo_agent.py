@@ -164,7 +164,7 @@ def main():
         pass
     items = nse_issues() or news_issues()
     if not items:
-        print("No IPO data — keeping previous ipo.json", file=sys.stderr)
+        print("::warning::IPO agent: no data, previous ipo.json kept")
         return 0
     out = []
     for x in items:
@@ -178,7 +178,7 @@ def main():
     json.dump({"updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                "updatedIST": datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"), "ipos": out,
                "note": "Rule-based first look. Listing guesses are rough ranges from subscription history, not predictions."},
-              open(os.path.join(OUT, "ipo.json"), "w"), indent=1, ensure_ascii=False)
+              open(os.path.join(OUT, "ipo.json"), "w"), indent=1, ensure_ascii=False, allow_nan=False)
     print("ipo.json:", len(out), "issues")
     return 0
 

@@ -1,7 +1,7 @@
 /* Lekka service worker: app works fully offline; agents' data refreshes when online. */
-const VER = "lekka-v1";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(VER).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
+const VER = "lekka-v2";
+const SHELL = ["./", "./index.html", "./app.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
+self.addEventListener("install", e => { e.waitUntil(caches.open(VER).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VER && !k.startsWith("lekka-data")).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
@@ -12,7 +12,7 @@ self.addEventListener("fetch", e => {
       .catch(() => caches.match(e.request)));
     return;
   }
-  if (u.origin === location.origin || /fonts\.(googleapis|gstatic)\.com|gstatic\.com\/firebasejs/.test(u.host + u.pathname)) {
+  if (u.origin === location.origin || /^fonts\.(googleapis|gstatic)\.com$/.test(u.host)) {
     e.respondWith(caches.match(e.request).then(hit => {   // cache first, update in background
       const net = fetch(e.request).then(r => { if (r.ok || r.type === "opaque") { const c = r.clone(); caches.open(VER).then(x => x.put(e.request, c)); } return r; }).catch(() => hit);
       return hit || net;

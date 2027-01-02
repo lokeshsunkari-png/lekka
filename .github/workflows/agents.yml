@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: lekka-agents
+  group: lekka-agents-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -21,18 +21,24 @@ jobs:
     env:
       GOLD_PREMIUM: "1.09"        # India import duty + GST factor
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4, pinned
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5, pinned
         with:
           python-version: "3.12"
       - name: Market agent (every run)
+        id: market
+        continue-on-error: true
         run: python agents/market_agent.py
       - name: IPO agent (every run)
-        run: python agents/ipo_agent.py || true
+        id: ipo
+        continue-on-error: true
+        run: python agents/ipo_agent.py
       - name: News & geopolitics agent (every 3rd run, or manual)
+        id: news
+        continue-on-error: true
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ $(( ${{ github.run_number }} % 3 )) -eq 0 ]; then
-            python agents/news_agent.py || true
+            python agents/news_agent.py
           fi
       - name: Save results
         run: |
@@ -40,5 +46,11 @@ jobs:
           git config user.email "lekka-agent@users.noreply.github.com"
           git add data/
           git diff --cached --quiet || git commit -m "agents: $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase -q || true
+          git pull --rebase -q
           git push
+      # Good results are saved first; then a crashed agent turns the run red so GitHub tells you.
+      - name: Report crashed agents
+        if: steps.market.outcome == 'failure' || steps.ipo.outcome == 'failure' || steps.news.outcome == 'failure'
+        run: |
+          echo "::error::An agent crashed. Open the red step above for the reason."
+          exit 1

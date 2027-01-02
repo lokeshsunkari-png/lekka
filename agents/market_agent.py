@@ -12,7 +12,7 @@ India gold/silver price = international price x USD/INR x India premium
 workflow if duty changes. The app also self-calibrates when you type the
 real jeweller/broker rate once.
 """
-import json, os, sys, time, csv, urllib.request, urllib.error
+import json, math, os, sys, time, csv, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -45,6 +45,16 @@ def get_json(url, tries=3):
     return None
 
 
+def sane(sym, last, ref):
+    """Reject impossible prices: not a number, zero, or a one-day jump no real market makes."""
+    limit = 4.0 if sym == "^INDIAVIX" else 1.35
+    try:
+        last, ref = float(last), float(ref)
+    except (TypeError, ValueError):
+        return False
+    return math.isfinite(last) and math.isfinite(ref) and last > 0 and ref > 0 and 1 / limit <= last / ref <= limit
+
+
 def yahoo(sym):
     """1 year of daily closes from Yahoo's public chart endpoint."""
     q = urllib.request.quote(sym)
@@ -52,10 +62,13 @@ def yahoo(sym):
         d = get_json(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=1y&interval=1d")
         try:
             res = d["chart"]["result"][0]
-            closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+            closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None and math.isfinite(c) and c > 0]
             meta = res["meta"]
             last = meta.get("regularMarketPrice") or closes[-1]
             prev = meta.get("chartPreviousClose") if len(closes) < 2 else closes[-2]
+            if not sane(sym, last, prev):
+                print(f"::warning::{sym}: price {last} rejected (previous {prev})")
+                continue
             return {"last": last, "prev": prev, "closes": closes}
         except Exception:
             continue
@@ -65,6 +78,8 @@ def yahoo(sym):
 def fallback_fx():
     d = get_json("https://open.er-api.com/v6/latest/USD")
     try:
+        if not sane("fx", d["rates"]["INR"], d["rates"]["INR"]):
+            return None
         return {"last": d["rates"]["INR"], "prev": d["rates"]["INR"], "closes": [d["rates"]["INR"]]}
     except Exception:
         return None
@@ -73,6 +88,8 @@ def fallback_fx():
 def fallback_metal(code):
     d = get_json(f"https://api.gold-api.com/price/{code}")
     try:
+        if not sane(code, d["price"], d["price"]):
+            return None
         return {"last": d["price"], "prev": d["price"], "closes": [d["price"]]}
     except Exception:
         return None
@@ -155,7 +172,7 @@ def main():
         m["silver"]["usdOz"] = round(raw["silverUsd"]["last"], 2)
 
     if not m:
-        print("No data fetched — keeping previous market.json", file=sys.stderr)
+        print("::warning::Market agent: no data fetched, previous market.json kept")
         return 0
 
     out = {
@@ -167,7 +184,7 @@ def main():
         "note": "Gold/silver = international price × USD/INR × India duty+GST factor (estimate). Jeweller rates differ by city and making charges.",
     }
     with open(os.path.join(OUT, "market.json"), "w") as f:
-        json.dump(out, f, indent=1, ensure_ascii=False)
+        json.dump(out, f, indent=1, ensure_ascii=False, allow_nan=False)
 
     # daily history row (one per IST date)
     hp = os.path.join(OUT, "history.csv")

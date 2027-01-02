@@ -24,4 +24,18 @@ check("LK-02 NSE Emerge is treated as SME", go("Tiny Co IPO subscribed 300 times
 check("LK-02 calendar headlines are not companies", go("January 2027 Indian IPO Calendar", "India IPO market", "December IPO rush"), [])
 check("LK-02 real companies with such words stay", [n for n, _ in go("India Pesticides IPO opens today", "Indian Phosphate IPO price band")], ["India Pesticides", "Indian Phosphate"])
 check("LK-13 malformed number does not crash", go("Foo Ltd IPO subscribed 1.2.3 times"), [("Foo Ltd", "OPTIONAL")])
+import market_agent as mk
+def price(last, closes):
+    d = {"chart": {"result": [{"meta": {"regularMarketPrice": last}, "indicators": {"quote": [{"close": closes}]}}]}}
+    with mock.patch.object(mk, "get_json", lambda *a, **k: d):
+        r = mk.yahoo("^NSEI"); return r and r["last"]
+check("LK-13 normal price accepted", price(25000, [24900, 24950, 25000]), 25000)
+check("LK-13 2008/2020-size fall accepted", price(21700, [25000, 25000, 21700]), 21700)
+check("LK-13 impossible prices rejected", [price(x, [25000, 25000, 25000]) for x in (2.5, 250000, -5, float("inf"))], [None] * 4)
+with tempfile.TemporaryDirectory() as t, mock.patch.object(mk, "OUT", t), mock.patch.object(mk, "get_json", lambda *a, **k: None):
+    check("LK-13 no data: nothing written, no crash", (mk.main(), os.listdir(t)), (0, []))
+import re
+y = open(os.path.join(ROOT, ".github/workflows/agents.yml"), encoding="utf-8").read()
+check("LK-07 every action is pinned to a full commit", [u for u in re.findall(r"uses:\s*(\S+)", y) if not re.search(r"@[0-9a-f]{40}$", u)], [])
+check("LK-13 no step hides a crash", "|| true" in y, False)
 print("failed:", bad); sys.exit(1 if bad else 0)
