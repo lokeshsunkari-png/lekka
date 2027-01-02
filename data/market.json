@@ -1,25 +1,25 @@
 {
- "updatedAt": "2027-01-02T01:22:57+00:00",
- "updatedIST": "02 Jan 2027, 06:52 AM IST",
+ "updatedAt": "2027-01-02T08:11:09+00:00",
+ "updatedIST": "02 Jan 2027, 01:41 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
    "last": 25275.5,
-   "prev": 25078.65,
-   "chgPct": 0.78,
+   "prev": 25309.9,
+   "chgPct": -0.14,
    "high52": 26328.55,
    "low52": 22231.8,
    "offHighPct": -4.0,
-   "chg30Pct": -2.39
+   "chg30Pct": -1.54
   },
   "sensex": {
-   "last": 82228.83,
-   "prev": 81546.42,
-   "chgPct": 0.84,
+   "last": 82154.5,
+   "prev": 82249.19,
+   "chgPct": -0.12,
    "high52": 85762.01,
    "low52": 71593.24,
-   "offHighPct": -4.12,
-   "chg30Pct": -2.67
+   "offHighPct": -4.21,
+   "chg30Pct": -1.77
   },
   "vix": {
    "last": 13.37,
@@ -40,30 +40,30 @@
    "chg30Pct": -4.78
   },
   "usdinr": {
-   "last": 93.56,
-   "prev": 93.57,
-   "chgPct": -0.02,
+   "last": 93.55,
+   "prev": 93.68,
+   "chgPct": -0.14,
    "high52": 96.88,
    "low52": 89.86,
    "offHighPct": -3.43,
-   "chg30Pct": 1.39
+   "chg30Pct": 1.11
   },
   "gold": {
-   "last": 117664.54,
-   "prev": 115851.49,
+   "last": 117658.25,
+   "prev": 115845.3,
    "chgPct": 1.56,
-   "high52": 174367.37,
-   "low52": 115254.79,
+   "high52": 174358.06,
+   "low52": 115248.63,
    "offHighPct": -32.52,
    "chg30Pct": -1.07,
    "usdOz": 3588.9
   },
   "silver": {
-   "last": 139470.3,
-   "prev": 132041.06,
+   "last": 139462.84,
+   "prev": 132034.0,
    "chgPct": 5.63,
-   "high52": 377297.65,
-   "low52": 131313.21,
+   "high52": 377277.48,
+   "low52": 131306.19,
    "offHighPct": -63.03,
    "chg30Pct": -0.6,
    "usdOz": 42.54
