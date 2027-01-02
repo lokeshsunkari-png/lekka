@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-02T08:11:09+00:00",
- "updatedIST": "02 Jan 2027, 01:41 PM IST",
+ "updatedAt": "2027-01-02T15:35:36+00:00",
+ "updatedIST": "02 Jan 2027, 09:05 PM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -13,13 +13,13 @@
    "chg30Pct": -1.54
   },
   "sensex": {
-   "last": 82154.5,
+   "last": 82228.83,
    "prev": 82249.19,
-   "chgPct": -0.12,
+   "chgPct": -0.02,
    "high52": 85762.01,
    "low52": 71593.24,
-   "offHighPct": -4.21,
-   "chg30Pct": -1.77
+   "offHighPct": -4.12,
+   "chg30Pct": -1.68
   },
   "vix": {
    "last": 13.37,

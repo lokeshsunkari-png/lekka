@@ -1,32 +1,7 @@
 {
- "updatedAt": "2027-01-02T01:22:57+00:00",
- "updatedIST": "02 Jan 2027, 06:52 AM IST",
+ "updatedAt": "2027-01-02T15:35:37+00:00",
+ "updatedIST": "02 Jan 2027, 09:05 PM IST",
  "ipos": [
-  {
-   "name": "Anjali Labtech",
-   "status": "open",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Anjali Labtech IPO: Dates, Price Band, Details & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSUNVelBMSlhMNTlRTW0wV3VIYXVkcXphaUdDaUZ3SHRIbTdtVDhBTUgxbEE3TEpFVDhuakdNWDlCRWh4eUhNdmpacHNKQWJWdVM5X0dxRlF1MHZwSGg3Zk93?oc=5",
-     "when": "28 Dec"
-    },
-    {
-     "title": "Anjali Labtech IPO Subscription Status: Subscribed 103.27x - IPO Watch",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUG9RaFA0QU95Tm5jMjNuMTd5dlprNFN2d3o1WDNEWkZ6eUd0clR4UVJpZmJBYU9kZVdRLTJyeWY2eUM1RDdGVUdBZEVlLWJIaHh0RTg5b2xVOEJoWFplMnFaS3cxZm80aURMV3cxbW0?oc=5",
-     "when": "28 Dec"
-    }
-   ],
-   "subscription": 103.27,
-   "score": 75,
-   "verdict": "CONSIDER (5% bucket only)",
-   "reasons": [
-    "subscribed 103.3× so far"
-   ],
-   "guess": "+15% to +40% (guess)"
-  },
   {
    "name": "Oswal Cables",
    "status": "open",
@@ -73,32 +48,13 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Transline Technologies",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive - Livemint",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN1ZHUXlZZUNLV29Nd093NlNJRjgzZWF5N19fWWFvTElyZ1A2cTdxbUpjTFJjdkNkNEN3LXpuRVpYVWV2c2NPTUNFVGtPV01WelRaQ2EzdVFJdXVVVnRDYUljVHlnZjNjbHZEZWJ2d2E2SmNxTjFwWkp2cTFNMTRDbjN5RnFNV3N5QU5lNjM1RmVTY3NXdDZPdlA4b0pfTi1PRDdOTk5tQzlXVUdSUDNKS0NzOGFfVU0yUmtodk54WnNUaTd5REFuY3BnSVBlMlpGQTJ2eURzcnRHbUZfRW1WS3VoNU9pWU5PWVhmRXprRHE1b0pVX2Nfd0c3V0YwRjdJ0gGGAkFVX3lxTFA2WFhXTzNIeEJsUi0tSDIzdzJoWUY3dGp6bVFOanhLMnpCc2h2LWl5aE9CRzJrOVZjeHFUaE8tNGlIOGNQZmQ5dVZXTW9LeVZHZ2xjc2FOQmc5Yi1DVWFDS3Jmc09fQWgwVEN0SHY4YUlSOHBJRHFzU3I2TjdRWTZMX0hNYzg2MXJpMkM5cTQwUGRadm54c2NIRl82ZVd0QUsybmItM0J2ak5YOURXTE5JZHh1Z2NnRUQydGV2MGdYREZSY3dwazlIZ3hFMXRhbVQyUnVoME1MOXk2Q204VHJ2M0Fxc1ZUeTBpOTdwWHlvR1d2Wm1wV0hFaFAxdkRKT2pURWROcWc?oc=5",
-     "when": "26 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
    "name": "Hotel Polo Towers makes market debut with Rs 418 crore",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ETHospitalityWorld",
+     "title": "Hotel Polo Towers makes market debut with Rs 418 crore IPO - ET HospitalityWorld",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTGZibU1BQzBjV2pjZFBKd1lEMFI5RnF5NE5GVEVVYW1JQnJYaUdaT2FzenFOUl95MkMzdi1UTmlSamtlQ1A4cDhlR1BydjZ6ekxtanFEQlFGTUN4T3QwU0g2NEdKd3llNkpPTmRQdExBcGo1azlubXc2Zi1KMUZXLVN1a0Q0WlRTTmZkNnBZV1BEVV9iVGp6eU9NR1NZdDhzOTNHLUlYTU5jTzZJQ1dQbTNZTzBxcHFlZ0JSbF92aVRlbGd2QUc2a9IBzgFBVV95cUxOczhFLTQ2dEtkcEU3MGM2UFFnRjZ4UGhTejc1dVItRDFuUFVtSWNzS0tIeTJXcHZXRm9CSThqX2dDVUtGWklDY0RHLWJHNGR4dTFSWFlKamRxVDhRM0Y2U0FaM01jUnhsclVINVBPZWZzdFl6LUwxUVFqTEZPYndiakNmWkxZQUJjWm9wcldxVFRGSGhQaWNtQUs5NHNSREtnYXNHRXhTZnlDdVZhRGNPSEZKN25XekptZWxIX05ndDY3RFpYQmZKM1Zsc0R6Zw?oc=5",
      "when": "30 Dec"
     }
@@ -111,15 +67,34 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Sagar Defence Engineering",
+   "name": "Sagar Defence Engineering Ltd",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
+     "title": "Sagar Defence Engineering Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRmtqM2lQam9lV0ppYWZXMVRfN3lrZVo2RUVYS2pSd0trSWRKN09uM2QzcHVPSElqc0x6TUpBYk55MlRYMkh3eXljWE1UcHNrZFZTUWpNSUdNRnRLYzlDamVOVE5sOUdFcUt4Sjdn?oc=5",
      "when": "30 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Anjali Labtech",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Anjali Labtech IPO: Dates, Price Band, Details & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSUNVelBMSlhMNTlRTW0wV3VIYXVkcXphaUdDaUZ3SHRIbTdtVDhBTUgxbEE3TEpFVDhuakdNWDlCRWh4eUhNdmpacHNKQWJWdVM5X0dxRlF1MHZwSGg3Zk93?oc=5",
+     "when": "28 Dec"
     }
    ],
    "score": 50,
@@ -159,15 +134,72 @@
    "guess": "unknown until bids come in"
   },
   {
-   "name": "Year-end",
+   "name": "Pine Labs",
    "status": "upcoming",
    "sme": false,
    "source": "news",
    "headlines": [
     {
-     "title": "Year-end IPO rush: Transline Technologies, Shriram Food, among mainboard issues to open next week - Check price bands, offer details & more - ET Now",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQ2tUcy1sYmFXUC1saExCS0FpRV9GaEd3dWRxRWhXb3FYa1RlWUdWSTYxNVV5d2FMVVU2UDQ3Wm1YQzhWN0RUTFliVGR1Y3NfSkVXRDRueHlRYkFyMkdFSllZVnN2ZDBnN0FWRy1NN0NGamRob2NIV2RyS1BrZV9zZzBUMkdxYktPUVhzalVOT1ZmM2xEcE4tZUxGcXRFeFA1dUpkSHcyaWtVUDVBOTBoMjdYSXc5TGFiUy1Ud0VDaFVTTDd2bW5tSXZ2OFpndXM4SEdQNmVCaE1VN3Nxc0xGa0ZRUVk1cnk2MXF5b2hjaUtra0k2MVpPSjJDVEtKWkFu0gGGAkFVX3lxTE42M0d1YVZON2VRemdpNWxCVWprcVVtcVBzQ1k1bk1Rb3Jkbi1iTzdrV3lzTnZGUkJQX1FjcUdjeEpCYl9uVGEyRmFqa1BkcTBZQ3BaeThOMnY3Y1ZER2E1UEtoYjZDejl4Vm1hWU5uaVR2TW40b0dlY2N3ZEFKcUtvTV93NHJPcnZjZDBXR1ozRy02dTNxWmFuakVEWlBLakxsZFVZSXpIVElMcm81eWx3UE00NjR4YnhYSi1rZmp0WDZ5MDh2TUF6cUhPZE5yaWxaU2E1MlZxVzd2b3NSQmVJOFI1UDN2QlM3cV85bWJzeGZKWjlQOWdsOUJFaTdVTVFJN3lUYWc?oc=5",
-     "when": "26 Dec"
+     "title": "Pine Labs IPO Date, Review, Price, Allotment Details - IPO Watch",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yWi1NNy1WdFd1Y2VtUUlUcU1DOFYtT2lMV290cGNwNkJfZ0JqSGVkeFNhWnZ3UEhMZEJ5R2M0dU1uOEI4WkRzVW82TTJNbWtUWThwVg?oc=5",
+     "when": "30 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Sagar Defence Engineering",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Sagar Defence Engineering IPO: DRHP, Issue Size & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiZWMwTmd0SnlCOEp3NGhOZFd3N3l1MlNvY0Q1SElYU3IwUWVGbWpLRUtyRmxXNFY5Q1AzUWpSNlRxREFkOVZhTDB4SXdHc1ZHeHNvaWJWck9yeW44ZUxzYm1DRGUzbzhBWkdNeXhLMzc?oc=5",
+     "when": "30 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Krishna Buildspace",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Krishna Buildspace IPO: Dates, Price Band, Details & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00VFR3UUliM0VxX2VyN1Vzb2YtYTJ6bGJvaWFZNWZocTBQa0FJbHc4LWx1OW9ncmlsRFZKWTlmX3p4RTVUMXZnNjdwU2s3UWltRkczWDY5MFljdUd5WnBSMWFyVUlKdmc?oc=5",
+     "when": "30 Dec"
+    }
+   ],
+   "score": 50,
+   "verdict": "OPTIONAL",
+   "reasons": [
+    "bidding not started / no subscription data yet — the strongest signal is missing"
+   ],
+   "guess": "unknown until bids come in"
+  },
+  {
+   "name": "Shriram Food Industry",
+   "status": "upcoming",
+   "sme": false,
+   "source": "news",
+   "headlines": [
+    {
+     "title": "Shriram Food Industry IPO, Date, Price Band & Review - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RQXp0X1VHWWpyUGhtLUlGS3ZzTjN2TzJrNTBNNU5lc1diQjVrVU5HdXQ1Skw4bXlIRElJY2xOWFJqdGNaZTBHaVl1bFlGTkNnVHRMcGRVZWtiRF9kT1k4MkV2N0EtcG5NZDRJ?oc=5",
+     "when": "28 Dec"
     }
    ],
    "score": 50,
