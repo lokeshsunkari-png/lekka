@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T20:11:46+00:00",
- "updatedIST": "02 Jan 2027, 01:41 AM IST",
+ "updatedAt": "2027-01-02T01:22:57+00:00",
+ "updatedIST": "02 Jan 2027, 06:52 AM IST",
  "premium": 1.09,
  "market": {
   "nifty": {
@@ -41,12 +41,12 @@
   },
   "usdinr": {
    "last": 93.56,
-   "prev": 93.68,
-   "chgPct": -0.13,
+   "prev": 93.57,
+   "chgPct": -0.02,
    "high52": 96.88,
    "low52": 89.86,
    "offHighPct": -3.43,
-   "chg30Pct": 1.11
+   "chg30Pct": 1.39
   },
   "gold": {
    "last": 117664.54,
