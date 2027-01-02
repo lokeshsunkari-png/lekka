@@ -1,0 +1,7 @@
+{
+  "name": "lekka-tests",
+  "private": true,
+  "description": "Security and regression tests for Lekka. Uses invented data only.",
+  "scripts": { "test": "node app.test.js && python3 -B agents_test.py" },
+  "devDependencies": { "playwright-core": "^1.50.0" }
+}

@@ -72,7 +72,9 @@ def _num(x):
 
 NAME_RE = re.compile(r"^([A-Z][\w&.\- ]{2,60}?)\s+IPO\b")
 BAND_RE = re.compile(r"(?:Rs\.?|₹)\s?([\d,]+)\s?(?:-|–|to)\s?(?:Rs\.?|₹)?\s?([\d,]+)", re.I)
-SUB_RE = re.compile(r"subscribed\s+([\d.]+)\s*(?:x|times)", re.I)
+SUB_RE = re.compile(r"subscribed\s+(\d+(?:\.\d+)?)\s*(?:x|times)", re.I)
+# words that start a headline but are not a company
+NOT_NAME = re.compile(r"^(january|february|march|april|may|june|july|august|september|october|november|december)\b|^(india|indian|live)$|^after a\b|^india leads\b", re.I)
 
 
 def news_issues():
@@ -91,15 +93,17 @@ def news_issues():
         if not m:
             continue
         name = m.group(1).strip()
-        if name.lower() in ("upcoming", "the", "this week", "sme", "mainboard", "new"):
+        if name.lower() in ("upcoming", "the", "this week", "sme", "mainboard", "new") or NOT_NAME.match(name):
             continue
-        d = found.setdefault(name, {"name": name, "status": "upcoming", "sme": "SME" in t.upper(), "source": "news", "headlines": []})
+        d = found.setdefault(name, {"name": name, "status": "upcoming", "sme": bool(re.search(r"\bSME\b|NSE Emerge", t, re.I)), "source": "news", "headlines": []})
         b = BAND_RE.search(t)
         if b and not d.get("price_high"):
             d["price_low"], d["price_high"] = float(b.group(1).replace(",", "")), float(b.group(2).replace(",", ""))
         s = SUB_RE.search(t)
         if s:
             d["subscription"] = max(d.get("subscription") or 0, float(s.group(1)))
+        if re.search(r"\bSME\b|NSE Emerge", t, re.I):
+            d["sme"] = True
         if re.search(r"opens today|day \d|subscribed", t, re.I):
             d["status"] = "open"
         try:
@@ -145,6 +149,9 @@ def screen(x):
         if x.get(k):
             R.append("government-owned: steady dividends usually, slower growth")
     v = "CONSIDER (5% bucket only)" if s >= 70 else "OPTIONAL" if s >= 50 else "SKIP"
+    if x.get("source") != "NSE" and v.startswith("CONSIDER"):   # a headline alone must never unlock "Apply"
+        v = "OPTIONAL"
+        R.append("subscription figure comes from a news headline only: confirm it on NSE/BSE before applying")
     return {"score": max(0, min(100, s)), "verdict": v, "reasons": R, "guess": guess}
 
 

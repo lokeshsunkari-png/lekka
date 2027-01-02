@@ -519,10 +519,36 @@ let tab="home", view="month", cursor=new Date(), catFilter=null, stmtAcct="all",
 let col=null, sample=null, dict=null;
 
 const LS="kharchu_v2", LSS="kharchu_v2_settings", LSC="kharchu_chat";
-function norm(){ const d=DEF(); S=Object.assign(d,S); if(!S.accounts||!S.accounts.length) S.accounts=d.accounts;
+/* Security: everything from a backup, the cloud, phone storage or the agents passes through these before use.
+   FREE = text the user or a headline writes; it is kept as is and must always be shown with esc(). */
+const FREE=new Set(["about","name","label","note","person","source","title","body","link","means","rule","reasons","when"]);
+const safeId=v=>String(v==null?"":v).replace(/[^\w.:-]/g,"");
+const safeUrl=u=>/^https?:\/\//i.test(String(u||""))?u:"#";
+const isNum=v=>v!==""&&v!=null&&typeof v!=="object"&&Number.isFinite(+v);
+const stripTags=s=>s.replace(/[<>"'`]/g,"");
+function scrub(v,key){ if(typeof v==="string") return FREE.has(key)?v:stripTags(v); if(Array.isArray(v)) return v.map(x=>scrub(x,key));
+  if(v&&typeof v==="object"){ const o={}; Object.keys(v).forEach(k=>{ const nk=key==="navs"?k:stripTags(k); if(nk!=="__proto__") o[nk]=scrub(v[k],k); }); return o; } return v; }
+function numOnly(o,keys){ keys.forEach(k=>{ if(o[k]==null||o[k]==="") return; if(isNum(o[k])) o[k]=+o[k]; else delete o[k]; }); return o; }
+const list=v=>Array.isArray(v)?v.filter(x=>x&&typeof x==="object"):[];
+function cleanSettings(s){ s=scrub(s||{}); numOnly(s,["income","goal","budget","ef","age","ret","emi","debt","spendEst","liqHave","goldCal","silverCal","slab","updatedAt"]);
+  if(s.accounts) s.accounts=list(s.accounts).map(a=>{ a.id=safeId(a.id)||uid("a"); if(!ACCT_TYPES[a.type]) a.type="bank"; return numOnly(a,["opening","limit"]); });
+  if(s.defAcct) s.defAcct=safeId(s.defAcct); if(s.defPay&&!PAY[s.defPay]) delete s.defPay; if(s.risk&&!["safe","bal","agg"].includes(s.risk)) delete s.risk;
+  if(s.holdings) s.holdings=list(s.holdings).map(h=>numOnly(h,["value","units"])); if(s.orders) s.orders=list(s.orders).map(o=>numOnly(Object.assign(o,{kind:String(o.kind||"lumpsum")}),["amount","months","er"])); if(s.tx) s.tx=list(s.tx).map(t=>numOnly(t,["units","price"]));
+  ["cat","curVal"].forEach(k=>{ if(s[k]&&typeof s[k]==="object") numOnly(s[k],Object.keys(s[k])); }); if(s.mkt&&typeof s.mkt==="object") numOnly(s.mkt,Object.keys(s.mkt).filter(k=>k!=="asOf"));
+  return s; }
+function cleanEntry(e){ e.id=safeId(e.id)||uid("e"); ["acct","to"].forEach(k=>{ if(e[k]!=null) e[k]=safeId(e[k]); }); numOnly(e,["grams","units","price","ts","updatedAt","deletedAt"]);
+  e.amount=isNum(e.amount)?+e.amount:0; if(e.category!=null) e.category=stripTags(String(e.category)); if(e.type&&!TYPES[e.type]) e.type="expense"; if(e.pay&&!PAY[e.pay]) delete e.pay;
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")) e.date=ymd(new Date()); return e; }
+/* agent files: bad shape, impossible time or non-numbers are dropped instead of shown */
+function cleanFeed(k,d){ if(!d||typeof d!=="object") return null; d=scrub(d); const t=new Date(d.updatedAt).getTime(); if(!d.seed&&(!(t>0)||t>Date.now()+36e5)) return null;
+  if(k==="market"){ const m={}; Object.entries(d.market||{}).forEach(([s,o])=>{ if(o&&typeof o==="object"){ numOnly(o,Object.keys(o)); if(o.last>0) m[s]=o; } }); d.market=m; numOnly(d,["premium"]); d.alerts=list(d.alerts); }
+  if(k==="news") d.topics=list(d.topics).map(x=>Object.assign(x,{key:String(x.key||""),items:list(x.items)}));
+  if(k==="ipo") d.ipos=list(d.ipos).map(x=>Object.assign(numOnly(x,["score","price_low","price_high","lot","min_amount","size_cr","ofs_pct","subscription"]),{reasons:Array.isArray(x.reasons)?x.reasons:[],headlines:list(x.headlines)}));
+  return d; }
+function norm(){ const d=DEF(); S=Object.assign(d,cleanSettings(S)); if(!S.accounts||!S.accounts.length) S.accounts=DEF().accounts;
   if(!S.accounts.find(a=>a.id===S.defAcct)) S.defAcct=S.accounts[0].id; ["cat","tallies","checklist","mkt","curVal"].forEach(k=>S[k]=S[k]||{});
   Object.keys(S.cat).forEach(k=>{ if(CAT_MIGRATE[k]){ S.cat[CAT_MIGRATE[k]]=S.cat[k]; delete S.cat[k]; } }); }
-function migrate(e){ if(!e.type) e.type="expense"; if(CAT_MIGRATE[e.category]) e.category=CAT_MIGRATE[e.category];
+function migrate(e){ cleanEntry(e); if(!e.type) e.type="expense"; if(CAT_MIGRATE[e.category]) e.category=CAT_MIGRATE[e.category];
   if(e.type==="invest"&&e.category==="FD / RD"&&/silver/i.test(e.note||"")) e.category="Silver";
   if(!e.pay&&["expense","credit","invest"].includes(e.type)){ const a=acctOf(e.acct||S.defAcct); e.pay=a?(a.type==="cash"?"cash":a.type==="card"?"card":a.type==="upi"?"upi":"bank"):"bank"; }
   return e; }
@@ -954,10 +980,10 @@ const LV={bad:["#fdeee8","⚠️"],warn:["#fff4dc","👀"],good:["#e5f3ee","✅"
 function entRow(e,showDate,runBal){
   const t=e.type,plus=["credit","collect","borrow"].includes(t)||(t==="adjust"&&e.amount>0); const [ic,bg]=catIcon(t,e.category);
   const color=t==="expense"?"#c2401b":t==="credit"||t==="collect"?"var(--em)":t==="invest"?"var(--inv)":"var(--ink)";
-  const dd=new Date(e.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"}); let sub=catsFor(t)?e.category:TYPES[t];
+  const dd=new Date(e.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"}); let sub=catsFor(t)?esc(e.category):TYPES[t];
   if(t==="transfer") sub=`${esc((acctOf(acctId(e))||{}).name)} → ${esc((acctOf(e.to)||{}).name)}`; else if(e.person) sub+=" · "+esc(e.person);
-  if(e.grams) sub+=` · ${e.grams}g`; if(e.biz) sub+=" · 🧾"; const pt=e.pay&&PAY[e.pay]?`<span class="paytag" style="background:${PAY[e.pay][1]}18;color:${PAY[e.pay][1]}">${PAY[e.pay][0]}</span>`:"";
-  return `<div class="ent" data-id="${e.id}"><div class="ic" style="background:${bg}">${ic}</div><div class="mid"><div class="t">${esc(e.note||e.category||TYPES[t])}</div><div class="d">${sub}${showDate?" · "+dd:""}${pt}</div></div>
+  if(e.grams) sub+=` · ${+e.grams}g`; if(e.biz) sub+=" · 🧾"; const pt=e.pay&&PAY[e.pay]?`<span class="paytag" style="background:${PAY[e.pay][1]}18;color:${PAY[e.pay][1]}">${PAY[e.pay][0]}</span>`:"";
+  return `<div class="ent" data-id="${esc(e.id)}"><div class="ic" style="background:${bg}">${ic}</div><div class="mid"><div class="t">${esc(e.note||e.category||TYPES[t])}</div><div class="d">${sub}${showDate?" · "+dd:""}${pt}</div></div>
     <div class="amt num" style="color:${color}">${t==="transfer"?"":plus?"+":"−"}${inr(Math.abs(e.amount))}${runBal!=null?`<span class="rb">bal ${inr(runBal)}</span>`:""}</div></div>`; }
 function heroHTML(pos,withActs){ return `<div class="k">TOTAL MONEY WITH YOU</div><div class="big num">${inr(pos.liquid)}</div><div class="sub">Cash + bank${pos.invested?` · investments ${inr(pos.invested)}`:""}</div>
   <div class="row"><div><small>Card due</small><b class="num">${inr(pos.cardDue)}</b></div><div><small>Others owe me</small><b class="num">${inr(pos.recv)}</b></div><div><small>Net worth</small><b class="num">${kfmt(pos.net)}</b></div></div>
@@ -1007,7 +1033,7 @@ function plabel(){ if(view==="day"){ const t=ymd(new Date()),y=new Date(); y.set
 function catBars(rows,total,map,prevMap,iconFn){
   if(!rows.length) return `<div class="empty">Nothing here yet</div>`;
   return rows.map(([c,v],i)=>{ const p=prevMap?prevMap[c]||0:0; let chg=""; if(prevMap){ if(p>0){ const d=Math.round((v-p)/p*100); chg=`<span class="chg" style="color:${d>0?"#c2401b":"var(--em)"}">${d>0?"▲":"▼"}${Math.abs(d)}%</span>`; } else chg=`<span class="chg mute">new</span>`; }
-    const [ic,bg,colr]=iconFn(c,i); return `<div class="cat ${catFilter===c?"sel":""}" data-cat="${esc(c)}"><div class="row"><div class="lft"><span class="e" style="background:${bg}">${ic}</span><span>${map&&map[c]?c:(PAY[c]?PAY[c][0]:c)}</span></div><b class="num">${inr(v)} <span class="mute" style="font-weight:600">${Math.round(v/total*100)}%</span>${chg}</b></div>
+    const [ic,bg,colr]=iconFn(c,i); return `<div class="cat ${catFilter===c?"sel":""}" data-cat="${esc(c)}"><div class="row"><div class="lft"><span class="e" style="background:${bg}">${ic}</span><span>${esc(map&&map[c]?c:(PAY[c]?PAY[c][0]:c))}</span></div><b class="num">${inr(v)} <span class="mute" style="font-weight:600">${Math.round(v/total*100)}%</span>${chg}</b></div>
     <div class="bar"><i style="width:${Math.max(3,v/rows[0][1]*100)}%;background:${colr||PAL[i%PAL.length]}"></i></div></div>`; }).join(""); }
 function barChart(series,labels,ref,colors){ const W=340,H=160,pb=18,pt=10,n=labels.length,max=Math.max(1,ref||0,...series.flat())*1.12,bw=W/n,inner=bw*(series.length>1?.36:.6);
   let s=`<line x1="0" y1="${H-pb}" x2="${W}" y2="${H-pb}" stroke="#ebe8e1"/>`;
@@ -1062,7 +1088,7 @@ function renderGrow(){
   $("#port").innerHTML=pf.rows.length?`<div class="kpis" style="margin-bottom:10px"><div class="kpi i"><div class="k">Invested</div><div class="v num">${kfmt(pf.inv)}</div></div><div class="kpi c"><div class="k">Value</div><div class="v num">${kfmt(pf.value)}</div></div>
       <div class="kpi ${pf.value>=pf.inv?"c":"e"}"><div class="k">Gain</div><div class="v num">${pf.inv?((pf.value-pf.inv)/pf.inv*100).toFixed(1)+"%":"—"}</div></div></div>`
     +pf.rows.map(r=>{ const [ic,bg]=INV_CATS[r.c]||["•","#eee"]; const g=r.value-r.inv;
-      return `<div class="acct"><div class="ic" style="background:${bg}">${ic}</div><div class="mid"><div class="t">${r.c}</div><div class="d">invested ${inr(r.inv)} · ${r.src}</div></div><div><div class="v num">${inr(r.value)}</div><div style="text-align:right;font-size:11.5px;font-weight:800;color:${g>=0?"var(--em)":"#c2401b"}">${g>=0?"+":""}${inr(g)}</div>
+      return `<div class="acct"><div class="ic" style="background:${bg}">${ic}</div><div class="mid"><div class="t">${esc(r.c)}</div><div class="d">invested ${inr(r.inv)} · ${r.src}</div></div><div><div class="v num">${inr(r.value)}</div><div style="text-align:right;font-size:11.5px;font-weight:800;color:${g>=0?"var(--em)":"#c2401b"}">${g>=0?"+":""}${inr(g)}</div>
       ${!(r.grams&&(r.c==="Gold"||r.c==="Silver"))?`<div style="text-align:right;margin-top:4px"><button class="mini" data-curval="${esc(r.c)}">Update value</button></div>`:""}</div></div>`; }).join("")
     :`<div class="empty">No investments yet. Say “SIP 5000” or “Gold 2 grams 27000”.</div>`;
   $$("#risk button").forEach(b=>b.classList.toggle("on",b.dataset.r===(S.risk||"bal")));
@@ -1218,18 +1244,21 @@ $("#prev").onclick=()=>shift(-1); $("#next").onclick=()=>shift(1);
 /* backup */
 function dl(name,mime,text){ if(HAS_CLAUDE){ navigator.clipboard.writeText(text).then(()=>toast("Copied — paste into Excel / notes / WhatsApp")).catch(()=>toast("Copy blocked")); return; }
   try{ const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type:mime})); a.download=name; document.body.appendChild(a); a.click(); a.remove(); toast("Saved "+name); }catch(e){ navigator.clipboard.writeText(text).then(()=>toast("Copied")).catch(()=>toast("Failed")); } }
+const csvCell=v=>{ if(typeof v==="number") return v; let s=String(v==null?"":v); if(/^[=+\-@\t\r]/.test(s)) s="'"+s; return /[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; };
 $("#csv").onclick=()=>{ const an=id=>(acctOf(id)||{}).name||"";
-  const rows=[["Date","Type","Category","Need/Want","Paid via","Business","Account","To account","Person","Grams","Note","Amount"]].concat(entries.slice().sort((a,b)=>a.date.localeCompare(b.date)).map(e=>[e.date,TYPES[e.type]||e.type,e.category||"",e.type==="expense"?(NEEDS.has(e.category)?"Need":"Want"):"",e.pay?PAY[e.pay][0]:"",e.biz?"Yes":"",an(acctId(e)),e.to?an(e.to):"",e.person||"",e.grams||"",'"'+String(e.note||"").replace(/"/g,'""')+'"',e.amount]));
-  dl("lekka-"+ymd(new Date())+".csv","text/csv","﻿"+rows.map(r=>r.join(",")).join("\n")); };
+  const rows=[["Date","Type","Category","Need/Want","Paid via","Business","Account","To account","Person","Grams","Note","Amount"]].concat(entries.slice().sort((a,b)=>a.date.localeCompare(b.date)).map(e=>[e.date,TYPES[e.type]||e.type,e.category||"",e.type==="expense"?(NEEDS.has(e.category)?"Need":"Want"):"",e.pay?PAY[e.pay][0]:"",e.biz?"Yes":"",an(acctId(e)),e.to?an(e.to):"",e.person||"",e.grams||"",e.note||"",e.amount]));
+  dl("lekka-"+ymd(new Date())+".csv","text/csv","﻿"+rows.map(r=>r.map(csvCell).join(",")).join("\n")); };
 $("#bk").onclick=()=>dl("lekka-backup-"+ymd(new Date())+".json","application/json",JSON.stringify({app:"lekka",v:4,entries,settings:S}));
 $("#impBtn").onclick=()=>$("#impBox").classList.toggle("hide");
 $("#impFile").onchange=ev=>{ const f=ev.target.files[0]; if(!f) return; const r=new FileReader(); r.onload=()=>{ $("#impTxt").value=r.result; }; r.readAsText(f); };
-$("#impGo").onclick=async()=>{ try{ const d=JSON.parse($("#impTxt").value),list=Array.isArray(d)?d:d.entries; if(!Array.isArray(list)) throw 0;
-  const ids=new Set(entries.map(e=>e.id)),add=list.filter(e=>e&&e.id&&e.amount&&e.date&&!ids.has(e.id)).map(migrate);
+$("#impGo").onclick=async()=>{ try{ const d=JSON.parse($("#impTxt").value),rows=Array.isArray(d)?d:d.entries; if(!Array.isArray(rows)) throw 0; if(d.settings) d.settings=cleanSettings(d.settings);
+  const ids=new Set(entries.map(e=>e.id)),add=rows.filter(e=>e&&e.id&&e.amount&&e.date).map(e=>migrate({...e})).filter(e=>e.amount&&!ids.has(e.id)&&ids.add(e.id));
   if(d.settings){ (d.settings.accounts||[]).forEach(a=>{ if(!acctOf(a.id)) S.accounts.push(a); }); ["income","goal","budget","ef","about","emi","age","ret"].forEach(k=>{ if(!S[k]&&d.settings[k]) S[k]=d.settings[k]; }); S.cat=Object.assign({},d.settings.cat||{},S.cat); norm(); }
   entries.push(...add); lsSave(); renderAll(); for(const e of add) await putEntry(e); await saveS(); $("#impTxt").value=""; $("#impBox").classList.add("hide"); toast(`Merged ${add.length} entries`); }catch(e){ toast("Not a valid backup"); } };
 $("#wipe").onclick=async ev=>{ const b=ev.target; if(!b.dataset.sure){ b.dataset.sure=1; b.textContent="Tap again to erase everything"; setTimeout(()=>{ delete b.dataset.sure; b.textContent="Erase all data"; },3000); return; }
-  const ids=entries.map(e=>e.id); entries=[]; S.accounts.forEach(a=>a.opening=0); S.tallies={}; lsSave(); renderAll(); if(col) for(const id of ids){ try{ await col.doc(id).delete(); }catch(e){} } await saveS(); b.textContent="Erase all data"; delete b.dataset.sure; toast("Erased"); };
+  const ids=[...new Set(entries.concat(trash).map(e=>e.id))],cloudLeft=!!(FB.cfg&&!FB.user); entries=[]; trash=[]; chatLog=[]; S=DEF(); norm(); await FB.wipe(ids);
+  for(const k of (await Store.keys()).filter(k=>String(k).startsWith("snap-"))) await Store.del(k);
+  lsSave(); renderAll(); if(col) for(const id of ids){ try{ await col.doc(id).delete(); }catch(e){} } await saveS(); await Store.flush(); b.textContent="Erase all data"; delete b.dataset.sure; toast(cloudLeft?"Erased on this phone. Cloud copy remains: sign in and erase again":"Erased"); };
 
 /* ===================== VOICE ===================== */
 function showLive(t){ const l=$("#live"); l.textContent=t; l.style.display=t?"block":"none"; }
@@ -1276,10 +1305,13 @@ const FB={cfg:null,user:null,db:null,err:null,
     try{ const v="https://www.gstatic.com/firebasejs/10.12.2/"; await loadScript(v+"firebase-app-compat.js"); await loadScript(v+"firebase-auth-compat.js"); await loadScript(v+"firebase-firestore-compat.js");
       if(!firebase.apps.length) firebase.initializeApp(this.cfg); this.db=firebase.firestore(); try{ await this.db.enablePersistence({synchronizeTabs:true}); }catch(e){}
       firebase.auth().getRedirectResult().catch(e=>{ this.err=e.message; });
-      firebase.auth().onAuthStateChanged(u=>{ this.user=u; this.err=null; setStatus(); renderSafety(); if(u) this.listen(); });
+      firebase.auth().onAuthStateChanged(u=>{ if(u&&!this.sameOwner(u)){ this.signOut(); return; } this.user=u; this.err=null; setStatus(); renderSafety(); if(u) this.listen(); });
     }catch(e){ this.err="Could not load cloud sync: "+(e.message||e); renderSafety(); } },
   signIn(){ const p=new firebase.auth.GoogleAuthProvider(); const standalone=matchMedia("(display-mode: standalone)").matches;
     (standalone?firebase.auth().signInWithRedirect(p):firebase.auth().signInWithPopup(p).catch(()=>firebase.auth().signInWithRedirect(p))).catch(e=>{ this.err=e.message; renderSafety(); }); },
+  /* this phone's entries belong to one Google account; ask before sending them to another */
+  sameOwner(u){ const last=localStorage.getItem("lekka_uid"); if(last&&last!==u.uid&&(entries.length||trash.length)&&!confirm("This phone holds entries from a different Google account. Combine them with "+(u.email||"this account")+"?")) return false;
+    localStorage.setItem("lekka_uid",u.uid); return true; },
   signOut(){ firebase.auth().signOut(); },
   col(){ return this.db.collection("users").doc(this.user.uid).collection("entries"); },
   meta(){ return this.db.collection("users").doc(this.user.uid).collection("meta").doc("settings"); },
@@ -1295,6 +1327,7 @@ const FB={cfg:null,user:null,db:null,err:null,
   },
   put(e){ if(this.user) this.col().doc(e.id).set(JSON.parse(JSON.stringify(e))).catch(()=>{}); },
   del(id){ if(this.user) this.col().doc(id).set({deleted:true,updatedAt:Date.now()}).catch(()=>{}); },
+  async wipe(ids){ if(!this.user) return; try{ if(navigator.onLine){ const q=await this.col().get(); ids=[...new Set(ids.concat(q.docs.filter(d=>!d.data().deleted).map(d=>d.id)))]; } }catch(e){} ids.forEach(id=>this.del(id)); },
   putS(){ if(this.user) this.meta().set(JSON.parse(JSON.stringify(S))).catch(()=>{}); }
 };
 
@@ -1302,10 +1335,10 @@ const FB={cfg:null,user:null,db:null,err:null,
 const AG={market:null,news:null,ipo:null,loading:false};
 function dataUrl(){ const o=localStorage.getItem("lekka_dataurl"); if(o) return o; const m=location.hostname.match(/^([^.]+)\.github\.io$/);
   if(m){ const repo=location.pathname.split("/").filter(Boolean)[0]; if(repo&&!/\.html$/.test(repo)) return `https://raw.githubusercontent.com/${m[1]}/${repo}/main/data/`; } return "data/"; }
-async function loadAgents(force){ try{ AG.market=AG.market||JSON.parse(localStorage.getItem("lekka_ag_m")||"null"); AG.news=AG.news||JSON.parse(localStorage.getItem("lekka_ag_n")||"null"); AG.ipo=AG.ipo||JSON.parse(localStorage.getItem("lekka_ag_i")||"null"); }catch(e){}
+async function loadAgents(force){ try{ AG.market=AG.market||cleanFeed("market",JSON.parse(localStorage.getItem("lekka_ag_m")||"null")); AG.news=AG.news||cleanFeed("news",JSON.parse(localStorage.getItem("lekka_ag_n")||"null")); AG.ipo=AG.ipo||cleanFeed("ipo",JSON.parse(localStorage.getItem("lekka_ag_i")||"null")); }catch(e){}
   if(HAS_CLAUDE||!navigator.onLine||AG.loading){ renderAll(); return; } AG.loading=true; const base=dataUrl();
   for(const [k,f,ls] of [["market","market.json","lekka_ag_m"],["news","news.json","lekka_ag_n"],["ipo","ipo.json","lekka_ag_i"]]){
-    try{ const r=await fetch(base+f+"?v="+Math.floor(Date.now()/(force?1:300000)),{cache:"no-store"}); if(r.ok){ const d=await r.json(); if(!AG[k]||AG[k].direct||!AG[k].updatedAt||d.updatedAt>=AG[k].updatedAt){ AG[k]=d; localStorage.setItem(ls,JSON.stringify(d)); } } }catch(e){} }
+    try{ const r=await fetch(base+f+"?v="+Math.floor(Date.now()/(force?1:300000)),{cache:"no-store"}); if(r.ok){ const d=cleanFeed(k,await r.json()); if(d&&(!AG[k]||AG[k].direct||!AG[k].updatedAt||d.updatedAt>=AG[k].updatedAt)){ AG[k]=d; localStorage.setItem(ls,JSON.stringify(d)); } } }catch(e){} }
   if(!AG.market||AG.market.seed||Date.now()-new Date(AG.market.updatedAt)>6*3600e3) await directPrices();
   try{ const c=await caches.open("lekka-data"); await c.put("lekka-config",new Response(JSON.stringify({dataUrl:base}))); }catch(e){}
   AG.loading=false; renderAll(); notifyNew(); }
@@ -1335,7 +1368,7 @@ function renderAgents(){
   $("#newsAsOf").textContent=N?(N.seed?"starter data":"updated "+ago(N.updatedAt)):"";
   el.innerHTML=!N?`<div class="empty">${HAS_CLAUDE?"Open your own Lekka app link for live news.":"News appears after your agents run and you're online."}</div>`
    :N.topics.filter(t=>t.items&&t.items.length).map(t=>`<div class="macro"><div class="h"><span>${t.icon}</span>${esc(t.key.toUpperCase())} <span class="tag" style="background:${t.mood==="bad"?"#fdeee8":t.mood==="good"?"#e5f3ee":"#f6f4ef"};color:${t.mood==="bad"?"#b23c18":t.mood==="good"?"var(--em)":"var(--mute)"}">${t.mood==="bad"?"negative":t.mood==="good"?"positive":"mixed"}</span></div>
-     ${t.items.slice(0,3).map(i=>`<div style="margin-top:6px"><a href="${esc(i.link)}" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700;text-decoration:none">${esc(i.title)}</a><div class="mute" style="font-size:11.5px;font-weight:600">${esc(i.source||"")}${i.time?" · "+ago(i.time):""}</div></div>`).join("")}
+     ${t.items.slice(0,3).map(i=>`<div style="margin-top:6px"><a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700;text-decoration:none">${esc(i.title)}</a><div class="mute" style="font-size:11.5px;font-weight:600">${esc(i.source||"")}${i.time?" · "+ago(i.time):""}</div></div>`).join("")}
      <div class="mute" style="margin-top:6px;font-weight:600">${esc(t.means)}</div><div class="w"><b>Your rule:</b> ${esc(t.rule)}</div></div>`).join(""); }
 $("#notifBtn").onclick=async()=>{ try{ const p=await Notification.requestPermission(); if(p==="granted"){ toast("Notifications on"); try{ const reg=await navigator.serviceWorker.ready; if("periodicSync" in reg) await reg.periodicSync.register("lekka-agents",{minInterval:3*3600e3}); }catch(e){} notifyNew(); } renderAgents(); }catch(e){ toast("Not supported here"); } };
 $("#mktRefresh").onclick=async()=>{ if(HAS_CLAUDE){ toast("Live refresh works in your own Lekka app"); return; } if(!navigator.onLine){ toast("Offline — showing last saved prices"); return; } toast("Refreshing…"); await loadAgents(true); toast("Updated"); };
@@ -1363,7 +1396,7 @@ async function renderSafety(){ const el=$("#safety"); if(!el) return;
   const on=(id,fn)=>{ const b=$(id); if(b) b.onclick=fn; };
   on("#sfBk",shareBackup); on("#sfPin",pinModal); on("#sfIn",()=>FB.signIn()); on("#sfOut",()=>{ FB.signOut(); toast("Signed out — data stays on this phone"); });
   on("#sfSetup",()=>{ modal(`<div class="grab"></div><h3>Cloud sync setup</h3><div class="hint">Create a free Firebase project (steps in README → “Cloud sync”), then paste its <b>firebaseConfig</b> here.</div><textarea id="fbCfg" placeholder='{"apiKey":"…","authDomain":"…","projectId":"…","appId":"…"}'></textarea><button class="btn pri" id="fbGo">Connect</button>`);
-    $("#fbGo").onclick=async()=>{ let t=$("#fbCfg").value.trim(); try{ t=t.replace(/^[^{]*/,"").replace(/[^}]*$/,""); const c=Function('"use strict";return ('+t+')')(); if(!c.apiKey||!c.projectId) throw 0; localStorage.setItem("lekka_fb",JSON.stringify(c)); closeSheet("#modal"); toast("Connecting…"); await FB.init(); renderSafety(); }catch(e){ toast("That doesn't look like a firebaseConfig"); } }; });
+    $("#fbGo").onclick=async()=>{ let t=$("#fbCfg").value.trim(); try{ const c={}; for(const m of t.matchAll(/["']?\b(apiKey|authDomain|databaseURL|projectId|storageBucket|messagingSenderId|appId|measurementId)["']?\s*:\s*["']([^"'<>]+)["']/g)) c[m[1]]=m[2]; if(!c.apiKey||!c.projectId) throw 0; localStorage.setItem("lekka_fb",JSON.stringify(c)); closeSheet("#modal"); toast("Connecting…"); await FB.init(); renderSafety(); }catch(e){ toast("That doesn't look like a firebaseConfig"); } }; });
   on("#sfSnap",async()=>{ const ks=(await Store.keys()).filter(k=>String(k).startsWith("snap-")).sort().reverse(); const rows=[]; for(const k of ks){ const v=await Store.get(k); rows.push([k,v]); }
     modal(`<div class="grab"></div><h3>Restore points</h3><div class="hint">Restoring <b>merges</b> — it brings back anything missing and never deletes newer entries.</div>${rows.map(([k,v])=>`<div class="acct"><div class="mid"><div class="t">${k.slice(5)}</div><div class="d">${v.n} entries · saved ${new Date(v.at).toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit"})}</div></div><button class="mini" data-snap="${k}">Restore</button></div>`).join("")}`);
     $$("#modalPane [data-snap]").forEach(b=>b.onclick=async()=>{ const v=await Store.get(b.dataset.snap); const n=mergeEntries(v.entries); entries.forEach(e=>FB.put(e)); lsSave(); closeSheet("#modal"); renderAll(); toast(`Restored — ${n} missing entries brought back`); }); });
@@ -1373,7 +1406,7 @@ async function renderSafety(){ const el=$("#safety"); if(!el) return;
 async function bootIndependent(){
   await Store.open();
   const [ie,is,it]=await Promise.all([Store.get("entries"),Store.get("settings"),Store.get("trash")]);
-  if(it&&it.length>trash.length) trash=it;
+  if(it&&it.length>trash.length) trash=list(it).map(cleanEntry);
   if(ie&&ie.length){ const n=mergeEntries(ie); if(n) console.log("recovered",n,"entries from IndexedDB"); }
   if(is&&(is.updatedAt||0)>(S.updatedAt||0)){ S=is; norm(); }
   if(!entries.length){ const ks=(await Store.keys()).filter(k=>String(k).startsWith("snap-")).sort(); if(ks.length){ const v=await Store.get(ks[ks.length-1]); if(v&&v.entries&&v.entries.length){ mergeEntries(v.entries); toast(`Recovered ${v.entries.length} entries from restore point`); } } }
@@ -1538,7 +1571,7 @@ async function scan(){ SC.q=$("#scQ").value.trim(); const out=$("#scOut"); if(!C
     rk("gt10",1); rk("med",1); rk("min",1); rk("mdd",1); rk("vol",0);
     rows.forEach(r=>{ r.score=Math.round(100*(.35*r._gt10+.25*r._med+.15*r._min+.15*r._mdd+.1*r._vol)); r.flags=[r.age<3?"young fund":"",r.mdd<-.4?"fell >40% once":""].filter(Boolean); });
     SC.rows=rows.sort((a,b)=>b.score-a.score); showScan(); }catch(e){ out.innerHTML=`<div class="card"><div class="empty">Scan failed: ${esc(e.message)}</div></div>`; } }
-function showScan(){ const p=v=>v==null?"—":(v*100).toFixed(1)+"%"; $("#scOut").innerHTML=`<div class="card"><div class="ttl"><h3>${SC.rows.length} funds</h3><span class="s">tap one to backtest</span></div>`+SC.rows.map((r,i)=>`<div class="acct" data-scode="${r.code}" style="cursor:pointer">
+function showScan(){ const p=v=>v==null?"—":(v*100).toFixed(1)+"%"; $("#scOut").innerHTML=`<div class="card"><div class="ttl"><h3>${SC.rows.length} funds</h3><span class="s">tap one to backtest</span></div>`+SC.rows.map((r,i)=>`<div class="acct" data-scode="${esc(r.code)}" style="cursor:pointer">
   <div class="ic" style="background:${i===0?"var(--em-soft)":"var(--soft)"};font-weight:800;font-size:14px">${r.score}</div><div class="mid"><div class="t" style="font-size:13px;white-space:normal">${esc(r.name)}</div>
   <div class="d">3y typical ${p(r.med)} · >10% ${r.gt10==null?"—":Math.round(r.gt10*100)+"%"} of time · worst 3y ${p(r.min)} · max fall ${p(r.mdd)} · ${r.age.toFixed(0)}y old${r.flags.length?" · ⚠ "+r.flags.join(", "):""}</div></div></div>`).join("")+`<div class="hint" style="margin-top:8px">Check on the factsheet before investing: expense ratio (index &lt; 0.3%, active &lt; 1%), AUM, manager tenure.</div></div>`;
   $$("#scOut [data-scode]").forEach(x=>x.onclick=()=>{ TM.mode="fund"; TM.code=x.dataset.scode; openTool("tm"); }); }
@@ -1598,8 +1631,8 @@ function renderOrders(){ const b=$("#toolBody"),G=guardAll(),act=G.filter(x=>x.v
    (act.length?act.map(({o,v,B,W})=>{ const fmt=s=>s.replace("{label}",esc(o.label)).replace(/\{amount\}/g,inr(o.amount)).replace("{day}",5).replace("{per}",inr(o.amount/(o.months||6))).replace("{months}",o.months||6);
      const key=o.kind==="ipo"?"ipo":(o.k==="ipo"&&o.kind!=="sell")?"stock":o.k==="payoff"?"payoff":o.kind; const steps=STEPS[key]||STEPS.lumpsum;
      return `<div class="card"><div class="ttl"><h3 style="font-size:14px">${esc(o.label)} · ${inr(o.amount)}</h3><span class="tag" style="background:${v==="PASS"?"var(--em-soft)":"var(--exp-soft)"};color:${v==="PASS"?"var(--em)":"#b23c18"}">${v==="PASS"?(o.approved?"APPROVED":"PASS"):"BLOCK"}</span></div>
-       <div class="hint">${o.kind.toUpperCase()} · ${AC_LABEL[o.k]||o.k}${o.src?" · from "+o.src:""}</div>
-       ${B.map(x=>`<div class="ins"><div class="d" style="background:#fdeee8">✖</div><div class="tx">${x}</div></div>`).join("")}${W.map(x=>`<div class="ins"><div class="d" style="background:#fff4dc">⚠</div><div class="tx">${x}</div></div>`).join("")}
+       <div class="hint">${esc(o.kind.toUpperCase())} · ${AC_LABEL[o.k]||esc(o.k)}${o.src?" · from "+esc(o.src):""}</div>
+       ${B.map(x=>`<div class="ins"><div class="d" style="background:#fdeee8">✖</div><div class="tx">${esc(x)}</div></div>`).join("")}${W.map(x=>`<div class="ins"><div class="d" style="background:#fff4dc">⚠</div><div class="tx">${esc(x)}</div></div>`).join("")}
        ${v==="PASS"?(o.approved?`<ol class="gd" style="padding-left:18px;margin-top:8px">${steps.map(s=>`<li>${fmt(s)}</li>`).join("")}</ol><div class="two"><button class="btn" data-oskip="${o.id}">Skip</button><button class="btn gold" data-odone="${o.id}">Done ✓</button></div>`
          :`<div class="typer"><input data-oyes="${o.id}" placeholder="Type “yes” to approve this one"><button data-oapp="${o.id}">Approve</button></div><button class="btn" data-oskip="${o.id}" style="margin-top:6px">Remove</button>`)
        :`<button class="btn" data-oskip="${o.id}">Remove</button>`}</div>`; }).join(""):`<div class="card"><div class="empty">No pending orders. Use the buttons above, Lumpsum Deploy or Rebalance.</div></div>`)+
@@ -1733,6 +1766,7 @@ function personalIPO(x){ const st=monthStats(),cover=st.monthlySpend?efHave()/st
   if(x.sme) return {v:"AVOID",c:"#b23c18",bg:"var(--exp-soft)",why:"SME issue — not for your plan",amt:0};
   if(cover<3) return {v:"SKIP",c:"#b23c18",bg:"var(--exp-soft)",why:`Your emergency fund covers ${cover.toFixed(1)} months — IPOs only after 3`,amt:0};
   if(+S.debt>0) return {v:"SKIP",c:"#b23c18",bg:"var(--exp-soft)",why:"Clear high-interest debt first",amt:0};
+  if(/^CONSIDER/.test(x.verdict||"")&&x.source!=="NSE") return {v:"OPTIONAL",c:"#8a6114",bg:"var(--gold-soft)",why:"Based on a news headline only. Confirm on NSE/BSE first",amt:0};
   if(/^CONSIDER/.test(x.verdict||"")){ if(lot>room) return {v:"SKIP",c:"#8a5a00",bg:"var(--warn-soft)",why:`Your 5% IPO bucket is ${inr(room)} — one lot (${inr(lot)}) is too big`,amt:0};
     return {v:"APPLY 1 LOT",c:"var(--em)",bg:"var(--em-soft)",why:`Within your 5% bucket (${inr(room)} room)`,amt:lot}; }
   if((x.verdict||"")==="OPTIONAL") return {v:"OPTIONAL",c:"#8a6114",bg:"var(--gold-soft)",why:"Average screen — skipping costs nothing",amt:0};
@@ -1748,7 +1782,7 @@ function renderIPORadar(){ const el=$("#ipoCard"); if(!el) return; const D=AG.ip
       <div class="verdict" style="background:${pv.bg}"><div class="h" style="font-size:18px;color:${pv.c}">For you: ${pv.v}</div><div class="te">${esc(pv.why)}</div></div>
       <table class="t" style="margin-top:10px">${[["Price band",x.price_high?`₹${x.price_low}–${x.price_high}`:"—"],["Min. application",x.min_amount?inr(x.min_amount):"—"],["Issue size",x.size_cr?`₹${Math.round(x.size_cr).toLocaleString("en-IN")} cr`:"—"],["Fresh vs OFS",x.ofs_pct!=null?`${x.ofs_pct}% offer-for-sale`:"—"],["Subscription",x.subscription!=null?x.subscription.toFixed(1)+"×":"not yet"],["Agent screen",`${x.verdict||"—"} (${x.score??"–"}/100)`],["Listing guess",x.guess||"—"]].map(([a,b])=>`<tr><td>${a}</td><td class="r"><b>${esc(b)}</b></td></tr>`).join("")}</table>
       ${x.note?`<div class="hint" style="margin-top:8px">${esc(x.note)}</div>`:""}<ul class="gd" style="padding-left:18px;margin-top:8px">${(x.reasons||[]).map(r=>`<li>${esc(r)}</li>`).join("")}</ul>
-      ${(x.headlines||[]).map(h=>`<div style="margin-top:6px;font-size:12.5px"><a href="${esc(h.link)}" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700">${esc(h.title)}</a> <span class="mute">${esc(h.when||"")}</span></div>`).join("")}
+      ${(x.headlines||[]).map(h=>`<div style="margin-top:6px;font-size:12.5px"><a href="${esc(safeUrl(h.link))}" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700">${esc(h.title)}</a> <span class="mute">${esc(h.when||"")}</span></div>`).join("")}
       <div class="two" style="margin-top:6px"><button class="btn" id="ipFull">Full RHP check</button>${pv.amt?`<button class="btn gold" id="ipApply">Apply ${inr(pv.amt)} →</button>`:""}</div>
       <div class="disc" style="margin-top:8px">The listing guess is a rough range from how heavily similar IPOs were subscribed. It is not a prediction. Never apply with borrowed money or because of GMP.</div>`);
     $("#ipFull").onclick=()=>{ S.ipo=Object.assign({},S.ipo,{name:x.name,price_upper:x.price_high||"",ofs_cr:x.ofs_pct===100&&x.size_cr?Math.round(x.size_cr):"",fresh_issue_cr:x.ofs_pct===100?0:""}); closeSheet("#modal"); openTool("ipo"); };
@@ -1818,7 +1852,7 @@ document.addEventListener("click",ev=>{ if(ev.target.closest("#startBtn")||ev.ta
 async function pinHash(pin){ const salt=localStorage.getItem("lekka_salt")||(()=>{ const s=uid("s"); localStorage.setItem("lekka_salt",s); return s; })();
   try{ const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(salt+":"+pin)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""); }
   catch(e){ let h=5381; for(const c of salt+":"+pin) h=((h<<5)+h+c.charCodeAt(0))>>>0; return "d"+h; } }
-const PIN={on:()=>!!localStorage.getItem("lekka_pin"),hiddenAt:0,fails:0,until:0};
+const PIN={on:()=>!!localStorage.getItem("lekka_pin"),hiddenAt:0,get fails(){ return +localStorage.getItem("lekka_pf")||0; },set fails(n){ localStorage.setItem("lekka_pf",n); },get until(){ return +localStorage.getItem("lekka_pu")||0; },set until(t){ localStorage.setItem("lekka_pu",t); }};
 function showLock(){ if(!PIN.on()||$("#lock")) return; const d=document.createElement("div"); d.id="lock";
   d.style.cssText="position:fixed;inset:0;z-index:99;background:radial-gradient(120% 120% at 100% 0%,#2a6b58,#0f2a24 60%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;font-family:Manrope,system-ui";
   d.innerHTML=`<div class="logo" style="width:56px;height:56px;font-size:28px">ల</div><div style="font-weight:800;font-size:18px">Lekka is locked</div><div id="lkDots" style="display:flex;gap:12px">${"<i style='width:14px;height:14px;border-radius:50%;border:2px solid #e7bf62;display:block'></i>".repeat(4)}</div><div id="lkMsg" style="font-size:13px;opacity:.8;height:16px"></div>
@@ -1830,7 +1864,7 @@ function showLock(){ if(!PIN.on()||$("#lock")) return; const d=document.createEl
     if(v.length===4){ if(await pinHash(v)===localStorage.getItem("lekka_pin")){ PIN.fails=0; d.remove(); } else { PIN.fails++; v=""; dots(); $("#lkMsg").textContent=PIN.fails>=5?"Too many tries — wait 30s":"Wrong PIN"; if(PIN.fails>=5){ PIN.until=Date.now()+30000; PIN.fails=0; } } } }; }
 document.addEventListener("visibilitychange",()=>{ if(document.hidden) PIN.hiddenAt=Date.now(); else if(PIN.hiddenAt&&Date.now()-PIN.hiddenAt>60000) showLock(); });
 function pinModal(){ const on=PIN.on();
-  modal(`<div class="grab"></div><h3>${on?"Change or remove PIN":"Set a 4-digit PIN"}</h3><div class="hint" style="margin-top:6px">Lekka asks for it when you open the app and after 1 minute in the background. It stops anyone who picks up your phone. Forgot it? Restore from your backup / cloud on a fresh install.</div>
+  modal(`<div class="grab"></div><h3>${on?"Change or remove PIN":"Set a 4-digit PIN"}</h3><div class="hint" style="margin-top:6px">Lekka asks for it when you open the app and after 1 minute in the background. It stops a casual look only. Your data is not encrypted, so keep a strong phone screen lock too. Forgot it? Restore from your backup / cloud on a fresh install.</div>
     ${on?`<input class="fin" id="pinOld" type="password" inputmode="numeric" maxlength="4" placeholder="Current PIN" style="width:100%;margin-top:10px">`:""}
     <input class="fin" id="pinNew" type="password" inputmode="numeric" maxlength="4" placeholder="New 4-digit PIN" style="width:100%;margin-top:10px"><input class="fin" id="pinNew2" type="password" inputmode="numeric" maxlength="4" placeholder="Repeat new PIN" style="width:100%;margin-top:10px">
     <button class="btn pri" id="pinGo">Save PIN</button>${on?`<button class="btn dan" id="pinOff">Remove PIN</button>`:""}`);
@@ -1841,7 +1875,7 @@ function pinModal(){ const on=PIN.on();
 
 /* ===================== BOOT ===================== */
 window.addEventListener("online",()=>{ setStatus(); renderAll(); }); window.addEventListener("offline",()=>{ setStatus(); renderAll(); });
-showLock(); lsLoad(); try{ trash=JSON.parse(localStorage.getItem("lekka_trash")||"[]"); }catch(e){ trash=[]; } setStatus(); renderAll(); bootIndependent();
+showLock(); lsLoad(); try{ trash=list(JSON.parse(localStorage.getItem("lekka_trash")||"[]")).map(cleanEntry); }catch(e){ trash=[]; } setStatus(); renderAll(); bootIndependent();
 if(HAS_CLAUDE){ initCloud(); (async()=>{ try{ const d=await claude.use("dictation"); if(d) wireDictation(d); }catch(e){} try{ sample=await claude.use("sample"); renderAll(); }catch(e){ sample=null; } })(); }
 </script>
 </body>
