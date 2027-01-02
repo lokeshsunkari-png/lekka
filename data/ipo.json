@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-02T15:35:37+00:00",
- "updatedIST": "02 Jan 2027, 09:05 PM IST",
+ "updatedAt": "2027-01-02T16:14:53+00:00",
+ "updatedIST": "02 Jan 2027, 09:44 PM IST",
  "ipos": [
   {
    "name": "Oswal Cables",
@@ -21,25 +21,6 @@
    ],
    "price_low": 100.0,
    "price_high": 106.0,
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "January 2027 Indian",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "January 2027 Indian IPO Calendar Has No Mainboard Dates Yet - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdF80Mmk3ZlU5RVk3bUVDRkJ3ZU5WVDE5NFcwTGh6djRFZExXcHBGZy1OemY5UVY1OU5aRVJqZkJnSXJvUlhkWGdLV2hSUVY4bk9kWlBHQ2xjcVdyNjRKZjlHT0tnVUF6ZFRfSjV4MmV2dE0taTZBQnJaTU1JbC13ZUVoVno0Zw?oc=5",
-     "when": "01 Jan"
-    }
-   ],
    "score": 50,
    "verdict": "OPTIONAL",
    "reasons": [
@@ -95,35 +76,6 @@
      "title": "Anjali Labtech IPO: Dates, Price Band, Details & Review - IndiaIPO",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSUNVelBMSlhMNTlRTW0wV3VIYXVkcXphaUdDaUZ3SHRIbTdtVDhBTUgxbEE3TEpFVDhuakdNWDlCRWh4eUhNdmpacHNKQWJWdVM5X0dxRlF1MHZwSGg3Zk93?oc=5",
      "when": "28 Dec"
-    }
-   ],
-   "score": 50,
-   "verdict": "OPTIONAL",
-   "reasons": [
-    "bidding not started / no subscription data yet — the strongest signal is missing"
-   ],
-   "guess": "unknown until bids come in"
-  },
-  {
-   "name": "India",
-   "status": "upcoming",
-   "sme": false,
-   "source": "news",
-   "headlines": [
-    {
-     "title": "India IPO Daily Market & IPO Updates | 28th December 2026 - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWlNmTHBxazFnWUxCc19TZzZGUzZDcWFQbU51YlJCb043MTVzdnoyQmhrT0RZaWVnOEE3X0xrR1g4RU0zRWxUdVFsSGJsbV9GVC1hTTNSMUZoUmlMV1RJTUFWYUQ5dWxyWUVSZ3hyOEJvalpNbmpsdFQyVmY0WGpZR3hTbnh3UktpUHVrRVNrZ2hsSDZ3Wm1F?oc=5",
-     "when": "28 Dec"
-    },
-    {
-     "title": "India IPO Daily Market & IPO Updates | 29th December 2026 - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUW11ZzZBdldJWjNRVklJcE41cTBFMkRhem02ZE5VQjM3Ri1NVTFxaWFmOVU2R3JVa1hnRm00T0psS214YmZTRThYeVRPbEpzWFlSeDV6dHpLejBiRXVBOVdMN0piTTU4ZEdjYkQ2TXFHeGNWUW1fM192YzR4VVNNbGpEYnJ4RzJSMm5CdXJLYXFqUUprbXJz?oc=5",
-     "when": "29 Dec"
-    },
-    {
-     "title": "India IPO Daily Market & IPO Updates | 30th December 2026 - IndiaIPO",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPenN5RnotUTVYOVJqQTFjOUNZT3NyUzFzd2NnWHZoT2pLaHkwbkVaOTVoamh4Q3dMS0NLVEVSUGFISXBWTmlXU28zY1Q2RGx5UDA3UllHT01XVW5jbVllOXlIZWhrZG5oMEVOaVNwMnRkTFNydXBfV3BHWFdBZEVLRFdWZW5nR0pLS1RCN2NmeElWNFkwQWxZ?oc=5",
-     "when": "30 Dec"
     }
    ],
    "score": 50,
